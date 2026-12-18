@@ -1,0 +1,8 @@
+# prepare_data.py, merge_translations.py, score.py and tests need only Python 3.9+.
+# These are for generate.py (and translate_backup.py) on a GPU, e.g. Kaggle:
+torch
+transformers>=4.43
+accelerate
+peft>=0.11
+huggingface_hub
+sentencepiece

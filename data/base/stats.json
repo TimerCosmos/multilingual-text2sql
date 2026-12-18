@@ -1,0 +1,25 @@
+{
+  "source": "b-mc2/sql-create-context",
+  "seed": 42,
+  "dropped_sql_not_running": 25,
+  "train": {
+    "join": 21,
+    "group_by": 8,
+    "order_by": 8,
+    "aggregate": 273,
+    "nested": 8,
+    "multi_table_schema": 24,
+    "rows": 1000,
+    "rows_with_keep_terms": 955
+  },
+  "test": {
+    "join": 3,
+    "group_by": 7,
+    "order_by": 6,
+    "aggregate": 57,
+    "nested": 2,
+    "multi_table_schema": 4,
+    "rows": 200,
+    "rows_with_keep_terms": 188
+  }
+}

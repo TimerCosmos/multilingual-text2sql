@@ -1,0 +1,801 @@
+prompt,completion,target_language,target_language_code
+"1986 से पहले के सीज़न के लिए औसत उपस्थिति क्या है, जहाँ मार्जिन 6 हो और स्कोर 13.16 (94) – 13.10 (88) हो?","SELECT AVG(attendance) FROM table_name_10 WHERE season < 1986 AND margin = 6 AND score = ""13.16 (94) – 13.10 (88)""",Hindi,hi
+किस होम शहर का होम ग्राउंड क्लेप स्टेडियम है?,"SELECT home_city FROM table_2522473_1 WHERE home_ground = ""Klepp Stadion""",Hindi,hi
+किस वर्ष में 54 (73) अंक हैं?,"SELECT SUM(year) FROM table_name_55 WHERE pts = ""54 (73)""",Hindi,hi
+किस पार्ट नंबर का मॉडल नंबर core i7-3770 है?,"SELECT part_number_s_ FROM table_name_60 WHERE model_number = ""core i7-3770""",Hindi,hi
+గ్రేడ్ సి తో షటిల్ రన్‌ను నాకు చెప్పండి,"SELECT shuttle_run__sec_ FROM table_name_36 WHERE grade = ""c""",Telugu,te
+How many episodes were directed by Arlene Sanford?,"SELECT COUNT(written_by) FROM table_26429658_1 WHERE directed_by = ""Arlene Sanford""",original,original
+964017.2297960471 కంటే ఎక్కువ purse( $ ) విలువ మరియు మే 28 తేదీ ఉన్న విజేత ఎవరు?,"SELECT winner FROM table_11621915_1 WHERE purse__$__ > 964017.2297960471 AND date = ""May 28""",Telugu,te
+What is the 2007 value with 1r in 2009 and 2r in 2011 at the Tournament of Wimbledon?,"SELECT 2007 FROM table_name_36 WHERE 2009 = ""1r"" AND 2011 = ""2r"" AND tournament = ""wimbledon""",original,original
+கெண்டால் கில் அதிகபட்சமாக எத்தனை பிளாக்குகளைப் பெற்றுள்ளார்?,"SELECT MAX(blocks) FROM table_22824324_2 WHERE player = ""Kendall Gill""",Tamil,ta
+Which Place has a Player of justin leonard?,"SELECT place FROM table_name_48 WHERE player = ""justin leonard""",original,original
+1991లో Chevrolet ఇంజన్‌తో ఏ ఛాసిస్ ఉపయోగించబడింది?,"SELECT chassis FROM table_name_70 WHERE engine = ""chevrolet"" AND year = 1991",Telugu,te
+"Position 2-க்குக் குறைவாகவும், Drawn games 4-க்குக் குறைவாகவும் உள்ள நிலையில், அதிகபட்ச Played games எண்ணிக்கை என்ன?",SELECT MAX(played) FROM table_name_13 WHERE position < 2 AND drawn < 4,Tamil,ta
+டெட் ஸ்ட்ரிக்லேண்ட் மீண்டும் தேர்தலில் போட்டியிடும் தேர்தல்களின் முடிவுகள் என்ன?,"SELECT results FROM table_1805191_36 WHERE incumbent = ""Ted Strickland""",Tamil,ta
+மிகக் குறைவான முறை நிகழும் பரிவர்த்தனை வகைக் குறியீட்டைக் காட்டவும்.,SELECT transaction_type_code FROM TRANSACTIONS GROUP BY transaction_type_code ORDER BY COUNT(*) LIMIT 1,Tamil,ta
+ஆகஸ்ட் 2004 இல் வெளியிடப்பட்ட திரைப்படம் எது?,"SELECT title FROM table_name_67 WHERE date = ""august 2004""",Tamil,ta
+Name the player for new orleans saints,"SELECT player FROM table_2508633_2 WHERE nfl_team = ""New Orleans Saints""",original,original
+"Which country has a density (per km²) of 6,814?","SELECT country FROM table_name_32 WHERE density__per_km²_ = ""6,814""",original,original
+"How many total rounds have the results of win, and n/a as the method?","SELECT COUNT(round) FROM table_name_12 WHERE res = ""win"" AND method = ""n/a""",original,original
+Who is the spouse of the queen who is the daughter of Ferdinand I of the two sicilies?,"SELECT spouse FROM table_name_54 WHERE father = ""ferdinand i of the two sicilies""",original,original
+டிமிட்ரிஸ் டயமான்டிடிஸ் விளையாடிய போது முதல் அணி எது?,"SELECT COUNT(first_team) FROM table_26130295_3 WHERE player = ""Dimitris Diamantidis""",Tamil,ta
+Who made the car that Alberto Ascari went more than 35 laps on a grid less than 7?,"SELECT constructor FROM table_name_4 WHERE grid < 7 AND laps > 35 AND driver = ""alberto ascari""",original,original
+தென்கிழக்கு ஆசியாவின் மொத்த மக்கள்தொகை என்ன?,"SELECT MIN(total_population) FROM table_1389609_3 WHERE region = ""Southeast Asia""",Tamil,ta
+12/11/03 தேதியில் வென்ற திரைப்படம் எது?,"SELECT recipient FROM table_name_78 WHERE date = ""12/11/03""",Tamil,ta
+शिल्ड का विजेता कौन है जिसमें MLS कप का उपविजेता और MLS कप का विजेता रियल सॉल्ट लेक है?,"SELECT mls_cup_runner_up FROM table_11148572_1 WHERE mls_cup_winner = ""Real Salt Lake""",Hindi,hi
+सबसे महंगी चार्ज प्रकार की लागत कितनी है?,SELECT MAX(charge_amount) FROM Charges,Hindi,hi
+எந்த வானொலி நிலையங்கள் Ente Público Radio Televisión Madrid (EPRTVM) என்ற அமைப்பைக் கொண்டுள்ளன?,"SELECT radio_stations FROM table_23143607_1 WHERE organization = ""Ente Público Radio Televisión Madrid (EPRTVM)""",Tamil,ta
+"6–3, 7–6 (7–3) స్కోరుతో జరిగిన మ్యాచ్‌లో సిల్వా భాగస్వామి ఎవరు?","SELECT partner FROM table_name_64 WHERE score = ""6–3, 7–6 (7–3)""",Telugu,te
+1936-ல் வென்ற வீரரின் To par என்ன?,"SELECT to_par FROM table_name_45 WHERE year_s__won = ""1936""",Tamil,ta
+కాలింగ్‌వుడ్‌తో ఆడిన స్వంత జట్టు ఏది?,"SELECT home_team FROM table_name_73 WHERE away_team = ""collingwood""",Telugu,te
+సోడియం-సల్ఫర్ బ్యాటరీలు టెక్నాలజీ అయితే మరియు విష పదార్థాలు ఉంటే ఉత్పత్తి ఎంత?,"SELECT in_production FROM table_name_39 WHERE toxic_materials = ""yes"" AND technology = ""sodium-sulfur batteries""",Telugu,te
+எந்த நாள் தெற்கு மெல்போர்ன் அணி விருந்தினர் அணியாக உள்ளது?,"SELECT date FROM table_name_21 WHERE away_team = ""south melbourne""",Tamil,ta
+What were the total number of field goals when there were 0 touchdowns and 2 extra points?,SELECT COUNT(field_goals) FROM table_name_80 WHERE touchdowns = 0 AND extra_points = 2,original,original
+వెస్టర్న్ మిచిగాన్ కాలేజీ నుండి 8 కంటే తక్కువ పిక్ ఉన్న ఆట యొక్క మొత్తం మొత్తం ఎంత?,"SELECT SUM(overall) FROM table_name_23 WHERE pick < 8 AND college = ""western michigan""",Telugu,te
+उन सभी कलाकारों के नाम और कार्यों की संख्या ज्ञात करें जिनके पास कम से कम एक अंग्रेजी गाना है।,"SELECT T1.artist_name, COUNT(*) FROM artist AS T1 JOIN song AS T2 ON T1.artist_name = T2.artist_name WHERE T2.languages = ""english"" GROUP BY T2.artist_name HAVING COUNT(*) >= 1",Hindi,hi
+எந்த தொழில்முனைவோர்(கள்) mixalbum ஐக் கொண்டுள்ளனர்?,"SELECT entrepreneur_s_ FROM table_name_69 WHERE company_or_product_name = ""mixalbum""",Tamil,ta
+தொழில்முனைவோர் அல்லாத நபர்களின் பெயர்களைப் பட்டியலிடவும்.,தொழில்முனைவோர் அல்லாத நபர்களின் பெயர்களைத் தேர்ந்தெடுக்க: SELECT Name FROM people WHERE NOT People_ID IN (SELECT People_ID FROM entrepreneur),Tamil,ta
+3 కంటే ఎక్కువ పాయింట్లు మరియు 14 కంటే ఎక్కువ ఆటలు ఆడిన జట్టు యొక్క సరాసరి ఓటములు ఎంత?,SELECT AVG(lost) FROM table_name_65 WHERE points > 3 AND played > 14,Telugu,te
+किन रनर-अप की जीत का मार्जिन 1 स्ट्रोक है और टूर्नामेंट वर्ल्ड सीनियर्स इनविटेशनल है?,"SELECT runner_s__up FROM table_name_34 WHERE margin_of_victory = ""1 stroke"" AND tournament = ""world seniors invitational""",Hindi,hi
+మిక్స్‌ఆల్బమ్‌ను కలిగి ఉన్న పారిశ్రామికవేత్త(లు) ఎవరు?,"కంపెనీ_లేదా_ఉత్పత్తి_పేరు = ""మిక్స్‌ఆల్బమ్"" అయిన table_name_69 నుండి entrepreneur_s_ ని ఎంచుకోండి",Telugu,te
+What shows for mon 22 aug whenwed 24 aug is 19' 56.16 113.553mph?,"SELECT mon_22_aug FROM table_30058355_2 WHERE wed_24_aug = ""19' 56.16 113.553mph""",original,original
+"73.95 కంటే ఎక్కువ effic కలిగిన Rhines, Chris యొక్క avg/g ఎంత?","SELECT avg_g FROM table_name_70 WHERE effic > 73.95 AND name = ""rhines, chris""",Telugu,te
+What's the version of AutoCAD Architectural Desktop 3?,"SELECT version FROM table_19329117_1 WHERE official_name = ""AutoCAD Architectural Desktop 3""",original,original
+What was the score of the game when the record was 22–46?,"SELECT score FROM table_name_36 WHERE record = ""22–46""",original,original
+किस शहर में एटीसीसी राउंड 1 की एक श्रृंखला हुई थी?,"तालिका_नाम_96 से city___state चुनें जहाँ series = ""atcc round 1"" हो",Hindi,hi
+ஏப்ரல் 9 அன்று நடந்த போட்டியின் இறுதி மதிப்பெண் என்ன?,"SELECT score FROM table_23248967_10 WHERE date = ""April 9""",Tamil,ta
+"Home Team ""Everton"" ஆக இருக்கும்போது Date என்ன?","SELECT date FROM table_name_6 WHERE home_team = ""everton""",Tamil,ta
+What was the average losses for team with points larger than 3 and played larger thna 14?,SELECT AVG(lost) FROM table_name_65 WHERE points > 3 AND played > 14,original,original
+What is Southern Illinois University Edwardsville's affiliation?,"SELECT affiliation FROM table_name_48 WHERE institution = ""southern illinois university edwardsville""",original,original
+Name the number of cab size for 4 medium tanker,"SELECT COUNT(cab_size) FROM table_2155350_2 WHERE category = ""4 Medium tanker""",original,original
+சதர்ன் இல்லினாய்ஸ் யுனிவர்சிட்டி எட்வர்ட்ஸ்வில்லின் இணைப்பு என்ன?,"SELECT affiliation FROM table_name_48 WHERE institution = ""southern illinois university edwardsville""",Tamil,ta
+ఎవరి ప్రత్యర్థి ట్రౌట్ (7-4) తో ఓడిపోయాడు?,"SELECT opponent FROM table_name_53 WHERE loss = ""trout (7-4)""",Telugu,te
+When did the woman who died at 31 first contact Hitlers?,"SELECT first_contact_with_hitler FROM table_name_60 WHERE age_at_death = ""31""",original,original
+సెయింట్-సైమన్-లేస్-మైన్స్‌లో ఏ ప్రాంతంలో జనాభా 458 కంటే తక్కువగా ఉంది?,"SELECT MAX(region) FROM table_name_9 WHERE name = ""saint-simon-les-mines"" AND population < 458",Telugu,te
+Atom Z500 செயலிக்கு எந்த பாக எண் பயன்படுத்தப்பட்டது?,"SELECT part_number_s_ FROM table_name_51 WHERE model_number = ""atom z500""",Tamil,ta
+AutoCAD Architectural Desktop 3 का संस्करण क्या है?,"SELECT version FROM table_19329117_1 WHERE official_name = ""AutoCAD Architectural Desktop 3""",Hindi,hi
+"जब पश्चिम या दक्षिण टर्मिनस नीलम स्प्रिंग्स के पश्चिम में ne 112 हो, तो उसका नाम क्या है?","टेबल_name_63 से नाम चुनें जहाँ west_or_south_terminus = ""ne 112 west of blue springs"" हो",Hindi,hi
+"நிலை ""Test Match"" ஆகவும், தேதி ""25/11/2000"" ஆகவும் இருக்கும்போது, எதிரணி அணிகள் யார்?","SELECT opposing_teams FROM table_name_96 WHERE status = ""test match"" AND date = ""25/11/2000""",Tamil,ta
+युजी हिसामात्सु विरोधी होने पर कौन सी घटना होती है?,"SELECT event FROM table_name_9 WHERE opponent = ""yuji hisamatsu""",Hindi,hi
+सुपरकोपा सुडामेरिकाना 1992 में संतोस की टीम किसकी है?,"SELECT supercopa_sudamericana_1992 FROM table_name_83 WHERE team = ""santos""",Hindi,hi
+7260 మంది ప్రేక్షకులు హాజరైనప్పుడు స్కోరు ఎంత ఉంది?,SELECT score FROM table_20745746_1 WHERE attendance = 7260,Telugu,te
+ஆசிரியர் லாரா இங்கால்ஸ் வைல்டரின் தோராயமான விற்பனை என்ன?,"SELECT approximate_sales FROM table_2512935_8 WHERE author = ""Laura Ingalls Wilder""",Tamil,ta
+"What is the result for Melbourne when Gold Coast, Perth, Auckland, and Sydney are no?","SELECT melbourne FROM table_name_1 WHERE gold_coast = ""no"" AND perth = ""no"" AND auckland = ""no"" AND sydney = ""no""",original,original
+वयस्क हिट्स बजाने वाले रेडियो स्टेशन का मालिक कौन है?,"SELECT owner FROM table_name_8 WHERE format = ""adult hits""",Hindi,hi
+किस सर्किट में क्वालिफाइंग सत्र है?,"SELECT circuit FROM table_name_77 WHERE session = ""qualifying""",Hindi,hi
+నోట్స్‌లో 'Apeldoornsche Tramweg-Maatschappij' ఉన్న చోట తేదీ (నుండి) ఏది?,"SELECT date__from_ FROM table_12562214_1 WHERE notes = ""Apeldoornsche Tramweg-Maatschappij""",Telugu,te
+किस रिकॉर्ड में 61 का गेम है?,SELECT record FROM table_name_56 WHERE game = 61,Hindi,hi
+what is the name when the west or south terminus is ne 112 west of blue springs?,"SELECT name FROM table_name_63 WHERE west_or_south_terminus = ""ne 112 west of blue springs""",original,original
+ரீமிக்ஸ்கள் கொண்ட ஆல்பத்தின் பதிப்பு எந்த ஆண்டில் வெளியிடப்பட்டது?,"SELECT year FROM table_name_76 WHERE album = ""remixes""",Tamil,ta
+किस देश में Toshiba-emi का लेबल और vjcp-68403 का कैटलॉग है?,"country का चयन table_name_95 से करें जहाँ label ""toshiba-emi"" है AND catalog ""vjcp-68403"" है",Hindi,hi
+అర్లీన్ శాన్‌ఫోర్డ్ ఎన్ని ఎపిసోడ్‌లను దర్శకత్వం వహించారు?,"SELECT COUNT(written_by) FROM table_26429658_1 WHERE directed_by = ""Arlene Sanford""",Telugu,te
+எந்த ஆண்டு மர்மம் சார்ந்த சிறந்த திரைப்படத்தைக் கொண்டுள்ளது?,"SELECT year FROM table_name_80 WHERE best_film = ""mystery""",Tamil,ta
+எந்த நாட்டின் மதிப்பெண் 70-68-70-68=276 ஆகும்?,மதிப்பெண் = 70 - 68 - 70 - 68 = 276 என உள்ள அட்டவணை_name_43-இல் இருந்து நாட்டைத் தேர்ந்தெடுக்கவும்,Tamil,ta
+"जब 0 टचडाउन और 2 एक्स्ट्रा पॉइंट थे, तो कुल कितने फील्ड गोल थे?",SELECT COUNT(field_goals) FROM table_name_80 WHERE touchdowns = 0 AND extra_points = 2,Hindi,hi
+59 Car के साथ सबसे अधिक Long किसके पास है?,SELECT MAX(long) FROM table_name_91 WHERE car = 59,Hindi,hi
+कौन सी फिल्म अगस्त 2004 में रिलीज़ हुई थी?,"SELECT title FROM table_name_67 WHERE date = ""august 2004""",Hindi,hi
+"Which Runner(s)-up has a Margin of victory of 1 stroke, and a Tournament of world seniors invitational?","SELECT runner_s__up FROM table_name_34 WHERE margin_of_victory = ""1 stroke"" AND tournament = ""world seniors invitational""",original,original
+साउदर्न इलिनोइस यूनिवर्सिटी एडवर्ड्सविले का संबद्धता क्या है?,"SELECT affiliation FROM table_name_48 WHERE institution = ""southern illinois university edwardsville""",Hindi,hi
+1.0.12 रिलीज़ का संस्करण क्या है?,"SELECT version FROM table_28540539_2 WHERE release = ""1.0.12""",Hindi,hi
+2వ ర్యాంక్‌లో ఉన్న Joyus Housingకి అత్యల్ప అంతస్తుల సంఖ్య ఎంత?,"SELECT MIN(floors) FROM table_name_59 WHERE name = ""joyus housing"" AND rank < 2",Telugu,te
+రచయిత్రి లారా ఇంగల్స్ వైల్డర్ యొక్క అంచనా వేసిన అమ్మకాలు ఎంత?,"SELECT approximate_sales FROM table_2512935_8 WHERE author = ""Laura Ingalls Wilder""",Telugu,te
+Show the transaction type code that occurs the fewest times.,SELECT transaction_type_code FROM TRANSACTIONS GROUP BY transaction_type_code ORDER BY COUNT(*) LIMIT 1,original,original
+Toshiba-emi లేబుల్ మరియు vjcp-68403 క్యాటలాగ్ కలిగిన దేశం ఏది?,"లేబుల్ ""toshiba-emi"" మరియు క్యాటలాగ్ ""vjcp-68403"" అయిన table_name_95 నుండి దేశాన్ని ఎంచుకోండి",Telugu,te
+What is the highest number of Played games with a Position smaller than 2 and Drawn games less than 4?,SELECT MAX(played) FROM table_name_13 WHERE position < 2 AND drawn < 4,original,original
+1 हारने वाले बोनस और 148 अंकों के साथ हारी हुई टीम कौन सी है?,"SELECT lost FROM table_name_32 WHERE losing_bonus = ""1"" AND points_for = ""148""",Hindi,hi
+Which Year has a Best Film of mystery?,"SELECT year FROM table_name_80 WHERE best_film = ""mystery""",original,original
+எந்த ஆண்டு 9-வது இடத்தில் உள்ளது?,"SELECT AVG(year) FROM table_name_63 WHERE position = ""9th""",Tamil,ta
+अप्रिलिया निर्माता और +1.660 समय वाले राइडर्स के लिए सबसे उच्च ग्रिड मान क्या था?,"SELECT MAX(grid) FROM table_name_22 WHERE manufacturer = ""aprilia"" AND time_retired = ""+1.660""",Hindi,hi
+"मूल फिल्म, Zwartboek के लिए किस नामांकन शीर्षक का उपयोग किया गया था?","SELECT film_title_used_in_nomination FROM table_name_98 WHERE original_title = ""zwartboek""",Hindi,hi
+நியூ ஆர்லியன்ஸ் சைன்ட்ஸ் அணிக்கான வீரரைப் பெயரிடவும்,"SELECT player FROM table_2508633_2 WHERE nfl_team = ""New Orleans Saints""",Tamil,ta
+"औसत against क्या है जिसमें drawn 7 से कम, points 22 से अधिक, और played के लिए 19 हो?",SELECT AVG(against) FROM table_name_66 WHERE drawn < 7 AND points > 22 AND played = 19,Hindi,hi
+ரஸ்முசன் அறிக்கைகளின் மூலம் எப்போது கிடைத்தது?,"SELECT date FROM table_name_39 WHERE source = ""rasmussen reports""",Tamil,ta
+ஹோம் அணி fc luzern (asl) ஆக இருந்தபோது முடிவு என்ன?,"home = ""fc luzern (asl)"" WHERE table_name_22 இலிருந்து முடிவைத் தேர்ந்தெடுக்கவும்",Tamil,ta
+सबसे नए संगठन का नाम ज्ञात करें।,SELECT organization_name FROM organizations ORDER BY date_formed DESC LIMIT 1,Hindi,hi
+தரவரிசை 16-ல் உள்ள படத்தின் உலகளாவிய வசூல் என்ன?,SELECT worldwide_gross FROM table_name_68 WHERE rank = 16,Tamil,ta
+லூயிஸ் சிரான் வென்ற ஓட்டப்பந்தயம் எந்த தேதியில் நடந்தது?,"SELECT date FROM table_name_81 WHERE winning_drivers = ""louis chiron""",Tamil,ta
+What member of the current Broadway cast plays the character played by Constantine Maroulis from the original Broadway cast?,"SELECT current_broadway_cast FROM table_19529639_3 WHERE original_broadway_cast = ""Constantine Maroulis""",original,original
+When did the episode featuring a master using Brazilian jiu-jitsu air?,"SELECT original_airdate FROM table_14937957_1 WHERE martial_art_style = ""Brazilian Jiu-Jitsu""",original,original
+Who had the high rebounds on January 24?,"SELECT high_rebounds FROM table_name_68 WHERE date = ""january 24""",original,original
+24 से बड़े ग्रिड वाले सबसे कम लैप्स की संख्या क्या है?,SELECT MIN(laps) FROM table_name_14 WHERE grid > 24,Hindi,hi
+గీలాంగ్ అతిథి జట్టుగా ఉన్న తేదీ ఏది?,"SELECT date FROM table_name_63 WHERE away_team = ""geelong""",Telugu,te
+"సోమవారం ఆగస్టు 22న ఏ షోలు ఉన్నాయి, బుధవారం ఆగస్టు 24న 19' 56.16 113.553mph ఉన్నప్పుడు?","SELECT mon_22_aug FROM table_30058355_2 WHERE wed_24_aug = ""19' 56.16 113.553mph""",Telugu,te
+"అసలు చిత్రం, Zwartboek కోసం ఉపయోగించిన నామినేషన్ శీర్షిక ఏమిటి?","SELECT film_title_used_in_nomination FROM table_name_98 WHERE original_title = ""zwartboek""",Telugu,te
+लेखक लौरा इंगल्स वाइल्डर की सभी अनुमानित बिक्री क्या हैं?,"SELECT approximate_sales FROM table_2512935_8 WHERE author = ""Laura Ingalls Wilder""",Hindi,hi
+Who were the semi finalists when the runner-up was Alexandra Fusai Wiltrud Probst?,"SELECT semi_finalists FROM table_name_92 WHERE runner_up = ""alexandra fusai wiltrud probst""",original,original
+"జట్టు 2 కాంస్య పతకాలు మరియు 5 కంటే ఎక్కువ రజత పతకాలు సాధించినప్పుడు, మొత్తం స్వర్ణ పతకాల సంఖ్య ఎంత?",SELECT COUNT(gold) FROM table_name_93 WHERE bronze = 2 AND silver > 5,Telugu,te
+"தோல்வியாளர் பால்டிமோர் கோல்ட்ஸ் ஆகவும், இடம் ஷேஃபர் ஸ்டேடியமாகவும், முடிவு 42-3 ஆகவும் இருக்கும்போது வெற்றியாளர் யார்?","SELECT winner FROM table_name_33 WHERE loser = ""baltimore colts"" AND location = ""schaefer stadium"" AND result = ""42-3""",Tamil,ta
+"பெப்ரவரி 28, 1991 அன்று எதிராளி யார்?","SELECT opponent FROM table_20745685_1 WHERE date = ""February 28, 1991""",Tamil,ta
+పవోల్ పిటోనాక్ అనే స్కిప్ ఎవరి లీడ్‌కు ఉంది?,"SELECT lead FROM table_name_94 WHERE skip = ""pavol pitonak""",Telugu,te
+What are all approximate sales for the author Laura Ingalls Wilder?,"SELECT approximate_sales FROM table_2512935_8 WHERE author = ""Laura Ingalls Wilder""",original,original
+"What is the lowest population that has Big Hole Tract 8 (south) as the official name, with an area km 2 greater than 27.82?","SELECT MIN(population) FROM table_name_50 WHERE official_name = ""big hole tract 8 (south)"" AND area_km_2 > 27.82",original,original
+चिथिरई के लिए राशि का नाम बताएं,"SELECT sign_of_zodiac FROM table_169955_1 WHERE tamil_calendar = ""Chithirai""",Hindi,hi
+What was the Attendance at Jobing.com Arena?,"SELECT COUNT(attendance) FROM table_name_48 WHERE arena = ""jobing.com arena""",original,original
+"उस एपिसोड की तारीख क्या है जो 307 से पहले है, जिसका रन टाइम 5:48 है और जिसका विषय P.T. Barnum है?","SELECT podcast_date FROM table_name_92 WHERE episode_number < 307 AND historical_references = ""p.t. barnum"" AND run_time = ""5:48""",Hindi,hi
+"13వ స్థానం ఫలితాన్ని ఇచ్చి, అదనంగా 'Long Race' కలిగిన వేదిక ఏది?","SELECT venue FROM table_name_51 WHERE extra = ""long race"" AND result = ""13th""",Telugu,te
+ఎన్ని డాక్యుమెంట్ల స్థితి కోడ్ 'done'గా ఉంది?,"SELECT COUNT(*) FROM Documents WHERE document_status_code = ""done""",Telugu,te
+What's the version of the 1.0.12 release?,"SELECT version FROM table_28540539_2 WHERE release = ""1.0.12""",original,original
+கேவின் ரேயின் தேசியம் என்ன?,"SELECT nat FROM table_name_9 WHERE name = ""gavin rae""",Tamil,ta
+अरलीन सैनफोर्ड द्वारा कितने एपिसोड निर्देशित किए गए थे?,"SELECT COUNT(written_by) FROM table_26429658_1 WHERE directed_by = ""Arlene Sanford""",Hindi,hi
+1992 ஆம் ஆண்டு சுப்பர்கோபா சுடாமெரிகானாவில் சாண்டோஸ் அணி எது?,"SELECT supercopa_sudamericana_1992 FROM table_name_83 WHERE team = ""santos""",Tamil,ta
+61 గేమ్‌తో ఉన్న రికార్డ్ ఏది?,SELECT record FROM table_name_56 WHERE game = 61,Telugu,te
+Which part number was used for the Atom Z500 processor?,"SELECT part_number_s_ FROM table_name_51 WHERE model_number = ""atom z500""",original,original
+core i7-3770 అనే మోడల్ నంబర్‌కు ఏ పార్ట్ నంబర్(లు) ఉన్నాయి?,"SELECT part_number_s_ FROM table_name_60 WHERE model_number = ""core i7-3770""",Telugu,te
+What was the highest grid value for riders with manufacturer of Aprilia and time of +1.660?,"SELECT MAX(grid) FROM table_name_22 WHERE manufacturer = ""aprilia"" AND time_retired = ""+1.660""",original,original
+"స్విండన్ టౌన్ అనే అతిథేయ జట్టు, 'రీప్లే'గా జాబితా చేయబడని టై నంబర్‌కు సంబంధించి, ఎంత మంది ప్రేక్షకులు (Attendance) హాజరయ్యారు?","SELECT attendance FROM table_name_74 WHERE tie_no = ""replay"" AND away_team = ""swindon town""",Telugu,te
+सोमवार 22 अगस्त के लिए क्या दिखाया गया है जब बुधवार 24 अगस्त 19' 56.16 113.553mph है?,"table_30058355_2 से mon_22_aug चुनें जहाँ wed_24_aug = ""19' 56.16 113.553mph"" हो",Hindi,hi
+10 जनवरी को मेजबान टीम कौन सी थी?,"SELECT visitor FROM table_name_69 WHERE date = ""january 10""",Hindi,hi
+WTA Championships మరియు Australian Open టోర్నమెంట్లలో రెండింటిలోనూ గెలిచిన ఆటగాళ్ల దేశ కోడ్ మరియు మొదటి పేరు ఏమిటి?,"SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'WTA Championships' INTERSECT SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'Australian Open'",Telugu,te
+When did the w 20-19 happen?,"SELECT date FROM table_name_72 WHERE result = ""w 20-19""",original,original
+ఆగ్నేయాసియాలో మొత్తం జనాభా ఎంత?,"SELECT MIN(total_population) FROM table_1389609_3 WHERE region = ""Southeast Asia""",Telugu,te
+పికెట్ 3 కంటే తక్కువగా ఉన్న పర్డ్యూ నుండి వచ్చిన RB ఆటగాడి మొత్తం రౌండ్ ఎంత?,"SELECT COUNT(round) FROM table_name_76 WHERE position = ""rb"" AND college = ""purdue"" AND pick < 3",Telugu,te
+किस स्थान की उपस्थिति का विपक्षी 'at denver nuggets' है?,"SELECT location_attendance FROM table_name_66 WHERE opponent = ""at denver nuggets""",Hindi,hi
+उम्मीदवार डैनियल फिलिप्स की पृष्ठभूमि क्या है?,"टेबल_26263322_1 से पृष्ठभूमि चुनें जहाँ उम्मीदवार = ""डैनियल फिलिप्स"" है",Hindi,hi
+सबसे अधिक कमाई वाले पोकर खिलाड़ी की मनी रैंक क्या है?,SELECT Money_Rank FROM poker_player ORDER BY Earnings DESC LIMIT 1,Hindi,hi
+What are the unique block codes that have available rooms?,SELECT DISTINCT blockcode FROM room WHERE unavailable = 0,original,original
+సౌత్ మెల్బోర్న్ ఎప్పుడు అతిథేయి జట్టుగా ఉంటుంది?,"SELECT date FROM table_name_21 WHERE away_team = ""south melbourne""",Telugu,te
+उस गोल्फर का टू पार स्कोर क्या था जिसका स्कोर 68-70=138 था?,SELECT to_par FROM table_name_91 WHERE score = 68 - 70 = 138,Hindi,hi
+"ஏப்ரல் 9 அன்று நடந்த போட்டியில் அதிக ரீபவுண்ட்ஸ் எடுத்தவர் யார், மற்றும் அவர் எத்தனை ரீபவுண்ட்ஸ் எடுத்தார்?","SELECT high_rebounds FROM table_name_24 WHERE date = ""april 9""",Tamil,ta
+అతను 10 వద్ద ప్రారంభించినప్పుడు అతనికి ఎన్ని విజయాలు లభిస్తాయి?,SELECT wins FROM table_2169966_1 WHERE starts = 10,Telugu,te
+"जब रनर-अप एलेक्जेंड्रा फुसे विल्ट्रूड प्रोबस्ट थीं, तो सेमीफाइनलिस्ट कौन थे?","SELECT semi_finalists FROM table_name_92 WHERE runner_up = ""alexandra fusai wiltrud probst""",Hindi,hi
+1 స్ట్రోక్ విజయ మార్జిన్ మరియు వరల్డ్ సీనియర్స్ ఇన్విటేషనల్ టోర్నమెంట్ ఉన్న రన్నర్-అప్ ఎవరు?,"SELECT runner_s__up FROM table_name_34 WHERE margin_of_victory = ""1 stroke"" AND tournament = ""world seniors invitational""",Telugu,te
+उस प्रतियोगी का परिणाम क्या था जिसकी पृष्ठभूमि बिजनेस मेजर की थी?,"SELECT result FROM table_19810459_1 WHERE background = ""Business major""",Hindi,hi
+ఆగస్టు 2004లో ఏ సినిమా విడుదలైంది?,"SELECT title FROM table_name_67 WHERE date = ""august 2004""",Telugu,te
+गीतकारों की कुल संख्या क्या है जहाँ गीतों का विषय रोमांस है और गीत की अवधि 3:50 है?,"SELECT COUNT(lyricist) FROM table_10416547_1 WHERE lyrics_theme_style = ""Romance"" AND duration = ""3:50""",Hindi,hi
+நியூ ஜெர்சி அணியின் சாதனை 7-23-7 ஆனபோது நடந்த சொந்த ஆட்டம் எப்போது?,"SELECT date FROM table_name_9 WHERE home = ""new jersey"" AND record = ""7-23-7""",Tamil,ta
+36 జాక్సన్‌లో ఏ పాఠశాల ఉంది?,"SELECT school FROM table_name_41 WHERE county = ""36 jackson""",Telugu,te
+மிக இளைய அமைப்பின் பெயரைக் கண்டறியவும்.,SELECT organization_name FROM organizations ORDER BY date_formed DESC LIMIT 1,Tamil,ta
+Which Part number(s) has a Model number of core i7-3770?,"SELECT part_number_s_ FROM table_name_60 WHERE model_number = ""core i7-3770""",original,original
+Menlo College ke liye sthitiyan kya hain?,"SELECT position FROM table_22603701_1 WHERE college = ""Menlo college""",Hindi,hi
+బై ఉన్న ప్రత్యర్థి యొక్క రికార్డు ఏమిటి?,"SELECT record FROM table_name_35 WHERE opponent = ""bye""",Telugu,te
+What was the main date of the round with 20 fixtures?,SELECT main_date FROM table_name_81 WHERE number_of_fixtures = 20,original,original
+हेरेफोर्ड यूनाइटेड के बाहरी मैच का स्कोर क्या है?,"SELECT score FROM table_name_88 WHERE away_team = ""hereford united""",Hindi,hi
+Leneveu (1–0–1) ఓటమి నమోదైన ఆట తేదీ ఏమిటి?,"SELECT date FROM table_name_75 WHERE loss = ""leneveu (1–0–1)""",Telugu,te
+नोट्स 'Apeldoornsche Tramweg-Maatschappij' होने की तारीख (from) क्या है?,"SELECT date__from_ FROM table_12562214_1 WHERE notes = ""Apeldoornsche Tramweg-Maatschappij""",Hindi,hi
+Who has the highest Long with 59 Car?,SELECT MAX(long) FROM table_name_91 WHERE car = 59,original,original
+Find the name of the youngest organization.,SELECT organization_name FROM organizations ORDER BY date_formed DESC LIMIT 1,original,original
+0 புள்ளிகளுக்கு மேல் உள்ள சேஸ் எது?,புள்ளிகள் 0 க்கும் மேல் உள்ள அட்டவணையில் இருந்து சேஸைத் தேர்ந்தெடுக்கவும்,Tamil,ta
+పశ్చిమ లేదా దక్షిణ టెర్మినస్ బ్లూ స్ప్రింగ్స్‌కు పశ్చిమాన NE 112 అయినప్పుడు దాని పేరు ఏమిటి?,"పశ్చిమ_లేదా_దక్షిణ_టెర్మినస్ = ""ne 112 west of blue springs"" అయినప్పుడు table_name_63 నుండి పేరును ఎంచుకోండి",Telugu,te
+59 Car கொண்டதில் மிக உயர்ந்த Long யாருக்கு உள்ளது?,SELECT MAX(long) FROM table_name_91 WHERE car = 59,Tamil,ta
+அனைத்து வார்ப்புரு அடையாளங்களையும் (template ids) மற்றும் ஒவ்வொரு வார்ப்புருவையும் பயன்படுத்தும் ஆவணங்களின் எண்ணிக்கையையும் காட்டவும்.,"SELECT template_id, COUNT(*) FROM Documents GROUP BY template_id",Tamil,ta
+ఏ సంవత్సరంలో మిస్టరీ జానర్‌లో ఉత్తమ చిత్రం వచ్చింది?,"SELECT year FROM table_name_80 WHERE best_film = ""mystery""",Telugu,te
+वह कौन सी घटना है जब तरीका 'submission (armbar)' था और जेफ गिब्सन विरोधी था?,"SELECT event FROM table_name_67 WHERE method = ""submission (armbar)"" AND opponent = ""jeff gibson""",Hindi,hi
+Which film was released in August 2004?,"SELECT title FROM table_name_67 WHERE date = ""august 2004""",original,original
+சுருக்கப்பட்ட பெயர் '信州区' என உள்ள மாவட்டத்தின் தலைநகர் எது?,"SELECT COUNT(pinyin) FROM table_1300525_1 WHERE simplified = ""信州区""",Tamil,ta
+How many career titles does roy emerson have?,"SELECT total_career_titles FROM table_23408094_14 WHERE player = ""Roy Emerson""",original,original
+கீலாங் அணி வெளியே சென்று ஆடும் போது பெற்ற மதிப்பெண் என்ன?,"SELECT away_team AS score FROM table_name_18 WHERE away_team = ""geelong""",Tamil,ta
+"Which Losses has an Against of 1101, and a Byes smaller than 0?",SELECT COUNT(losses) FROM table_name_52 WHERE against = 1101 AND byes < 0,original,original
+Find the number and average age of students living in each city.,"SELECT COUNT(*), AVG(age), city_code FROM student GROUP BY city_code",original,original
+அதிகபட்ச வருமானம் ஈட்டிய போக்கர் வீரரின் பண தரவரிசை என்ன?,SELECT Money_Rank FROM poker_player ORDER BY Earnings DESC LIMIT 1,Tamil,ta
+Which 1998 tournament had a performance of 3R in 2007?,"SELECT 1998 FROM table_name_14 WHERE 2007 = ""3r""",original,original
+4 मध्यम टैंकर के लिए कैब के आकार की संख्या बताएं।,"SELECT COUNT(cab_size) FROM table_2155350_2 WHERE category = ""4 Medium tanker""",Hindi,hi
+எந்த எதிராளி 'l 24–3' என்ற முடிவைப் பெற்றுள்ளார்?,"SELECT opponent FROM table_name_16 WHERE result = ""l 24–3""",Tamil,ta
+What was the home team that played Collingwood?,"SELECT home_team FROM table_name_73 WHERE away_team = ""collingwood""",original,original
+Which position does #14 play?,SELECT position FROM table_name_2 WHERE uni_number = 14,original,original
+22-12 என்ற முடிவு எங்கு நடந்தது?,"SELECT venue FROM table_name_21 WHERE result = ""22-12""",Tamil,ta
+1936లో గెలిచిన ఆటగాడి To par ఎంత?,"SELECT to_par FROM table_name_45 WHERE year_s__won = ""1936""",Telugu,te
+Klepp stadion గృహ మైదానంగా ఉన్న స్వంత నగరం ఏది?,"SELECT home_city FROM table_2522473_1 WHERE home_ground = ""Klepp Stadion""",Telugu,te
+किस वर्क नंबर की कक्षा 15वीं है और वर्ष 1940 है?,"वर्क_नो चुनें table_name_69 से जहाँ कक्षा = ""15वीं"" AND वर्ष = ""1940""",Hindi,hi
+"जब रिकॉर्ड 22–46 था, तो गेम का स्कोर क्या था?","SELECT score FROM table_name_36 WHERE record = ""22–46""",Hindi,hi
+What was the home team's record when they played the Twins on September 25?,"SELECT record FROM table_name_57 WHERE opponent = ""twins"" AND date = ""september 25""",original,original
+किस विरोधी की ट्रूट (7-4) से हार हुई है?,"SELECT opponent FROM table_name_53 WHERE loss = ""trout (7-4)""",Hindi,hi
+"effic 73.95-ஐ விட அதிகமாக உள்ள Rhines, Chris-ன் avg/g என்ன?","SELECT avg_g FROM table_name_70 WHERE effic > 73.95 AND name = ""rhines, chris""",Tamil,ta
+What is the total amount of gold medals when there were more than 20 silvers and there were 135 bronze medals?,SELECT COUNT(gold) FROM table_name_22 WHERE silver > 20 AND bronze = 135,original,original
+Which month has the most happy hours?,SELECT MONTH FROM happy_hour GROUP BY MONTH ORDER BY COUNT(*) DESC LIMIT 1,original,original
+"What is the average Game, when Date is ""December 23""?","SELECT AVG(game) FROM table_name_58 WHERE date = ""december 23""",original,original
+అప్రిలియా తయారీదారు మరియు +1.660 సమయం కలిగిన రైడర్లలో అత్యధిక గ్రిడ్ విలువ ఎంత?,"SELECT MAX(grid) FROM table_name_22 WHERE manufacturer = ""aprilia"" AND time_retired = ""+1.660""",Telugu,te
+किस वर्ष की सर्वश्रेष्ठ फिल्म रहस्यमयी (mystery) है?,"SELECT year FROM table_name_80 WHERE best_film = ""mystery""",Hindi,hi
+"ఏప్రిల్ 9న జరిగిన ఆటలో ఎక్కువ రీబౌండ్స్ సాధించిన వ్యక్తి ఎవరు, మరియు అతను ఎన్ని రీబౌండ్స్ సాధించాడు?","SELECT high_rebounds FROM table_name_24 WHERE date = ""april 9""",Telugu,te
+"பாடல் வரிகள் காதல் தீம் கொண்டதாகவும், பாடலின் நீளம் 3:50 ஆகவும் இருந்தால், மொத்தம் எத்தனை பாடலாசிரியர்கள் உள்ளனர்?","SELECT COUNT(lyricist) FROM table_10416547_1 WHERE lyrics_theme_style = ""Romance"" AND duration = ""3:50""",Tamil,ta
+0 కంటే ఎక్కువ పాయింట్లు ఉన్న చాసిస్ ఏది?,పాయింట్లు > 0 ఉన్న table_name_40 నుండి చాసిస్‌ను ఎంచుకోండి,Telugu,te
+w 20-19 कब हुआ था?,"SELECT date FROM table_name_72 WHERE result = ""w 20-19""",Hindi,hi
+"எத்தனை வெற்றிகள் 3-க்குக் குறைவான சமன்களையும், 26 புள்ளிகளையும் கொண்டுள்ளன?",SELECT AVG(wins) FROM table_name_79 WHERE draws < 3 AND points = 26,Tamil,ta
+Atom Z500 ప్రాసెసర్‌కు ఏ పార్ట్ నంబర్ ఉపయోగించబడింది?,"SELECT part_number_s_ FROM table_name_51 WHERE model_number = ""atom z500""",Telugu,te
+"அணி ""Orlando"" ஆக இருக்கும்போது, இருப்பிட வருகை (Location Attendance) என்றால் என்ன?","SELECT location_attendance FROM table_name_16 WHERE team = ""orlando""",Tamil,ta
+"6–3, 7–6 (7–3) என்ற முடிவில் நடந்த போட்டியில் சில்வாவின் இணையாளர் யார்?","மதிப்பெண் ""6–3, 7–6 (7–3)"" என உள்ள அட்டவணை_64-இல் இருந்து இணையாளரைத் தேர்ந்தெடுக்கவும்",Tamil,ta
+న్యూ జెర్సీ జట్టు రికార్డు 7-23-7 అయినప్పుడు జరిగిన హోమ్ గేమ్ ఎప్పుడు?,"SELECT date FROM table_name_9 WHERE home = ""new jersey"" AND record = ""7-23-7""",Telugu,te
+ஹெர்போர்ட் யுனைட்டெட் அணி விளையாடிய வெளியேற்றப் போட்டியின் முடிவு என்ன?,"SELECT score FROM table_name_88 WHERE away_team = ""hereford united""",Tamil,ta
+किस तारीख को परिणाम रनर-अप था और सतह कार्पेट थी?,"टेबल_name_85 से तारीख चुनें जहाँ परिणाम ""रनर-अप"" है और सतह ""कार्पेट"" है",Hindi,hi
+How many wins does he get when he starts at 10?,SELECT wins FROM table_2169966_1 WHERE starts = 10,original,original
+సరాసరి ఇన్‌వాయిస్ పరిమాణం ప్రకారం మొదటి 10 దేశాల జాబితా. దేశం పేరు మరియు సరాసరి ఇన్‌వాయిస్ పరిమాణాన్ని జాబితా చేయండి.,"SELECT billing_country, AVG(total) FROM invoices GROUP BY billing_country ORDER BY AVG(total) DESC LIMIT 10",Telugu,te
+"ఇంటి జట్టు ""ఎవర్టన్"" అయినప్పుడు తేదీ ఏమిటి?","SELECT date FROM table_name_6 WHERE home_team = ""everton""",Telugu,te
+"நாடு ""ஸ்காட்லாந்து"" என இருக்கும்போது, மதிப்பெண் (Score) என்ன?","நாடு = ""ஸ்காட்லாந்து"" என இருக்கும் இடத்தில் table_name_47 இலிருந்து மதிப்பெண்ணைத் (score) தேர்ந்தெடுக்கவும்.",Tamil,ta
+పెద్దల హిట్‌లు ప్లే చేసే రేడియో స్టేషన్ యజమాని ఎవరు?,"SELECT owner FROM table_name_8 WHERE format = ""adult hits""",Telugu,te
+బాల్డ్ ఈగల్ స్టేట్ పార్క్ వైశాల్యం ఎకరాలు (హెక్టార్లలో) ఎంత?,"SELECT area_in_acres__ha_ FROM table_name_20 WHERE park_name = ""బాల్డ్ ఈగల్ స్టేట్ పార్క్""",Telugu,te
+అభ్యర్థి డానియల్ ఫిలిప్స్ నేపథ్యం ఏమిటి?,"SELECT background FROM table_26263322_1 WHERE candidate = ""Daniel Phillips""",Telugu,te
+68-70=138 స్కోరు సాధించిన గోల్ఫ్ ఆటగాడి పార్‌కు సంబంధించిన స్కోరు ఎంత?,SELECT to_par FROM table_name_91 WHERE score = 68 - 70 = 138,Telugu,te
+Time/Retired + 1:25.475 से जुड़े कितने लैप हैं?,"SELECT COUNT(laps) FROM table_name_62 WHERE time_retired = ""+ 1:25.475""",Hindi,hi
+"எந்த நாட்டின் அடர்த்தி (கிமீ² க்கு) 6,814 ஆக உள்ளது?","SELECT country FROM table_name_32 WHERE density__per_km²_ = ""6,814""",Tamil,ta
+"MLS కప్ రన్నరప్ మరియు MLS కప్ విజేత రియల్ సాల్ట్ లేక్ అయిన సంవత్సరంలో, షీల్డ్ విజేత ఎవరు?","SELECT mls_cup_runner_up FROM table_11148572_1 WHERE mls_cup_winner = ""Real Salt Lake""",Telugu,te
+17 फरवरी 1900 को स्थल 'a' पर किसके खिलाफ खेला गया था?,"SELECT opponent FROM table_name_43 WHERE venue = ""a"" AND date = ""17 february 1900""",Hindi,hi
+అత్యంత ఖరీదైన ఛార్జ్ రకం ధర ఎంత?,SELECT MAX(charge_amount) FROM Charges,Telugu,te
+What was the result for the contestant whose background was as a business major?,"SELECT result FROM table_19810459_1 WHERE background = ""Business major""",original,original
+2:30 किस राउंड का था?,"SELECT round FROM table_name_45 WHERE time = ""2:30""",Hindi,hi
+"Rhines, Chris का avg/g क्या है, जिनकी effic 73.95 से अधिक है?","SELECT avg_g FROM table_name_70 WHERE effic > 73.95 AND name = ""rhines, chris""",Hindi,hi
+3-க்குக் குறைவான பிக்கைக் கொண்ட பர்டியூ பல்கலைக்கழகத்தைச் சேர்ந்த rb வீரரின் மொத்த சுற்று என்ன?,"SELECT COUNT(round) FROM table_name_76 WHERE position = ""rb"" AND college = ""purdue"" AND pick < 3",Tamil,ta
+గీలాంగ్ అవే టీమ్ స్కోరు ఎంత?,"SELECT away_team AS score FROM table_name_18 WHERE away_team = ""geelong""",Telugu,te
+किस महीने में सबसे ज्यादा हैपी आवर्स होते हैं?,SELECT MONTH FROM happy_hour GROUP BY MONTH ORDER BY COUNT(*) DESC LIMIT 1,Hindi,hi
+किस स्तर में 'नॉर्दर्न प्रीमियर लीग प्रीमियर डिवीजन' की लीग प्रतियोगिता और 2011–12 का सीजन है?,"SELECT AVG(level) FROM table_name_45 WHERE leaguecontested = ""northern premier league premier division"" AND season = ""2011–12""",Hindi,hi
+ఏ దేశానికి 70-68-70-68=276 స్కోరు ఉంది?,SELECT country FROM table_name_43 WHERE score = 70 - 68 - 70 - 68 = 276,Telugu,te
+வாஷிங்டன் அணியின் சொந்த மைதானத்தில் நடந்த ஆட்டத்தின் இறுதி முடிவு என்ன?,"home_team = ""Washington"" என உள்ள வரிசையை table_28298589_4 அட்டவணையிலிருந்து தேர்ந்தெடுத்து முடிவைப் பெறுக.",Tamil,ta
+ఏప్రిల్ 9న జరిగిన ఆటలో తుది స్కోరు ఎంత?,"SELECT score FROM table_23248967_10 WHERE date = ""April 9""",Telugu,te
+"जब होम टीम fc luzern (asl) थी, तो परिणाम क्या था?","SELECT result FROM table_name_22 WHERE home = ""fc luzern (asl)""",Hindi,hi
+कितने दस्तावेज़ों की स्थिति कोड 'done' है?,"SELECT COUNT(*) FROM Documents WHERE document_status_code = ""done""",Hindi,hi
+ఖాళీ గదులు ఉన్న ప్రత్యేక బ్లాక్ కోడ్‌లు ఏవి?,SELECT DISTINCT blockcode FROM room WHERE unavailable = 0,Telugu,te
+ఏ తేదీన ఫలితం రన్నరప్‌గా మరియు ఉపరితలం కార్పెట్‌గా ఉంది?,"SELECT date FROM table_name_85 WHERE outcome = ""runner-up"" AND surface = ""carpet""",Telugu,te
+What is the To par of the Player who won in 1936?,"SELECT to_par FROM table_name_45 WHERE year_s__won = ""1936""",original,original
+எந்தச் சுற்றில் 2:30 இருந்தது?,"நேரம் ""2:30"" ஆக உள்ள வரிசையை அட்டவணை_name_45 இலிருந்து தேர்ந்தெடுக்கவும்",Tamil,ta
+मलेशिया में कौन प्रसारण करता है?,"SELECT broadcaster FROM table_name_12 WHERE territory = ""malaysia""",Hindi,hi
+प्रत्येक शहर में रहने वाले छात्रों की संख्या और औसत आयु ज्ञात करें।,"SELECT COUNT(*), AVG(age), city_code FROM student GROUP BY city_code",Hindi,hi
+ஒவ்வொரு நகரிலும் வசிக்கும் மாணவர்களின் எண்ணிக்கை மற்றும் சராசரி வயதைக் கண்டறியவும்.,"SELECT COUNT(*), AVG(age), city_code FROM student GROUP BY city_code",Tamil,ta
+எந்த To par-க்கு 68-க்கு மேல் மதிப்பெண் உள்ளது?,மதிப்பெண் 68-க்கு மேல் உள்ள அட்டவணை_name_42-லிருந்து to_par-ஐத் தேர்ந்தெடுக்கவும்,Tamil,ta
+చిత్తిరైకి సంబంధించిన రాశిని పేర్కొనండి,"SELECT sign_of_zodiac FROM table_169955_1 WHERE tamil_calendar = ""చిత్తిరై""",Telugu,te
+மலேசியாவில் யார் ஒலிபரப்பு செய்கிறார்கள்?,"SELECT broadcaster FROM table_name_12 WHERE territory = ""malaysia""",Tamil,ta
+राउंड F किस स्थान पर हुआ था?,"SELECT venue FROM table_name_72 WHERE round = ""f""",Hindi,hi
+"What is Location Attendance, when Team is ""Orlando""?","SELECT location_attendance FROM table_name_16 WHERE team = ""orlando""",original,original
+"What was the total number of matches that had an outcome of Winner, a partner of John Lloyd, and a clay surface?","SELECT COUNT(opponents) FROM table_2151643_3 WHERE outcome = ""Winner"" AND partner = ""John Lloyd"" AND surface = ""Clay""",original,original
+उन अद्वितीय ब्लॉक कोड्स क्या हैं जिनमें उपलब्ध कमरे हैं?,SELECT DISTINCT blockcode FROM room WHERE unavailable = 0,Hindi,hi
+What is the sum number of year when Call of Duty 4: Modern Warfare was the game?,"SELECT COUNT(year) FROM table_name_55 WHERE game = ""call of duty 4: modern warfare""",original,original
+பேக் டு எர்த் (Back to Earth) எத்தனை region 1-களைக் கொண்டிருந்தது?,"SELECT COUNT(region_1) FROM table_25721_4 WHERE release = ""Back to Earth""",Tamil,ta
+उन चुनावों के परिणाम क्या हैं जिनमें टेड स्ट्रिकलैंड पुनः चुनाव की मांग कर रहे हैं?,"SELECT results FROM table_1805191_36 WHERE incumbent = ""Ted Strickland""",Hindi,hi
+"What is Score, when Country is ""Scotland""?","SELECT score FROM table_name_47 WHERE country = ""scotland""",original,original
+సదరన్ ఇల్లినాయిస్ యూనివర్సిటీ ఎడ్వర్డ్స్విల్లే యొక్క అనుబంధం ఏమిటి?,"SELECT affiliation FROM table_name_48 WHERE institution = ""southern illinois university edwardsville""",Telugu,te
+அருலீன் சான்ஃபோர்ட் இயக்கிய அத்தியாயங்கள் எத்தனை?,"SELECT COUNT(written_by) FROM table_26429658_1 WHERE directed_by = ""Arlene Sanford""",Tamil,ta
+Tell me the shuttle run with grade c,"SELECT shuttle_run__sec_ FROM table_name_36 WHERE grade = ""c""",original,original
+What beer won a silver medal at the camra reading branch beer festival in 2008?,"SELECT beer_name FROM table_name_33 WHERE prize = ""silver medal"" AND competition = ""camra reading branch beer festival"" AND year = 2008",original,original
+రెకార్డు 22–46గా ఉన్నప్పుడు ఆట స్కోరు ఎంత?,"SELECT score FROM table_name_36 WHERE record = ""22–46""",Telugu,te
+ఏ సర్క్యూట్‌లో క్వాలిఫైయింగ్ సెషన్ ఉంది?,"SELECT circuit FROM table_name_77 WHERE session = ""qualifying""",Telugu,te
+20 போட்டிகள் கொண்ட சுற்றின் முதன்மைத் தேதி என்ன?,SELECT main_date FROM table_name_81 WHERE number_of_fixtures = 20,Tamil,ta
+"எந்தத் தேதியில் வருகை 9,535 ஆக உள்ளது?","SELECT date FROM table_name_73 WHERE attendance = ""9,535""",Tamil,ta
+Which player had a position of QB for Texas Tech?,"SELECT player FROM table_name_84 WHERE pos = ""qb"" AND college = ""texas tech""",original,original
+సimplified పేరు '信州区' అయిన జిల్లా రాజధాని ఏది?,"SELECT COUNT(pinyin) FROM table_1300525_1 WHERE simplified = ""信州区""",Telugu,te
+How many different results for high rebounds were there for game number 76?,SELECT COUNT(high_rebounds) FROM table_27756314_11 WHERE game = 76,original,original
+pavol pitonak என்ற Skip யாருக்கு உள்ளது?,"SELECT lead FROM table_name_94 WHERE skip = ""pavol pitonak""",Tamil,ta
+"பரப்பளவு 27.82 ச.கி.மீ-க்கு மேல் உள்ள, அதிகாரப்பூர்வ பெயர் 'Big Hole Tract 8 (south)' என்று உள்ள பகுதிகளில், மிகக் குறைந்த மக்கள்தொகை என்ன?","SELECT MIN(population) FROM table_name_50 WHERE official_name = ""big hole tract 8 (south)"" AND area_km_2 > 27.82",Tamil,ta
+3 కంటే తక్కువ డ్రాలు మరియు 26 పాయింట్లు ఉన్న ఏ విజయాలు?,SELECT AVG(wins) FROM table_name_79 WHERE draws < 3 AND points = 26,Telugu,te
+QM-261 కోర్సు యొక్క వివరణ మరియు క్రెడిట్‌ను కనుగొనండి?,"SELECT crs_credit, crs_description FROM course WHERE crs_code = 'QM-261'",Telugu,te
+எண் 3-க்கான பருவங்கள் எவை?,"SELECT seasons FROM table_23886181_1 WHERE no = ""3""",Tamil,ta
+రన్నరప్ లోరీ మక్‌నీల్ ఏ వారంలో ఉన్నారు?,"SELECT week_of FROM table_name_70 WHERE runner_up = ""lori mcneil""",Telugu,te
+1978 फीफा विश्व कप क्वालीफिकेशन किस स्थल पर खेला गया था?,"तालिका_नाम_48 से स्थल का चयन करें जहाँ प्रतियोगिता ""1978 फीफा विश्व कप क्वालीफिकेशन"" है",Hindi,hi
+కంపోజర్(లు) సక్దటోన్ అయినప్పుడు మరియు అరేంజర్(లు) జిత్రకార్న్ మొంగ్కోల్తామ్ అయినప్పుడు శీర్షిక ఏమిటి?,"SELECT title FROM table_name_79 WHERE composer_s_ = ""sakdatorn"" AND arranger_s_ = ""jitrakorn mongkoltham""",Telugu,te
+1991 में चेवरोलेट इंजन के साथ किस चेसिस का उपयोग किया गया था?,"SELECT chassis FROM table_name_70 WHERE engine = ""chevrolet"" AND year = 1991",Hindi,hi
+What is the french word for the Russian word filtrovat (фильтровать)?,"SELECT french FROM table_15040_8 WHERE russian = ""filtrovat (фильтровать)""",original,original
+किस विपक्षी का परिणाम l 24–3 है?,"SELECT opponent FROM table_name_16 WHERE result = ""l 24–3""",Hindi,hi
+రాయ్ ఎమర్సన్‌కు ఎన్ని కెరీర్ టైటిల్స్ ఉన్నాయి?,"SELECT total_career_titles FROM table_23408094_14 WHERE player = ""Roy Emerson""",Telugu,te
+31 வயதில் இறந்த பெண் முதன்முதலில் எப்போது ஹிட்லரைத் தொடர்பு கொண்டார்?,"SELECT first_contact_with_hitler FROM table_name_60 WHERE age_at_death = ""31""",Tamil,ta
+36 ஜாக்சனில் உள்ள பள்ளி எது?,"SELECT school FROM table_name_41 WHERE county = ""36 jackson""",Tamil,ta
+बाल्ड ईगल स्टेट पार्क के लिए क्षेत्रफल एकड़ (हेक्टेयर) में क्या है?,"SELECT area_in_acres__ha_ FROM table_name_20 WHERE park_name = ""bald eagle state park""",Hindi,hi
+Find the names of all instructors in computer science department,SELECT name FROM instructor WHERE dept_name = 'Comp. Sci.',original,original
+किस विभाग में 6 वर्ष का अनुभव है?,"SELECT department FROM table_name_90 WHERE experience = ""6 years""",Hindi,hi
+12/11/03 తేదీన ఏ సినిమా గెలిచింది?,"SELECT recipient FROM table_name_78 WHERE date = ""12/11/03""",Telugu,te
+బ్యాక్ టు ఎర్త్‌కి ఎన్ని రీజియన్ 1లు ఉన్నాయి?,"SELECT COUNT(region_1) FROM table_25721_4 WHERE release = ""Back to Earth""",Telugu,te
+எந்த எதிராளிக்கு ட்ரவுட் (7-4) என்ற தோல்வி உள்ளது?,"SELECT opponent FROM table_name_53 WHERE loss = ""trout (7-4)""",Tamil,ta
+What is the average round of player Sammy Morris?,"SELECT AVG(round) FROM table_name_13 WHERE player = ""sammy morris""",original,original
+2007-ல் 3R செயல்திறனைக் கொண்டிருந்த 1998 ஆம் ஆண்டு போட்டி எது?,"2007 = ""3r"" என இருக்கும் இடத்தில் table_name_14 இலிருந்து 1998 ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+"9,535 హాజరు ఉన్న తేదీ ఏది?","SELECT date FROM table_name_73 WHERE attendance = ""9,535""",Telugu,te
+3-க்கு மேல் புள்ளிகள் பெற்ற மற்றும் 14-க்கு மேல் ஆட்டங்களை விளையாடிய அணியின் சராசரி தோல்விகள் என்ன?,SELECT AVG(lost) FROM table_name_65 WHERE points > 3 AND played > 14,Tamil,ta
+"Team ""Orlando"" అయినప్పుడు Location Attendance అంటే ఏమిటి?","SELECT location_attendance FROM table_name_16 WHERE team = ""orlando""",Telugu,te
+அசல் திரைப்படமான Zwartboek-க்குப் பயன்படுத்தப்பட்ட பரிந்துரை தலைப்பு என்ன?,"SELECT film_title_used_in_nomination FROM table_name_98 WHERE original_title = ""zwartboek""",Tamil,ta
+మొత్తం ఎన్ని రౌండ్లలో ఫలితం 'win' మరియు పద్ధతి 'n/a'గా ఉన్నాయి?,"SELECT COUNT(round) FROM table_name_12 WHERE res = ""win"" AND method = ""n/a""",Telugu,te
+లూయిస్ చిరాన్ గెలిచిన రేస్ ఏ తేదీన జరిగింది?,"SELECT date FROM table_name_81 WHERE winning_drivers = ""louis chiron""",Telugu,te
+Name the city of license with frequency of 103.5 mhz,"SELECT city_of_license FROM table_name_80 WHERE frequency = ""103.5 mhz""",original,original
+Jobing.com Arenaలో హాజరు ఎంత ఉంది?,"SELECT COUNT(attendance) FROM table_name_48 WHERE arena = ""jobing.com arena""",Telugu,te
+किस वर्ष की स्थिति 9वीं है?,"SELECT AVG(year) FROM table_name_63 WHERE position = ""9th""",Hindi,hi
+Who broadcasts in malaysia?,"SELECT broadcaster FROM table_name_12 WHERE territory = ""malaysia""",original,original
+ஜனவரி 24 அன்று அதிக ரிபவுண்ட்களை யார் எடுத்தார்கள்?,"SELECT high_rebounds FROM table_name_68 WHERE date = ""january 24""",Tamil,ta
+ఇటీవల పేరు పెట్టబడిన లక్షణాన్ని ఎప్పుడు పేరు పెట్టారు?,SELECT MAX(year_named) FROM table_16799784_13,Telugu,te
+మలేషియాలో ఎవరు ప్రసారం చేస్తారు?,"SELECT broadcaster FROM table_name_12 WHERE territory = ""malaysia""",Telugu,te
+कौन सा गोल सबसे कम है जिसके मैच 16 हैं और स्कोरर पार्क सांग-इन है?,"तालिका_name_92 से न्यूनतम (गोल) चुनें जहाँ मैच = ""16"" और स्कोरर = ""पार्क सांग-इन"" हो।",Hindi,hi
+சுற்று F எந்த இடத்தில் நடந்தது?,"SELECT venue FROM table_name_72 WHERE round = ""f""",Tamil,ta
+Which round was 2:30?,"SELECT round FROM table_name_45 WHERE time = ""2:30""",original,original
+"Location Attendance क्या है, जब Team ""Orlando"" हो?","SELECT location_attendance FROM table_name_16 WHERE team = ""orlando""",Hindi,hi
+కంప్యూటర్ సైన్స్ విభాగంలోని అన్ని ఇన్‌స్ట్రక్టర్ల పేర్లను కనుగొనండి,SELECT name FROM instructor WHERE dept_name = 'Comp. Sci.',Telugu,te
+ஆண்கள் இரட்டையர் பிரிவு வீரர் ஹைக்கி சோர்ஜ் மீலிஸ் மைஸ்டே எத்தனை ஆண்டுகள் விளையாடினார்?,"mens_doubles = ""Heiki Sorge Meelis Maiste"" என்ற அளவுகோலின் படி table_14903627_1 அட்டவணையிலிருந்து year-ஐ எண்ணுக.",Tamil,ta
+"எந்த இழப்புகள் 1101 என்ற எதிர்ப்பு மதிப்பையும், 0-ஐ விடக் குறைவான Bye மதிப்பையும் கொண்டுள்ளன?",table_name_52 என்ற அட்டவணையில் against = 1101 மற்றும் byes < 0 என்ற நிபந்தனைகளுக்கு ஏற்ப losses எண்ணிக்கையைத் தேர்ந்தெடுக்கவும்.,Tamil,ta
+"From what series was Tokio Jokio, directed by Norm McCabe?","SELECT series FROM table_name_35 WHERE director = ""norm mccabe"" AND title = ""tokio jokio""",original,original
+31 वर्ष की आयु में मृत्यु होने वाली महिला ने हिटलर से पहली बार कब संपर्क किया?,"SELECT first_contact_with_hitler FROM table_name_60 WHERE age_at_death = ""31""",Hindi,hi
+ஆங்கிலப் பாடல்கள் ஏதேனும் ஒன்றைக் கொண்டிருக்கும் அனைத்துக் கலைஞர்களின் பெயர்கள் மற்றும் அவர்களின் படைப்புகளின் எண்ணிக்கையைக் கண்டறியவும்.,"SELECT T1.artist_name, COUNT(*) FROM artist AS T1 JOIN song AS T2 ON T1.artist_name = T2.artist_name WHERE T2.languages = ""english"" GROUP BY T2.artist_name HAVING COUNT(*) >= 1",Tamil,ta
+9 अप्रैल को हुए खेल का अंतिम स्कोर क्या है?,"SELECT score FROM table_23248967_10 WHERE date = ""April 9""",Hindi,hi
+Which Lead has a Skip of pavol pitonak?,"SELECT lead FROM table_name_94 WHERE skip = ""pavol pitonak""",original,original
+"Which Date has an Attendance of 9,535?","SELECT date FROM table_name_73 WHERE attendance = ""9,535""",original,original
+"Who is the Winner, when the Loser is the Baltimore Colts, when the Location is Schaefer Stadium, and when the Result is 42-3?","SELECT winner FROM table_name_33 WHERE loser = ""baltimore colts"" AND location = ""schaefer stadium"" AND result = ""42-3""",original,original
+Jobing.com அரங்கில் வருகை எவ்வளவு?,"SELECT COUNT(attendance) FROM table_name_48 WHERE arena = ""jobing.com arena""",Tamil,ta
+ரஷ்ய சொல்லான filtruvat (фильтровать) என்பதற்கு பிரெஞ்சு சொல் என்ன?,"table_15040_8 இல் russian = ""filtrovat (фильтровать)"" என இருக்கும் இடத்தில் இருந்து french என்பதைத் தேர்ந்தெடுக்கவும்",Tamil,ta
+किस स्थान का परिणाम 13वां आया था और जिसमें 'Long Race' का अतिरिक्त विवरण था?,"SELECT venue FROM table_name_51 WHERE extra = ""long race"" AND result = ""13th""",Hindi,hi
+"307 కంటే ముందు ఉన్న ఎపిసోడ్ తేదీ ఏమిటి, దీని రన్ టైమ్ 5:48 మరియు విషయం P.T. Barnum?","పొడ్‌కాస్ట్_తేదీ ని table_name_92 నుండి ఎంచుకోండి ఇక్కడ ఎపిసోడ్_సంఖ్య < 307 AND చారిత్రక_సూచనలు = ""p.t. barnum"" AND రన్_టైమ్ = ""5:48""",Telugu,te
+क्या आप मुझे उन जीत का योग बता सकते हैं जहाँ क्लब 'abuls smiltene' है और गोल 18 से कम हैं?,"SELECT SUM(wins) FROM table_name_47 WHERE club = ""abuls smiltene"" AND goals_for < 18",Hindi,hi
+Which Supercopa Sudamericana 1992 has a Team of santos?,"SELECT supercopa_sudamericana_1992 FROM table_name_83 WHERE team = ""santos""",original,original
+"జాన్ లాయిడ్ సహచరుడు, క్లే కోర్టు మరియు ఫలితం 'గెలుపు' అని ఉన్న మ్యాచ్‌ల మొత్తం సంఖ్య ఎంత?","SELECT COUNT(opponents) FROM table_2151643_3 WHERE outcome = ""Winner"" AND partner = ""John Lloyd"" AND surface = ""Clay""",Telugu,te
+"1 ஸ்ட்ரோக் வெற்றி வித்தியாசத்தையும், உலக மூத்தோர் அழைப்புப் போட்டி (world seniors invitational) தொடரையும் கொண்ட துணை வெற்றியாளர்(கள்) யார்?","SELECT runner_s__up FROM table_name_34 WHERE margin_of_victory = ""1 stroke"" AND tournament = ""world seniors invitational""",Tamil,ta
+గోల్ తేడా 8 ఉన్న జట్టుకు మొత్తం ఎన్ని పాయింట్లు ఉన్నాయి?,SELECT SUM(points) FROM table_name_94 WHERE goal_difference = 8,Telugu,te
+"What is the date of the episode that is before 307, run time equals 5:48 and has P.T. Barnum as the topic?","SELECT podcast_date FROM table_name_92 WHERE episode_number < 307 AND historical_references = ""p.t. barnum"" AND run_time = ""5:48""",original,original
+மிக அதிகபட்சமான கட்டண வகையின் செலவு எவ்வளவு?,SELECT MAX(charge_amount) FROM Charges,Tamil,ta
+1991-ல் செவ்ரோலே எஞ்சினுடன் பயன்படுத்தப்பட்ட சேசிஸ் எது?,"SELECT chassis FROM table_name_70 WHERE engine = ""chevrolet"" AND year = 1991",Tamil,ta
+டென்வர் அணிக்கு 14-வது ஆட்டத்திற்குப் பிறகு அதிக ரீபவுண்ட்ஸ் என்ன?,"SELECT high_rebounds FROM table_name_74 WHERE game > 14 AND team = ""denver""",Tamil,ta
+Which Date had a Transfer fee of £8.8m?,"SELECT date FROM table_name_45 WHERE transfer_fee = ""£8.8m""",original,original
+What is the title for year 1991 and a date of March 21?,"SELECT title FROM table_name_87 WHERE year = 1991 AND date = ""march 21""",original,original
+கிரிட் 1 இன்ஜின் எத்தனை சுற்றுகளை ஓடியது?,"SELECT SUM(laps) FROM table_name_96 WHERE time_retired = ""engine"" AND grid = 1",Tamil,ta
+"जिनकी जीत (Wins) है और ड्रा (Draws) 3 से कम हैं तथा अंक (Points) 26 हैं, वे कौन हैं?",SELECT AVG(wins) FROM table_name_79 WHERE draws < 3 AND points = 26,Hindi,hi
+न्यू ऑरलियन्स सेंट्स के लिए खिलाड़ी का नाम बताएं,"SELECT player FROM table_2508633_2 WHERE nfl_team = ""New Orleans Saints""",Hindi,hi
+அல்பெர்டோ அஸ்காரி 7-க்குக் குறைவான கிரிட் நிலையில் 35 சுற்றுகளுக்கு மேல் ஓட்டிய காரை உருவாக்கியவர் யார்?,"SELECT constructor FROM table_name_4 WHERE grid < 7 AND laps > 35 AND driver = ""alberto ascari""",Tamil,ta
+"18 नवंबर, 1990 के लिए उपस्थिति संख्या क्या है?","SELECT attendance FROM table_name_38 WHERE date = ""november 18, 1990""",Hindi,hi
+డిమిట్రిస్ డయామంటిడిస్ ఆడినప్పుడు మొదటి జట్టు ఏది?,"SELECT COUNT(first_team) FROM table_26130295_3 WHERE player = ""Dimitris Diamantidis""",Telugu,te
+When was the Kymberly Paige the Centerfold?,"SELECT date FROM table_1566848_8 WHERE centerfold_model = ""Kymberly Paige""",original,original
+"Which Goals is the lowest one that has Matches of 16, and a Scorer of park sang-in?","SELECT MIN(goals) FROM table_name_92 WHERE matches = ""16"" AND scorer = ""park sang-in""",original,original
+How many region 1's did back to earth have?,"SELECT COUNT(region_1) FROM table_25721_4 WHERE release = ""Back to Earth""",original,original
+ఏ నగరంలో atcc రౌండ్ 1 సిరీస్ జరిగింది?,"సిరీస్ = ""atcc రౌండ్ 1"" అయినప్పుడు table_name_96 నుండి city___state ని ఎంచుకోండి",Telugu,te
+रूसी शब्द filtrovat (фильтровать) के लिए फ्रेंच शब्द क्या है?,"तालिका_15040_8 से french चुनें जहाँ russian = ""filtrovat (фильтровать)"" है",Hindi,hi
+అత్యంత తక్కువ సార్లు సంభవించే లావాదేవీ రకం కోడ్‌ను చూపించండి.,SELECT transaction_type_code FROM TRANSACTIONS GROUP BY transaction_type_code ORDER BY COUNT(*) LIMIT 1,Telugu,te
+What is the score of the Geelong away team?,"SELECT away_team AS score FROM table_name_18 WHERE away_team = ""geelong""",original,original
+what is the event when the opponent is yuji hisamatsu?,"SELECT event FROM table_name_9 WHERE opponent = ""yuji hisamatsu""",original,original
+6-2 ఎత్తు ఉన్న ఆటగాడు ఎవరు?,"SELECT player FROM table_name_9 WHERE height = ""6-2""",Telugu,te
+What city had a series of atcc round 1?,"SELECT city___state FROM table_name_96 WHERE series = ""atcc round 1""",original,original
+கோலிங்வுட்டுடன் விளையாடிய சொந்த அணி எது?,"SELECT home_team FROM table_name_73 WHERE away_team = ""collingwood""",Tamil,ta
+17 பிப்ரவரி 1900 அன்று 'a' என்ற இடத்தில் யாருடன் விளையாடப்பட்டது?,"SELECT opponent FROM table_name_43 WHERE venue = ""a"" AND date = ""17 february 1900""",Tamil,ta
++ 1:25.475 என்ற Time/Retired-உடன் தொடர்புடைய சுற்றுகள் எத்தனை?,"time_retired = ""+ 1:25.475"" என உள்ள table_name_62 அட்டவணையிலிருந்து laps-களின் எண்ணிக்கையை எண்ணுக.",Tamil,ta
+రెండు సిసిలీలకు చెందిన ఫెర్డినాండ్ I కుమార్తె అయిన రాణి భర్త ఎవరు?,"SELECT spouse FROM table_name_54 WHERE father = ""ferdinand i of the two sicilies""",Telugu,te
+What week was the Runner-up Lori McNeil?,"SELECT week_of FROM table_name_70 WHERE runner_up = ""lori mcneil""",original,original
+"What is the avg/g of Rhines, Chris, who has an effic greater than 73.95?","SELECT avg_g FROM table_name_70 WHERE effic > 73.95 AND name = ""rhines, chris""",original,original
+రానియా అల్ యస్సిన్ అని జన్మనామం కలిగిన రాజప్రతినిధి భాగస్వామి ఎవరు?,"SELECT spouse_to FROM table_name_27 WHERE born_as = ""rania al yassin""",Telugu,te
+How many documents have the status code done?,"SELECT COUNT(*) FROM Documents WHERE document_status_code = ""done""",original,original
+What is the lowest number of laps with a grid larger than 24?,SELECT MIN(laps) FROM table_name_14 WHERE grid > 24,original,original
+Which region in Saint-Simon-Les-Mines has a population smaller than 458?,"SELECT MAX(region) FROM table_name_9 WHERE name = ""saint-simon-les-mines"" AND population < 458",original,original
+वॉशिंगटन के घरेलू मैच का अंतिम स्कोर क्या था?,"SELECT result FROM table_28298589_4 WHERE home_team = ""Washington""",Hindi,hi
+गिटार हीरो ट्रैक पैक 1 वाले सिंगल/पैक के कलाकार का नाम क्या है?,"SELECT artist FROM table_name_41 WHERE single___pack = ""guitar hero track pack 1""",Hindi,hi
+QM-261 என்ற பாடத்திட்டத்தின் விவரம் மற்றும் கடன் மதிப்பைக் கண்டறியவும்?,"SELECT crs_credit, crs_description FROM course WHERE crs_code = 'QM-261'",Tamil,ta
+"తేదీ ""డిసెంబర్ 23"" అయినప్పుడు, సగటు గేమ్ ఎంత?","SELECT AVG(game) FROM table_name_58 WHERE date = ""december 23""",Telugu,te
+Which Country has a Label of Toshiba-emi and a Catalog of vjcp-68403?,"SELECT country FROM table_name_95 WHERE label = ""toshiba-emi"" AND catalog = ""vjcp-68403""",original,original
+टोनी स्टीवर्ट की विजेता शेवरले इम्पाला की औसत गति क्या थी?,"SELECT avg_speed FROM table_name_47 WHERE winning_driver = ""tony stewart"" AND make = ""chevrolet impala""",Hindi,hi
+1.0.12 విడుదల యొక్క వెర్షన్ ఏమిటి?,"SELECT version FROM table_28540539_2 WHERE release = ""1.0.12""",Telugu,te
+QM-261 पाठ्यक्रम का विवरण और श्रेय ज्ञात करें?,"SELECT crs_credit, crs_description FROM course WHERE crs_code = 'QM-261'",Hindi,hi
+அவர் 10-ல் தொடங்கும்போது எத்தனை வெற்றிகளைப் பெறுகிறார்?,SELECT wins FROM table_2169966_1 WHERE starts = 10,Tamil,ta
+సిట్రస్ బౌల్‌లో ఏ నగరం ABCలో ప్రసారం చేయబడింది?,"SELECT city FROM table_16046689_29 WHERE stadium = ""Citrus Bowl"" AND television = ""ABC""",Telugu,te
+उस वर्ष की कुल संख्या क्या है जब Call of Duty 4: Modern Warfare गेम था?,"SELECT COUNT(year) FROM table_name_55 WHERE game = ""call of duty 4: modern warfare""",Hindi,hi
+What is the total round of the rb player from Purdue with a pick less than 3?,"SELECT COUNT(round) FROM table_name_76 WHERE position = ""rb"" AND college = ""purdue"" AND pick < 3",original,original
+Who was the winner when Katsuyuki Hiranaka had the fastest lap?,"SELECT winner FROM table_name_89 WHERE fastest_lap = ""katsuyuki hiranaka""",original,original
+టెక్సాస్ టెక్ కోసం QB స్థానంలో ఉన్న ఆటగాడు ఎవరు?,"SELECT player FROM table_name_84 WHERE pos = ""qb"" AND college = ""texas tech""",Telugu,te
+What is the enrollment of the school whose mascot is hot dogs?,"SELECT SUM(enrollment) FROM table_name_53 WHERE mascot = ""hot dogs""",original,original
+Back to Earth के कितने region 1 थे?,"SELECT COUNT(region_1) FROM table_25721_4 WHERE release = ""Back to Earth""",Hindi,hi
+"जब स्थान 4 से अधिक हो, गोल किए गए 12 हों और अंक 4 से अधिक हों, तो हार की न्यूनतम संख्या क्या है?",SELECT MIN(lost) FROM table_name_72 WHERE place > 4 AND goals_scored = 12 AND points > 4,Hindi,hi
+Which of the radio stations has the organization of ente público radio televisión madrid (eprtvm)?,"SELECT radio_stations FROM table_23143607_1 WHERE organization = ""Ente Público Radio Televisión Madrid (EPRTVM)""",original,original
+సెప్టెంబర్ 25న వారు ట్విన్స్‌తో ఆడినప్పుడు స్వంత జట్టు రికార్డు ఏమిటి?,"SELECT record FROM table_name_57 WHERE opponent = ""twins"" AND date = ""september 25""",Telugu,te
+24 కంటే ఎక్కువ గ్రిడ్‌తో ఉన్న అత్యల్ప ల్యాప్‌ల సంఖ్య ఎంత?,గ్రిడ్ > 24 అయిన table_name_14 నుండి MIN(laps) ని ఎంచుకోండి,Telugu,te
+சராசரி இன்வாய்ஸ் அளவின் அடிப்படையில் முதல் 10 நாடுகளின் பட்டியல். நாட்டின் பெயர் மற்றும் சராசரி இன்வாய்ஸ் அளவைப் பட்டியலிடவும்.,"SELECT billing_country, AVG(total) FROM invoices GROUP BY billing_country ORDER BY AVG(total) DESC LIMIT 10",Tamil,ta
+वेस्टर्न मिशिगन कॉलेज से 8 से कम पिक वाले खेल का कुल योग क्या है?,"SELECT SUM(overall) FROM table_name_23 WHERE pick < 8 AND college = ""western michigan""",Hindi,hi
+எந்த ஆண்டு 54 (73) புள்ளிகளைக் கொண்டுள்ளது?,"SELECT SUM(year) FROM table_name_55 WHERE pts = ""54 (73)""",Tamil,ta
+What was the score when 7260 people attended the game?,SELECT score FROM table_20745746_1 WHERE attendance = 7260,original,original
+मध्यवर्ती के लिए अधिकतम सीमा तापमान का नाम बताएं,"SELECT maximum_ceiling_temperature FROM table_1538516_1 WHERE temperature_classification = ""Intermediate""",Hindi,hi
+"Can you tell me the sum of Wins that has the Club of abuls smiltene, and the Goals smaller than 18?","SELECT SUM(wins) FROM table_name_47 WHERE club = ""abuls smiltene"" AND goals_for < 18",original,original
+"வெற்றியாளர் என்ற முடிவு, ஜான் லாய்டின் கூட்டாளி மற்றும் களிமண் பரப்பு ஆகியவற்றைக் கொண்ட மொத்த போட்டிகளின் எண்ணிக்கை என்ன?","SELECT COUNT(opponents) FROM table_2151643_3 WHERE outcome = ""Winner"" AND partner = ""John Lloyd"" AND surface = ""Clay""",Tamil,ta
+"கோல்ட் கோஸ்ட், பெர்த், ஆக்லாந்து மற்றும் சிட்னி ஆகியவை 'இல்லை' என இருக்கும்போது மெல்போர்னுக்கான முடிவு என்ன?","gold_coast = ""no"" AND perth = ""no"" AND auckland = ""no"" AND sydney = ""no"" என இருக்கும்போது table_name_1 இலிருந்து melbourne ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+"அணி 2 வெண்கலப் பதக்கங்களையும், 5-க்கு மேற்பட்ட வெள்ளிப் பதக்கங்களையும் பெற்றபோது, மொத்த தங்கப் பதக்கங்களின் எண்ணிக்கை என்ன?",SELECT COUNT(gold) FROM table_name_93 WHERE bronze = 2 AND silver > 5,Tamil,ta
+कुल कितने राउंड ऐसे हैं जिनका परिणाम 'win' है और विधि 'n/a' है?,"SELECT COUNT(round) FROM table_name_12 WHERE res = ""win"" AND method = ""n/a""",Hindi,hi
+వ్యాపారవేత్తలు కాని వ్యక్తుల పేర్లను జాబితా చేయండి.,వ్యాపారవేత్తలు కాని వ్యక్తుల పేర్లను పొందడానికి SQL ప్రశ్న: SELECT Name FROM people WHERE People_ID NOT IN (SELECT People_ID FROM entrepreneur),Telugu,te
+சித்திரைக்குரிய இராசிப் பெயரைக் கூறுங்கள்,"SELECT sign_of_zodiac FROM table_169955_1 WHERE tamil_calendar = ""சித்திரை""",Tamil,ta
+நார்ம் மக்கேப் இயக்கிய 'டோக்கியோ ஜோக்கியோ' எந்தத் தொடரைச் சார்ந்தது?,"SELECT series FROM table_name_35 WHERE director = ""norm mccabe"" AND title = ""tokio jokio""",Tamil,ta
+What's the production if the technology is sodium-sulfur batteries and yes to toxic materials?,"SELECT in_production FROM table_name_39 WHERE toxic_materials = ""yes"" AND technology = ""sodium-sulfur batteries""",original,original
+"முறை submission (armbar) ஆகவும், ஜெஃப் கிப்சன் எதிராளியாகவும் இருந்த நிகழ்வு எது?","SELECT event FROM table_name_67 WHERE method = ""submission (armbar)"" AND opponent = ""jeff gibson""",Tamil,ta
+रानिया अल यासिन के रूप में जन्मी सहचारिणी के जीवनसाथी कौन थे?,"SELECT spouse_to FROM table_name_27 WHERE born_as = ""rania al yassin""",Hindi,hi
+बिग होल ट्रैक्ट 8 (दक्षिण) आधिकारिक नाम वाले और 27.82 वर्ग किमी से अधिक क्षेत्रफल वाली आबादी सबसे कम कितनी है?,"SELECT MIN(population) FROM table_name_50 WHERE official_name = ""big hole tract 8 (south)"" AND area_km_2 > 27.82",Hindi,hi
+கணினி அறிவியல் துறையில் உள்ள அனைத்து விரிவுரையாளர்களின் பெயர்களையும் கண்டறியவும்,SELECT name FROM instructor WHERE dept_name = 'Comp. Sci.',Tamil,ta
+మధ్యస్థాయికి అత్యధిక పైకప్పు ఉష్ణోగ్రతను పేర్కొనండి,"SELECT maximum_ceiling_temperature FROM table_1538516_1 WHERE temperature_classification = ""Intermediate""",Telugu,te
+23 दिसंबर की तारीख के लिए औसत गेम क्या है?,"SELECT AVG(game) FROM table_name_58 WHERE date = ""december 23""",Hindi,hi
+DWBL என்ற அழைப்புக்குறியுடன் கூடிய மெட்ரோ மனிலா அதிர்வெண்ணின் பிராண்டிங் என்ன?,"location = ""metro manila"" AND callsign = ""dwbl"" என இருக்கும் போது table_name_19 இலிருந்து branding ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+రన్నరప్ అలెగ్జాండ్రా ఫ్యూసై విల్ట్రూడ్ ప్రోబ్స్ట్ అయినప్పుడు సెమీ ఫైనలిస్టులు ఎవరు?,"SELECT semi_finalists FROM table_name_92 WHERE runner_up = ""alexandra fusai wiltrud probst""",Telugu,te
+"స్థానం 2 కంటే తక్కువగా మరియు డ్రా అయిన ఆటలు 4 కంటే తక్కువగా ఉన్నప్పుడు, ఆడిన ఆటల అత్యధిక సంఖ్య ఎంత?",SELECT MAX(played) FROM table_name_13 WHERE position < 2 AND drawn < 4,Telugu,te
+Tell me the date for 2010 fifa world cup qualification,"SELECT date FROM table_name_85 WHERE competition = ""2010 fifa world cup qualification""",original,original
+ராய் எமர்சனுக்கு எத்தனை தொழில்முறை பட்டங்கள் உள்ளன?,"SELECT total_career_titles FROM table_23408094_14 WHERE player = ""Roy Emerson""",Tamil,ta
+What day is south melbourne the away side?,"SELECT date FROM table_name_21 WHERE away_team = ""south melbourne""",original,original
+What is the total number of gold medals when the team got 2 bronze and more than 5 silver medals?,SELECT COUNT(gold) FROM table_name_93 WHERE bronze = 2 AND silver > 5,original,original
+"सबसे अधिक संख्या में उड़ानों वाले हवाई अड्डे का id, नाम और IATA कोड क्या है?","SELECT T1.id, T1.name, T1.IATA FROM airport AS T1 JOIN flight AS T2 ON T1.id = T2.airport_id GROUP BY T2.id ORDER BY COUNT(*) DESC LIMIT 1",Hindi,hi
+"What College/junior/club team has a Position of centre, and pick is #22?","SELECT college_junior_club_team FROM table_name_31 WHERE position = ""centre"" AND pick__number = ""22""",original,original
+"विरोधी टीमें क्या हैं, जब स्थिति ""टेस्ट मैच"" है और जब तिथि ""25/11/2000"" है?","टेबल_नाम_96 से विरोधी_टीमें चुनें जहाँ स्थिति = ""टेस्ट मैच"" और तिथि = ""25/11/2000"" है",Hindi,hi
+రాండ్ F ఏ వేదికలో జరిగింది?,"SELECT venue FROM table_name_72 WHERE round = ""f""",Telugu,te
+Rasmussen Reports का स्रोत कब रहा है?,"SELECT date FROM table_name_39 WHERE source = ""rasmussen reports""",Hindi,hi
+दिमित्रिस डायमैंटिडिस के खेलने के समय पहली टीम कौन सी थी?,"SELECT COUNT(first_team) FROM table_26130295_3 WHERE player = ""Dimitris Diamantidis""",Hindi,hi
+2006-ல் விளையாடிய வீரரின் நிலை என்ன?,"SELECT position FROM table_11734041_11 WHERE years_for_rockets = ""2006""",Tamil,ta
+"What is the event when the method was submission (armbar), and Jeff Gibson was the opponent?","SELECT event FROM table_name_67 WHERE method = ""submission (armbar)"" AND opponent = ""jeff gibson""",original,original
+"దేశం ""స్కాట్లాండ్"" అయినప్పుడు స్కోరు ఎంత?","SELECT score FROM table_name_47 WHERE country = ""scotland""",Telugu,te
+"कुल कितने मैचों का परिणाम 'Winner' था, जिनमें जॉन लॉयड साझेदार थे और सतह क्ले थी?","SELECT COUNT(opponents) FROM table_2151643_3 WHERE outcome = ""Winner"" AND partner = ""John Lloyd"" AND surface = ""Clay""",Hindi,hi
+76-வது ஆட்டத்தில் உயர் ரீபவுண்ட்களுக்காக எத்தனை வெவ்வேறு முடிவுகள் இருந்தன?,SELECT COUNT(high_rebounds) FROM table_27756314_11 WHERE game = 76,Tamil,ta
+In which venue was round F?,"SELECT venue FROM table_name_72 WHERE round = ""f""",original,original
+రస్ముసెన్ రిపోర్ట్స్ యొక్క మూలం ఎప్పుడు ఉంది?,"SELECT date FROM table_name_39 WHERE source = ""రస్ముసెన్ రిపోర్ట్స్""",Telugu,te
+2010 ఫీఫా ప్రపంచ కప్ అర్హతల తేదీని నాకు చెప్పండి,"SELECT date FROM table_name_85 WHERE competition = ""2010 fifa world cup qualification""",Telugu,te
+"சராசரியாக எதிர்த்து (against) உள்ள மதிப்பு என்ன? இதில் வரைந்த ஆட்டங்கள் (drawn) 7-க்குக் குறைவாகவும், புள்ளிகள் (points) 22-க்கு அதிகமாகவும், ஆடப்பட்ட ஆட்டங்கள் (played) 19-மாகவும் இருக்க வேண்டும்.",SELECT AVG(against) FROM table_name_66 WHERE drawn < 7 AND points > 22 AND played = 19,Tamil,ta
+"किस देश का घनत्व (प्रति किमी²) 6,814 है?","SELECT country FROM table_name_32 WHERE density__per_km²_ = ""6,814""",Hindi,hi
+"நவம்பர் 18, 1990 அன்றைய வருகை எண்கள் என்ன?","date = ""நவம்பர் 18, 1990"" எனில் table_name_38 இலிருந்து வருகையைத் தேர்ந்தெடுக்கவும்",Tamil,ta
+8 के गोल अंतर वाली टीम के कुल कितने अंक हैं?,SELECT SUM(points) FROM table_name_94 WHERE goal_difference = 8,Hindi,hi
+"సగటు against ఎంత ఉంది, దీనిలో drawn 7 కంటే తక్కువ, points 22 కంటే ఎక్కువ మరియు played 19 ఉన్నాయి?",SELECT AVG(against) FROM table_name_66 WHERE drawn < 7 AND points > 22 AND played = 19,Telugu,te
+"तारीख क्या है, जब घरेलू टीम ""एवर्टन"" है?","SELECT date FROM table_name_6 WHERE home_team = ""everton""",Hindi,hi
+"जिस तारीख को जीलॉग मेहमान टीम के रूप में खेल रहा हो, वह कौन सी है?","SELECT date FROM table_name_63 WHERE away_team = ""geelong""",Hindi,hi
+எந்த நாட்டில் Toshiba-emi என்ற லேபிளும் vjcp-68403 என்ற கேட்டலாக் எண்ணும் உள்ளன?,"SELECT country FROM table_name_95 WHERE label = ""toshiba-emi"" AND catalog = ""vjcp-68403""",Tamil,ta
+Score of 108-85 is what lowest game?,"SELECT MIN(game) FROM table_name_77 WHERE score = ""108-85""",original,original
+When was the most recently named feature named?,SELECT MAX(year_named) FROM table_16799784_13,original,original
+எந்த தேதியில் £8.8m இடமாற்றக் கட்டணம் இருந்தது?,"SELECT date FROM table_name_45 WHERE transfer_fee = ""£8.8m""",Tamil,ta
+Which Year has a Position of 9th?,"SELECT AVG(year) FROM table_name_63 WHERE position = ""9th""",original,original
+న్యూ ఆర్లీన్స్ సెయింట్స్ జట్టులోని ఆటగాడి పేరు చెప్పండి,"SELECT player FROM table_2508633_2 WHERE nfl_team = ""New Orleans Saints""",Telugu,te
+What is the background of the candidate daniel phillips?,"SELECT background FROM table_26263322_1 WHERE candidate = ""Daniel Phillips""",original,original
+రష్యన్ పదం filtrovat (фильтровать) కు ఫ్రెంచ్ పదం ఏమిటి?,"SELECT french FROM table_15040_8 WHERE russian = ""filtrovat (фильтровать)""",Telugu,te
+"పాట యొక్క సాహిత్యం ప్రేమ థీమ్‌ను కలిగి ఉండి, పాట నిడివి 3:50 ఉన్నప్పుడు, మొత్తం సాహిత్య రచయితల సంఖ్య ఎంత?","SELECT COUNT(lyricist) FROM table_10416547_1 WHERE lyrics_theme_style = ""Romance"" AND duration = ""3:50""",Telugu,te
+செயின்ட்-சைமன்-லெஸ்-மைன்ஸில் எந்தப் பகுதியின் மக்கள்தொகை 458-ஐ விடக் குறைவாக உள்ளது?,"SELECT MAX(region) FROM table_name_9 WHERE name = ""saint-simon-les-mines"" AND population < 458",Tamil,ta
+சாண்டோ தோமஸ் கல்லூரியில் பயின்ற வீரருக்கான பிபிஏ அணி எது?,"SELECT pba_team FROM table_name_50 WHERE college = ""santo tomas""",Tamil,ta
+மைய நிலையில் உள்ள மற்றும் தேர்வு எண் 22 ஆக உள்ள கல்லூரி/இளநிலை/கிளப் அணி எது?,"SELECT college_junior_club_team FROM table_name_31 WHERE position = ""centre"" AND pick__number = ""22""",Tamil,ta
+கிடைக்கக்கூடிய அறைகள் உள்ள தனித்துவமான தொகுதி குறியீடுகள் யாவை?,SELECT DISTINCT blockcode FROM room WHERE unavailable = 0,Tamil,ta
+108-85 का स्कोर किस सबसे कम गेम का है?,"SELECT MIN(game) FROM table_name_77 WHERE score = ""108-85""",Hindi,hi
+"அதிகப்படியான விமானங்களைக் கொண்ட விமான நிலையத்தின் id, பெயர் மற்றும் IATA குறியீடு என்ன?","SELECT T1.id, T1.name, T1.IATA FROM airport AS T1 JOIN flight AS T2 ON T1.id = T2.airport_id GROUP BY T2.id ORDER BY COUNT(*) DESC LIMIT 1",Tamil,ta
+36 जैक्सन में कौन सा स्कूल है?,"SELECT school FROM table_name_41 WHERE county = ""36 jackson""",Hindi,hi
+What is the area in acres (ha) for the park bald eagle state park?,"SELECT area_in_acres__ha_ FROM table_name_20 WHERE park_name = ""bald eagle state park""",original,original
+"दो सिसिली के फर्डिनेंड प्रथम की पुत्री जो रानी है, उसके जीवनसाथी कौन हैं?","SELECT spouse FROM table_name_54 WHERE father = ""ferdinand i of the two sicilies""",Hindi,hi
+"What are the Attendance numbers for november 18, 1990?","SELECT attendance FROM table_name_38 WHERE date = ""november 18, 1990""",original,original
+20 फिक्स्चर वाले राउंड की मुख्य तारीख क्या थी?,SELECT main_date FROM table_name_81 WHERE number_of_fixtures = 20,Hindi,hi
+Name the most ceiling temperature for intermediate,"SELECT maximum_ceiling_temperature FROM table_1538516_1 WHERE temperature_classification = ""Intermediate""",original,original
+ఏ నెలలో ఎక్కువ హ్యాపీ అవర్స్ ఉంటాయి?,SELECT MONTH FROM happy_hour GROUP BY MONTH ORDER BY COUNT(*) DESC LIMIT 1,Telugu,te
+எந்தப் பதிவில் 61 என்ற ஆட்டம் உள்ளது?,SELECT record FROM table_name_56 WHERE game = 61,Tamil,ta
+How many laps did the grid 1 engine have?,"SELECT SUM(laps) FROM table_name_96 WHERE time_retired = ""engine"" AND grid = 1",original,original
+எந்த மாதத்தில் அதிகபட்ச மகிழ்ச்சியான நேரங்கள் உள்ளன?,SELECT MONTH FROM happy_hour GROUP BY MONTH ORDER BY COUNT(*) DESC LIMIT 1,Tamil,ta
++8 சுற்றுகள் நேரம்/ஓய்வு பெற்றதற்கான சுற்றுகளைச் சொல்லுங்கள்,"SELECT laps FROM table_name_35 WHERE time_retired = ""+8 laps""",Tamil,ta
+"27.82 కిలోమీటర్ల కంటే ఎక్కువ వైశాల్యం కలిగి, అధికారిక నామం 'Big Hole Tract 8 (south)'గా ఉన్న ప్రాంతాలలో అత్యల్ప జనాభా ఎంత?","SELECT MIN(population) FROM table_name_50 WHERE official_name = ""big hole tract 8 (south)"" AND area_km_2 > 27.82",Telugu,te
+"1 ఓడిపోయే బోనస్, 148 పాయింట్లతో ఓడిపోయినది ఏమిటి?","SELECT lost FROM table_name_32 WHERE losing_bonus = ""1"" AND points_for = ""148""",Telugu,te
+"जब टीम ने 2 कांस्य पदक और 5 से अधिक रजत पदक प्राप्त किए, तो स्वर्ण पदकों की कुल संख्या क्या है?",SELECT COUNT(gold) FROM table_name_93 WHERE bronze = 2 AND silver > 5,Hindi,hi
+What is the Date of the game with a Loss of Leneveu (1–0–1)?,"SELECT date FROM table_name_75 WHERE loss = ""leneveu (1–0–1)""",original,original
+"What is Opposing Teams, when Status is ""Test Match"", and when Date is ""25/11/2000""?","SELECT opposing_teams FROM table_name_96 WHERE status = ""test match"" AND date = ""25/11/2000""",original,original
+What circuit has qualifying as the session?,"SELECT circuit FROM table_name_77 WHERE session = ""qualifying""",original,original
+Find the description and credit for the course QM-261?,"SELECT crs_credit, crs_description FROM course WHERE crs_code = 'QM-261'",original,original
+2008 ஆம் ஆண்டு CAMRA ரீடிங் கிளை பீர் விழாவில் வெள்ளிப் பதக்கம் வென்ற பீர் எது?,"SELECT beer_name FROM table_name_33 WHERE prize = ""silver medal"" AND competition = ""camra reading branch beer festival"" AND year = 2008",Tamil,ta
+ரானியா அல் யாசின் எனப் பிறந்த துணைவியின் கணவர் யார்?,"SELECT spouse_to FROM table_name_27 WHERE born_as = ""rania al yassin""",Tamil,ta
+HOW MANY YEARS DID MENS DOUBLES PLAYER HEIKI SORGE MEELIS MAISTE PLAY?,"SELECT COUNT(year) FROM table_14903627_1 WHERE mens_doubles = ""Heiki Sorge Meelis Maiste""",original,original
+2008 में कैमरा रीडिंग ब्रांच बीयर फेस्टिवल में किस बीयर ने रजत पदक जीता?,"SELECT beer_name FROM table_name_33 WHERE prize = ""रजत पदक"" AND competition = ""कैमरा रीडिंग ब्रांच बीयर फेस्टिवल"" AND year = 2008",Hindi,hi
+w 20-19 ఎప్పుడు జరిగింది?,"ఫలితం ""w 20-19"" అయిన తేదీని table_name_72 నుండి ఎంచుకోండి",Telugu,te
+Who was the spouse of the consort who was born as rania al yassin?,"SELECT spouse_to FROM table_name_27 WHERE born_as = ""rania al yassin""",original,original
+"Which Date had an Outcome of runner-up, and a Surface of carpet?","SELECT date FROM table_name_85 WHERE outcome = ""runner-up"" AND surface = ""carpet""",original,original
+किस चेसिस के 0 से अधिक अंक हैं?,SELECT chassis FROM table_name_40 WHERE points > 0,Hindi,hi
+வேட்பாளர் டேனியல் ஃபிலிப்ஸின் பின்னணி என்ன?,"SELECT background FROM table_26263322_1 WHERE candidate = ""Daniel Phillips""",Tamil,ta
+అత్యంత చిన్న సంస్థ పేరును కనుగొనండి.,SELECT organization_name FROM organizations ORDER BY date_formed DESC LIMIT 1,Telugu,te
+"जब देश ""स्कॉटलैंड"" है, तो स्कोर क्या है?","SELECT score FROM table_name_47 WHERE country = ""scotland""",Hindi,hi
+"जब कात्सुयुकी हिरानाका का सबसे तेज़ लैप था, तब विजेता कौन था?","SELECT winner FROM table_name_89 WHERE fastest_lap = ""katsuyuki hiranaka""",Hindi,hi
+"స్థానం 4 కంటే ఎక్కువగా ఉన్నప్పుడు, సాధించిన గోల్స్ 12 మరియు పాయింట్లు 4 కంటే ఎక్కువగా ఉన్నప్పుడు, అత్యల్ప ఓటములు ఎంత?",SELECT MIN(lost) FROM table_name_72 WHERE place > 4 AND goals_scored = 12 AND points > 4,Telugu,te
+1972కు ముందు 200 మీటర్ల అదనపు దూరంతో జరిగిన టోర్నమెంట్ ఏది?,"SELECT tournament FROM table_name_14 WHERE extra = ""200 m"" AND year < 1972",Telugu,te
+25 सितंबर को जब उन्होंने ट्विंस के खिलाफ खेला तो घरेलू टीम का रिकॉर्ड क्या था?,"SELECT record FROM table_name_57 WHERE opponent = ""twins"" AND date = ""september 25""",Hindi,hi
+இரண்டாம் இடத்தைப் பிடித்த லோரி மக்நீல் எந்த வாரத்தில் இருந்தார்?,"SELECT week_of FROM table_name_70 WHERE runner_up = ""lori mcneil""",Tamil,ta
+35 పాయింట్లు ఉన్న స్థానాల మొత్తం ఎంత?,SELECT SUM(place) FROM table_name_52 WHERE points = 35,Telugu,te
+Which Country has a Score of 70-68-70-68=276?,SELECT country FROM table_name_43 WHERE score = 70 - 68 - 70 - 68 = 276,original,original
+అత్యధిక ఆదాయం ఉన్న పోకర్ ఆటగాడి డబ్బు ర్యాంక్ ఎంత?,SELECT Money_Rank FROM poker_player ORDER BY Earnings DESC LIMIT 1,Telugu,te
+தரவரிசையில் 2-வது இடத்தில் உள்ள Joyus Housing-க்கு குறைந்தபட்சம் எத்தனை தளங்கள் உள்ளன?,"SELECT MIN(floors) FROM table_name_59 WHERE name = ""joyus housing"" AND rank < 2",Tamil,ta
+"எந்த தேதியில் முடிவு இரண்டாம் இடமாகவும், மேற்பரப்பு கார்பெட்டாகவும் இருந்தது?","SELECT date FROM table_name_85 WHERE outcome = ""runner-up"" AND surface = ""carpet""",Tamil,ta
+எந்த இடத்தில் நடைபெற்ற போட்டியில் எதிரணி டென்வர் நகெட்ஸ் ஆக உள்ளது?,"SELECT location_attendance FROM table_name_66 WHERE opponent = ""at denver nuggets""",Tamil,ta
+कोलिंगवुड के खिलाफ खेलने वाली घरेलू टीम कौन थी?,"SELECT home_team FROM table_name_73 WHERE away_team = ""collingwood""",Hindi,hi
+பிரேசிலிய ஜியு-ஜிட்சு பயன்படுத்தும் மாஸ்டரைக் கொண்ட அத்தியாயம் எப்போது ஒளிபரப்பப்பட்டது?,"மartial_art_style = ""Brazilian Jiu-Jitsu"" என்ற அடிப்படையில் table_14937957_1 இலிருந்து original_airdate ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+abuls smiltene క్లబ్‌కు సంబంధించిన మరియు 18 కంటే తక్కువ గోల్స్ ఉన్న విజయాల మొత్తాన్ని మీరు చెప్పగలరా?,"SELECT SUM(wins) FROM table_name_47 WHERE club = ""abuls smiltene"" AND goals_for < 18",Telugu,te
+35 புள்ளிகளைக் கொண்ட இடங்களின் கூட்டுத்தொகை என்ன?,SELECT SUM(place) FROM table_name_52 WHERE points = 35,Tamil,ta
+रिमिक्स एल्बम वाले संस्करण का वर्ष कौन सा था?,"SELECT year FROM table_name_76 WHERE album = ""remixes""",Hindi,hi
+எந்த நகரத்தில் ATCC சுற்று 1 தொடர் நடைபெற்றது?,"SELECT city___state FROM table_name_96 WHERE series = ""atcc round 1""",Tamil,ta
+what are the seasons for no 3?,"SELECT seasons FROM table_23886181_1 WHERE no = ""3""",original,original
+Name the total number of air dates for 102 episode,"SELECT COUNT(original_air_date) FROM table_15584067_7 WHERE no_in_series = ""102""",original,original
+खिलाड़ी सैमी मॉरिस का औसत राउंड क्या है?,"SELECT AVG(round) FROM table_name_13 WHERE player = ""sammy morris""",Hindi,hi
+done என்ற நிலைக் குறியீட்டைக் கொண்ட ஆவணங்கள் எத்தனை?,"SELECT COUNT(*) FROM Documents WHERE document_status_code = ""done""",Tamil,ta
+வீரர் சாமி மோரிஸின் சராசரி சுற்று என்ன?,"SELECT AVG(round) FROM table_name_13 WHERE player = ""sammy morris""",Tamil,ta
+"స్థితి ""టెస్ట్ మ్యాచ్"" అని మరియు తేదీ ""25/11/2000"" అని ఉన్నప్పుడు, ఎదుటి జట్లు ఏవి?","SELECT opposing_teams FROM table_name_96 WHERE status = ""test match"" AND date = ""25/11/2000""",Telugu,te
+54 (73) పాయింట్లు ఉన్న సంవత్సరం ఏది?,"SELECT SUM(year) FROM table_name_55 WHERE pts = ""54 (73)""",Telugu,te
+उन खिलाड़ियों का देश कोड और पहला नाम क्या है जिन्होंने WTA Championships और Australian Open दोनों टूर्नामेंट जीते?,"SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'WTA Championships' INTERSECT SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'Australian Open'",Hindi,hi
+పద్ధతి సమర్పణ (ఆర్మ్‌బార్) అయినప్పుడు మరియు జెఫ్ గిబ్సన్ ప్రత్యర్థి అయినప్పుడు జరిగిన ఈవెంట్ ఏది?,"పద్ధతి = ""సమర్పణ (ఆర్మ్‌బార్)"" మరియు ప్రత్యర్థి = ""జెఫ్ గిబ్సన్"" అయినప్పుడు table_name_67 నుండి ఈవెంట్‌ను ఎంచుకోండి",Telugu,te
+"यदि तकनीक सोडियम-सल्फर बैटरियां हैं और विषाक्त पदार्थों के लिए हां है, तो उत्पादन क्या है?","table_name_39 से in_production का चयन करें जहाँ toxic_materials = ""yes"" AND technology = ""sodium-sulfur batteries"" हो",Hindi,hi
+"what is the least lost when the place is higher than 4, goals scored is 12 and points is more than 4?",SELECT MIN(lost) FROM table_name_72 WHERE place > 4 AND goals_scored = 12 AND points > 4,original,original
+கிளெப் ஸ்டேடியன் என்ற உள்நாட்டு மைதானம் எந்த நகரில் அமைந்துள்ளது?,"SELECT home_city FROM table_2522473_1 WHERE home_ground = ""கிளெப் ஸ்டேடியன்""",Tamil,ta
+கீலாங் அணி விருந்தினர் அணியாக இருந்த தேதி எது?,"SELECT date FROM table_name_63 WHERE away_team = ""geelong""",Tamil,ta
+"எம்எல்எஸ் கோப்பை இரண்டாம் இடத்தைப் பிடித்த அணியும், எம்எல்எஸ் கோப்பை வெற்றியாளர் ரியல் சால்ட் லேக் அணியும் இருந்த போது, ஷீல்ட் வெற்றியாளர் யார்?","SELECT mls_cup_runner_up FROM table_11148572_1 WHERE mls_cup_winner = ""Real Salt Lake""",Tamil,ta
+विम्बलडन टूर्नामेंट में 2009 में 1r और 2011 में 2r होने पर 2007 का मान क्या है?,"SELECT 2007 FROM table_name_36 WHERE 2009 = ""1r"" AND 2011 = ""2r"" AND tournament = ""wimbledon""",Hindi,hi
+"Total for 1994, 1997 years won?","SELECT SUM(total) FROM table_name_33 WHERE year_s__won = ""1994, 1997""",original,original
+திசம்பர் 23 ஆம் தேதியில் சராசரி விளையாட்டு என்ன?,"SELECT AVG(game) FROM table_name_58 WHERE date = ""december 23""",Tamil,ta
+గిటార్ హీరో ట్రాక్ ప్యాక్ 1 సింగిల్/ప్యాక్ కలిగిన కళాకారుడి పేరు ఏమిటి?,"SELECT artist FROM table_name_41 WHERE single___pack = ""guitar hero track pack 1""",Telugu,te
+"मेहमान टीम स्विंडन टाउन का टाई नंबर रीप्ले के रूप में सूचीबद्ध था, जिसमें उपस्थिति क्या थी?","SELECT attendance FROM table_name_74 WHERE tie_no = ""replay"" AND away_team = ""swindon town""",Hindi,hi
+मुझे +8 लैप के लिए समय/सेवानिवृत्त हुए लैप बताएं,"SELECT laps FROM table_name_35 WHERE time_retired = ""+8 laps""",Hindi,hi
+What Home city has the home ground Klepp stadion?,"SELECT home_city FROM table_2522473_1 WHERE home_ground = ""Klepp Stadion""",original,original
+ఇంటి జట్టు fc luzern (asl) అయినప్పుడు ఫలితం ఏమిటి?,"SELECT result FROM table_name_22 WHERE home = ""fc luzern (asl)""",Telugu,te
+மேற்கு மிச்சிகன் கல்லூரியில் 8-க்குக் குறைவான தேர்வு உள்ள விளையாட்டின் மொத்த கூட்டுத்தொகை என்ன?,"SELECT SUM(overall) FROM table_name_23 WHERE pick < 8 AND college = ""western michigan""",Tamil,ta
+"What is the id, name and IATA code of the airport that had most number of flights?","SELECT T1.id, T1.name, T1.IATA FROM airport AS T1 JOIN flight AS T2 ON T1.id = T2.airport_id GROUP BY T2.id ORDER BY COUNT(*) DESC LIMIT 1",original,original
+What are the results of the elections in which Ted Strickland is seeking re-election?,"SELECT results FROM table_1805191_36 WHERE incumbent = ""Ted Strickland""",original,original
+எந்த இடம் 13வது முடிவைத் தந்தது மற்றும் 'Long Race' என்ற கூடுதல் விவரத்தைக் கொண்டிருந்தது?,"SELECT venue FROM table_name_51 WHERE extra = ""long race"" AND result = ""13th""",Tamil,ta
+డెన్వర్ జట్టుకు 14వ గేమ్ తర్వాత అత్యధిక రీబౌండ్స్ ఎంత?,"SELECT high_rebounds FROM table_name_74 WHERE game > 14 AND team = ""denver""",Telugu,te
+टेक्सास टेक के लिए QB की स्थिति किस खिलाड़ी की थी?,"SELECT player FROM table_name_84 WHERE pos = ""qb"" AND college = ""texas tech""",Hindi,hi
+उस कार का निर्माता कौन था जिस पर अल्बर्टो अस्कारी ने 7 से कम ग्रिड स्थिति पर 35 से अधिक लैप पूरे किए थे?,"SELECT constructor FROM table_name_4 WHERE grid < 7 AND laps > 35 AND driver = ""alberto ascari""",Hindi,hi
+What is the position for the player that played in 2006?,"SELECT position FROM table_11734041_11 WHERE years_for_rockets = ""2006""",original,original
+சாதனை 22–46 ஆக இருந்தபோது ஆட்டத்தின் முடிவு என்ன?,"SELECT score FROM table_name_36 WHERE record = ""22–46""",Tamil,ta
+Who played against in venue a on 17 february 1900?,"SELECT opponent FROM table_name_43 WHERE venue = ""a"" AND date = ""17 february 1900""",original,original
+ఆటగాడు సామీ మోరిస్ యొక్క సగటు రౌండ్ ఎంత?,"SELECT AVG(round) FROM table_name_13 WHERE player = ""sammy morris""",Telugu,te
+ente público radio televisión madrid (eprtvm) संगठन के पास कौन से रेडियो स्टेशन हैं?,"SELECT radio_stations FROM table_23143607_1 WHERE organization = ""Ente Público Radio Televisión Madrid (EPRTVM)""",Hindi,hi
+பால்டு ஈகிள் மாநிலப் பூங்காவின் பரப்பளவு ஏக்கரில் (ஹெக்டேர்) என்ன?,"table_name_20 இலிருந்து park_name = ""bald eagle state park"" என உள்ள வரிசையின் area_in_acres__ha_ மதிப்பைத் தேர்ந்தெடுக்கவும்",Tamil,ta
+लॉरी मैकनील कौन से सप्ताह की रनर-अप थीं?,"SELECT week_of FROM table_name_70 WHERE runner_up = ""lori mcneil""",Hindi,hi
+103.5 MHz ఫ్రీక్వెన్సీ కలిగిన లైసెన్స్ నగరాన్ని పేర్కొనండి,"SELECT city_of_license FROM table_name_80 WHERE frequency = ""103.5 mhz""",Telugu,te
+Call of Duty 4: Modern Warfare గేమ్‌గా ఉన్న సంవత్సరాల మొత్తం సంఖ్య ఎంత?,"SELECT COUNT(year) FROM table_name_55 WHERE game = ""call of duty 4: modern warfare""",Telugu,te
+w 20-19 எப்போது நடந்தது?,"முடிவு ""w 20-19"" என உள்ள வரிசைகளிலிருந்து தேதியைத் தேர்ந்தெடு.",Tamil,ta
+1936 में जीतने वाले खिलाड़ी का To par क्या है?,"SELECT to_par FROM table_name_45 WHERE year_s__won = ""1936""",Hindi,hi
+గేవిన్ రే జాతీయత ఏమిటి?,"SELECT nat FROM table_name_9 WHERE name = ""gavin rae""",Telugu,te
+रैंक 16 वाली फिल्म का विश्वव्यापी सकल (Worldwide Gross) क्या है?,SELECT worldwide_gross FROM table_name_68 WHERE rank = 16,Hindi,hi
+Who is the owner of the radio station that plays adult hits?,"SELECT owner FROM table_name_8 WHERE format = ""adult hits""",original,original
+ग्रिड 1 इंजन के कितने लैप थे?,"SELECT SUM(laps) FROM table_name_96 WHERE time_retired = ""engine"" AND grid = 1",Hindi,hi
+लुई चिरन द्वारा जीती गई रेस किस तारीख को हुई थी?,"SELECT date FROM table_name_81 WHERE winning_drivers = ""louis chiron""",Hindi,hi
+அபெல்டோர்ன்ஷே டிராம்வெக்-மாட்ஸ்சப்பிஜ் குறிப்புகள் எந்த தேதியிலிருந்து (from) உள்ளன?,"SELECT date__from_ FROM table_12562214_1 WHERE notes = ""Apeldoornsche Tramweg-Maatschappij""",Tamil,ta
+"ఓడిన వారు బాల్టిమోర్ కోల్ట్స్ అయినప్పుడు, స్థానం షేఫర్ స్టేడియం అయినప్పుడు మరియు ఫలితం 42-3 అయినప్పుడు విజేత ఎవరు?","SELECT winner FROM table_name_33 WHERE loser = ""baltimore colts"" AND location = ""schaefer stadium"" AND result = ""42-3""",Telugu,te
+ప్రత్యర్థి యుజి హిసామత్సు అయినప్పుడు జరిగే ఈవెంట్ ఏమిటి?,"SELECT event FROM table_name_9 WHERE opponent = ""yuji hisamatsu""",Telugu,te
+సాంటో టోమస్ కాలేజీకి వెళ్ళిన ఆటగాడి PBA జట్టు ఏది?,"SELECT pba_team FROM table_name_50 WHERE college = ""santo tomas""",Telugu,te
+எந்த வேலை எண் 15வது வகுப்பையும் 1940 ஆண்டையும் கொண்டிருக்கிறது?,"SELECT works_no FROM table_name_69 WHERE class = ""15th"" AND year = ""1940""",Tamil,ta
+"தொழில்நுட்பம் சோடியம்-சல்பர் பேட்டரிகள் மற்றும் நச்சுப் பொருட்களுக்கு ஆம் எனில், உற்பத்தி என்ன?","SELECT in_production FROM table_name_39 WHERE toxic_materials = ""yes"" AND technology = ""sodium-sulfur batteries""",Tamil,ta
+"இரண்டாம் இடத்தைப் பிடித்தவர் அலெக்சாண்ட்ரா ஃபுசாய் வில்ட்ரூட் புரோபஸ்ட் எனில், அரையிறுதியாளர்கள் யார்?","SELECT semi_finalists FROM table_name_92 WHERE runner_up = ""alexandra fusai wiltrud probst""",Tamil,ta
+"అత్యధిక సంఖ్యలో విమానాలు ఉన్న విమానాశ్రయం యొక్క id, పేరు మరియు IATA కోడ్ ఏమిటి?","SELECT T1.id, T1.name, T1.IATA FROM airport AS T1 JOIN flight AS T2 ON T1.id = T2.airport_id GROUP BY T2.id ORDER BY COUNT(*) DESC LIMIT 1",Telugu,te
+பெரியவர் பாடல்களை ஒலிபரப்பும் வானொலி நிலையத்தின் உரிமையாளர் யார்?,"SELECT owner FROM table_name_8 WHERE format = ""adult hits""",Tamil,ta
+மென்லோ கல்லூரிக்கான பதவிகள் என்ன?,"SELECT position FROM table_22603701_1 WHERE college = ""Menlo college""",Tamil,ta
+ஜனவரி 10 அன்று வருகை தந்த அணி எது?,"SELECT visitor FROM table_name_69 WHERE date = ""january 10""",Tamil,ta
+Menlo కాలేజీకి సంబంధించిన స్థానాలు ఏమిటి?,"SELECT position FROM table_22603701_1 WHERE college = ""Menlo college""",Telugu,te
+2:30 ఏ రౌండ్‌లో జరిగింది?,"SELECT round FROM table_name_45 WHERE time = ""2:30""",Telugu,te
+வணிகப் பிரிவில் படிப்பை முடித்த போட்டியாளரின் முடிவு என்ன?,"SELECT result FROM table_19810459_1 WHERE background = ""Business major""",Tamil,ta
+2007లో 3R ప్రదర్శనను సాధించిన 1998 టోర్నమెంట్ ఏది?,"2007 = ""3r"" అయినప్పుడు table_name_14 నుండి 1998ను ఎంచుకోండి",Telugu,te
+What is the lowest number of floors for the number 2 ranked Joyus Housing?,"SELECT MIN(floors) FROM table_name_59 WHERE name = ""joyus housing"" AND rank < 2",original,original
+"What is the average against that has a drawn less than 7, points greater than 22, and 19 for the played?",SELECT AVG(against) FROM table_name_66 WHERE drawn < 7 AND points > 22 AND played = 19,original,original
+who is first team when dimitris diamantidis play.,"SELECT COUNT(first_team) FROM table_26130295_3 WHERE player = ""Dimitris Diamantidis""",original,original
+0 టచ్‌డౌన్‌లు మరియు 2 ఎక్స్ట్రా పాయింట్‌లు ఉన్నప్పుడు మొత్తం ఫీల్డ్ గోల్‌ల సంఖ్య ఎంత?,టచ్‌డౌన్‌లు = 0 మరియు ఎక్స్ట్రా_pాయింట్‌లు = 2 అయినప్పుడు table_name_80 నుండి field_goals యొక్క COUNT ని ఎంచుకోండి,Telugu,te
+1994 और 1997 के वर्षों के लिए कुल जीत?,"SELECT SUM(total) FROM table_name_33 WHERE year_s__won = ""1994, 1997""",Hindi,hi
+"1994, 1997 సంవత్సరాలలో గెలిచిన మొత్తం ఎంత?","SELECT SUM(total) FROM table_name_33 WHERE year_s__won = ""1994, 1997""",Telugu,te
+किम्बरली पेज कब सेंटरफोल्ड थीं?,"SELECT date FROM table_1566848_8 WHERE centerfold_model = ""Kymberly Paige""",Hindi,hi
+బ్రెజిలియన్ జియు-జిట్సును ఉపయోగించే మాస్టర్‌ను కలిగిన ఎపిసోడ్ ఎప్పుడు ప్రసారమైంది?,"SELECT original_airdate FROM table_14937957_1 WHERE martial_art_style = ""Brazilian Jiu-Jitsu""",Telugu,te
+£8.8m బదిలీ రుసుము ఉన్న తేదీ ఏది?,"SELECT date FROM table_name_45 WHERE transfer_fee = ""£8.8m""",Telugu,te
+சின்னம் ஹாட் டாக்ஸ் கொண்ட பள்ளியின் மாணவர் சேர்க்கை என்ன?,"SELECT SUM(enrollment) FROM table_name_53 WHERE mascot = ""hot dogs""",Tamil,ta
+Which Record has a Game of 61?,SELECT record FROM table_name_56 WHERE game = 61,original,original
+2006లో ఆడిన ఆటగాడి స్థానం ఏమిటి?,"SELECT position FROM table_11734041_11 WHERE years_for_rockets = ""2006""",Telugu,te
+1991 ஆம் ஆண்டு மற்றும் மார்ச் 21 ஆம் தேதிக்கான தலைப்பு என்ன?,"SELECT title FROM table_name_87 WHERE year = 1991 AND date = ""march 21""",Tamil,ta
+Which works number has a class of 15th and year of 1940?,"SELECT works_no FROM table_name_69 WHERE class = ""15th"" AND year = ""1940""",original,original
+24 जनवरी को किसके पास सबसे ज़्यादा रिबाउंड थे?,"SELECT high_rebounds FROM table_name_68 WHERE date = ""january 24""",Hindi,hi
+किस उद्यमी/उद्यमियों के पास mixalbum है?,"SELECT entrepreneur_s_ FROM table_name_69 WHERE company_or_product_name = ""mixalbum""",Hindi,hi
+"1986-க்கு முந்தைய பருவங்களுக்கான சராசரி வருகை என்ன, வித்தியாசம் 6 மற்றும் மதிப்பெண் 13.16 (94) – 13.10 (88)?","SELECT AVG(attendance) FROM table_name_10 WHERE season < 1986 AND margin = 6 AND score = ""13.16 (94) – 13.10 (88)""",Tamil,ta
+கிட்டார் ஹீரோ டிராக் பேக் 1 என்ற சிங்கிள் / பேக் கொண்ட கலைஞரின் பெயர் என்ன?,"SELECT artist FROM table_name_41 WHERE single___pack = ""guitar hero track pack 1""",Tamil,ta
+गेम नंबर 76 के लिए हाई रिबाउंड के कितने अलग-अलग परिणाम थे?,SELECT COUNT(high_rebounds) FROM table_27756314_11 WHERE game = 76,Hindi,hi
+"विजेता कौन है, जब हारने वाला बाल्टीमोर कोल्ट्स है, जब स्थान शेफर स्टेडियम है, और जब परिणाम 42-3 है?","SELECT winner FROM table_name_33 WHERE loser = ""baltimore colts"" AND location = ""schaefer stadium"" AND result = ""42-3""",Hindi,hi
+Atom Z500 प्रोसेसर के लिए किस पार्ट नंबर का उपयोग किया गया था?,"टेबल_name_51 से part_number_s_ चुनें जहाँ model_number ""atom z500"" है",Hindi,hi
+"जब न्यू जर्सी टीम का रिकॉर्ड 7-23-7 हुआ, तो उसका घरेलू मैच कब था?","SELECT date FROM table_name_9 WHERE home = ""new jersey"" AND record = ""7-23-7""",Hindi,hi
+டோனி ஸ்டுவார்ட்டின் வெற்றி பெற்ற செவ்ரோலெட் இம்பாலாவின் சராசரி வேகம் என்ன?,"SELECT avg_speed FROM table_name_47 WHERE winning_driver = ""tony stewart"" AND make = ""chevrolet impala""",Tamil,ta
+जब वह 10 से शुरू करता है तो उसे कितनी जीत मिलती हैं?,SELECT wins FROM table_2169966_1 WHERE starts = 10,Hindi,hi
+जब 7260 लोग खेल में शामिल हुए थे तो स्कोर क्या था?,SELECT score FROM table_20745746_1 WHERE attendance = 7260,Hindi,hi
+"இடம் 4-ஐ விட அதிகமாகவும், அடித்த கோல்கள் 12-ஆகவும், புள்ளிகள் 4-ஐ விட அதிகமாகவும் இருக்கும்போது, குறைந்தபட்ச இழப்பு என்ன?",SELECT MIN(lost) FROM table_name_72 WHERE place > 4 AND goals_scored = 12 AND points > 4,Tamil,ta
+4 మీడియం ట్యాంకర్‌లకు క్యాబ్ సైజు సంఖ్యను పేర్కొనండి,"SELECT COUNT(cab_size) FROM table_2155350_2 WHERE category = ""4 Medium tanker""",Telugu,te
+"शीर्षक क्या है, जब रचनाकार सक्दातॉर्न है, और जब व्यवस्थापक जितराकोर्न मोंगकोलथम है?","table_name_79 से शीर्षक चुनें जहाँ composer_s_ ""sakdatorn"" है और arranger_s_ ""jitrakorn mongkoltham"" है",Hindi,hi
+"What is the nomination title used for the original film, Zwartboek?","SELECT film_title_used_in_nomination FROM table_name_98 WHERE original_title = ""zwartboek""",original,original
+सेंट-साइमन-लेस-माइन्स में कौन से क्षेत्र की आबादी 458 से कम है?,"SELECT MAX(region) FROM table_name_9 WHERE name = ""saint-simon-les-mines"" AND population < 458",Hindi,hi
+1972 से पहले कौन सा टूर्नामेंट हुआ था जिसमें 200 मीटर अतिरिक्त था?,"SELECT tournament FROM table_name_14 WHERE extra = ""200 m"" AND year < 1972",Hindi,hi
+What was the average speed of Tony Stewart's winning Chevrolet Impala?,"SELECT avg_speed FROM table_name_47 WHERE winning_driver = ""tony stewart"" AND make = ""chevrolet impala""",original,original
+"ఫిబ్రవరి 28, 1991న ఎవరు ప్రత్యర్థి?","SELECT opponent FROM table_20745685_1 WHERE date = ""February 28, 1991""",Telugu,te
+किन हारों का Against 1101 है और Byes 0 से कम है?,SELECT COUNT(losses) FROM table_name_52 WHERE against = 1101 AND byes < 0,Hindi,hi
+वह transaction_type_code दिखाएं जो सबसे कम बार होता है।,SELECT transaction_type_code FROM TRANSACTIONS GROUP BY transaction_type_code ORDER BY COUNT(*) LIMIT 1,Hindi,hi
+స్వంత ఆటస్థలంలో బేహాక్స్ జట్టుతో ఆడిన ఆట ఏ తేదీన జరిగింది?,"SELECT date FROM table_name_17 WHERE home_away = ""home"" AND opponent = ""bayhawks""",Telugu,te
+గ్రిడ్ 1 ఇంజన్‌కు ఎన్ని ల్యాప్‌లు ఉన్నాయి?,"SELECT SUM(laps) FROM table_name_96 WHERE time_retired = ""engine"" AND grid = 1",Telugu,te
+35 अंक होने पर स्थान का योग क्या है?,SELECT SUM(place) FROM table_name_52 WHERE points = 35,Hindi,hi
+1994 மற்றும் 1997 ஆம் ஆண்டுகளில் வென்ற மொத்த எண்ணிக்கை என்ன?,"SELECT SUM(total) FROM table_name_33 WHERE year_s__won = ""1994, 1997""",Tamil,ta
+1991 సంవత్సరానికి మరియు మార్చి 21 తేదీకి శీర్షిక ఏమిటి?,"SELECT title FROM table_name_87 WHERE year = 1991 AND date = ""march 21""",Telugu,te
+औसत चालान राशि के आधार पर शीर्ष 10 देशों की सूची। देश का नाम और औसत चालान राशि सूचीबद्ध करें।,"SELECT billing_country, AVG(total) FROM invoices GROUP BY billing_country ORDER BY AVG(total) DESC LIMIT 10",Hindi,hi
+2008లో కామ్రా రీడింగ్ బ్రాంచ్ బీర్ ఫెస్టివల్‌లో ఏ బీర్ రజత పతకం గెలుచుకుంది?,"SELECT beer_name FROM table_name_33 WHERE prize = ""రజత పతకం"" AND competition = ""కామ్రా రీడింగ్ బ్రాంచ్ బీర్ ఫెస్టివల్"" AND year = 2008",Telugu,te
+"முடிவு 'வெற்றி' என்றும், முறை 'n/a' என்றும் உள்ள மொத்த சுற்றுகள் எத்தனை?","SELECT COUNT(round) FROM table_name_12 WHERE res = ""win"" AND method = ""n/a""",Tamil,ta
+Aprilia உற்பத்தியாளரைக் கொண்ட மற்றும் +1.660 நேரத்தைக் கொண்ட ஓட்டிகளுக்கான அதிகபட்ச கிரிட் மதிப்பு என்ன?,"SELECT MAX(grid) FROM table_name_22 WHERE manufacturer = ""aprilia"" AND time_retired = ""+1.660""",Tamil,ta
+"இசையமைப்பாளர்(கள்) சக்ததோர்ன் மற்றும் ஏற்பாட்டாளர்(கள்) ஜித்ரகோர்ன் மங்கோல்தாம் எனில், தலைப்பு என்ன?","composer_s_ = ""sakdatorn"" மற்றும் arranger_s_ = ""jitrakorn mongkoltham"" என இருக்கும்போது table_name_79 இலிருந்து title ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+बाई मिलने वाले प्रतिद्वंद्वी का रिकॉर्ड क्या है?,"SELECT record FROM table_name_35 WHERE opponent = ""bye""",Hindi,hi
+పంట్ రోడ్ ఓవల్‌లో ఆడిన అతిథి జట్టు ఏది?,"SELECT away_team FROM table_name_24 WHERE venue = ""punt road oval""",Telugu,te
+Where did they play that the score was 22-12?,"SELECT venue FROM table_name_21 WHERE result = ""22-12""",original,original
+Which Opponent has a Result of l 24–3?,"SELECT opponent FROM table_name_16 WHERE result = ""l 24–3""",original,original
+Jobing.com Arena में उपस्थिति क्या थी?,"SELECT COUNT(attendance) FROM table_name_48 WHERE arena = ""jobing.com arena""",Hindi,hi
+How much does the most expensive charge type costs?,SELECT MAX(charge_amount) FROM Charges,original,original
+தரம் c-யுடன் ஷட்டில் ஓட்டத்தை எனக்குச் சொல்லுங்கள்,"SELECT shuttle_run__sec_ FROM table_name_36 WHERE grade = ""c""",Tamil,ta
+9వ స్థానంలో ఉన్న సంవత్సరం ఏది?,"SELECT AVG(year) FROM table_name_63 WHERE position = ""9th""",Telugu,te
+What is the away team that played at punt road oval?,"SELECT away_team FROM table_name_24 WHERE venue = ""punt road oval""",original,original
+What is the Branding of the Metro Manila Frequency with a Callsign of DWBL?,"SELECT branding FROM table_name_19 WHERE location = ""metro manila"" AND callsign = ""dwbl""",original,original
+எந்தத் தேதியில் எதிரணி Bayhawks உடன் சொந்த மைதானத்தில் ஆட்டம் நடைபெற்றது?,"SELECT date FROM table_name_17 WHERE home_away = ""home"" AND opponent = ""bayhawks""",Tamil,ta
+"6,814 (ప్రతి చ.కి.మీకు) సాంద్రత ఉన్న దేశం ఏది?","SELECT country FROM table_name_32 WHERE density__per_km²_ = ""6,814""",Telugu,te
+पंट रोड ओवल में खेलने वाली मेजबान टीम कौन सी थी?,"SELECT away_team FROM table_name_24 WHERE venue = ""punt road oval""",Hindi,hi
+24–3తో ఓడిపోయిన ప్రత్యర్థి ఎవరు?,"SELECT opponent FROM table_name_16 WHERE result = ""l 24–3""",Telugu,te
+கோல் வித்தியாசம் 8 ஆக உள்ள அணியின் மொத்த புள்ளிகள் என்ன?,SELECT SUM(points) FROM table_name_94 WHERE goal_difference = 8,Tamil,ta
+31 సంవత్సరాల వయస్సులో మరణించిన మహిళ హిట్లర్‌ను మొదటిసారి ఎప్పుడు సంప్రదించింది?,"SELECT first_contact_with_hitler FROM table_name_60 WHERE age_at_death = ""31""",Telugu,te
+Which opponent has a loss of trout (7-4)?,"SELECT opponent FROM table_name_53 WHERE loss = ""trout (7-4)""",original,original
+Which team was the visitor on January 10?,"SELECT visitor FROM table_name_69 WHERE date = ""january 10""",original,original
+ఆల్బర్టో అస్కారీ 7 కంటే తక్కువ గ్రిడ్‌పై 35 ల్యాప్‌ల కంటే ఎక్కువ ప్రయాణించిన కారును ఎవరు తయారు చేశారు?,"SELECT constructor FROM table_name_4 WHERE grid < 7 AND laps > 35 AND driver = ""alberto ascari""",Telugu,te
+What is the name of the artist with a Single / Pack of guitar hero track pack 1?,"SELECT artist FROM table_name_41 WHERE single___pack = ""guitar hero track pack 1""",original,original
+What chassis was used with the Chevrolet engine in 1991?,"SELECT chassis FROM table_name_70 WHERE engine = ""chevrolet"" AND year = 1991",original,original
+எந்த சுற்றுப்பாதை தகுதி சுற்றை அமர்வாகக் கொண்டுள்ளது?,"SELECT circuit FROM table_name_77 WHERE session = ""qualifying""",Tamil,ta
++8 ల్యాప్స్‌కు సమయం/రిటైర్ అయిన ల్యాప్స్‌ను నాకు చెప్పండి,"సమయం_రిటైర్డ్ = ""+8 ల్యాప్స్"" అయినప్పుడు table_name_35 నుండి ల్యాప్స్‌ను ఎంచుకోండి",Telugu,te
+16 போட்டிகள் மற்றும் பாக் சாங்-இன் என்ற கோல் அடித்தவர் கொண்ட குறைந்தபட்ச கோல் எண்ணிக்கை எது?,"SELECT MIN(goals) FROM table_name_92 WHERE matches = ""16"" AND scorer = ""park sang-in""",Tamil,ta
+Call of Duty 4: Modern Warfare என்ற விளையாட்டு வெளியான ஆண்டுகளின் மொத்த எண்ணிக்கை என்ன?,"table_name_55 என்ற அட்டவணையில் game = ""call of duty 4: modern warfare"" என்ற நிபந்தனையின் கீழ் year என்பவற்றின் எண்ணிக்கையைத் தேர்ந்தெடுக்கவும்",Tamil,ta
+68-70=138 என்ற மதிப்பெண்ணைப் பெற்ற கோல்ஃப் வீரரின் பார் (to par) மதிப்பெண் என்ன?,மதிப்பெண் = 68 - 70 = 138 என உள்ள அட்டவணை_name_91-இல் இருந்து to_par மதிப்பைத் தேர்ந்தெடுக்கவும்,Tamil,ta
+Show all template ids and number of documents using each template.,"SELECT template_id, COUNT(*) FROM Documents GROUP BY template_id",original,original
+What chassis has more than 0 points?,SELECT chassis FROM table_name_40 WHERE points > 0,original,original
+"964017.2297960471 டாலருக்கு மேல் பரிசுத் தொகையும், மே 28 தேதியும் கொண்ட வெற்றியாளர் யார்?","SELECT winner FROM table_11621915_1 WHERE purse__$__ > 964017.2297960471 AND date = ""May 28""",Tamil,ta
+కింబర్లీ పేజ్ ఎప్పుడు సెంటర్‌ఫోల్డ్‌గా ఉన్నారు?,"SELECT date FROM table_1566848_8 WHERE centerfold_model = ""కింబర్లీ పేజ్""",Telugu,te
+1978 ఫీఫా ప్రపంచ కప్ అర్హత పోటీలు ఏ వేదికలో జరిగాయి?,"SELECT venue FROM table_name_48 WHERE competition = ""1978 fifa world cup qualification""",Telugu,te
+What is the Score of the Hereford United Away game?,"SELECT score FROM table_name_88 WHERE away_team = ""hereford united""",original,original
+On what date were the opponents the Bayhawks at a home game?,"SELECT date FROM table_name_17 WHERE home_away = ""home"" AND opponent = ""bayhawks""",original,original
+"9 अप्रैल को खेले गए मैच में सबसे अधिक रिबाउंड किसने लिए, और उसके कितने रिबाउंड थे?","SELECT high_rebounds FROM table_name_24 WHERE date = ""april 9""",Hindi,hi
+पर्ड्यू से rb खिलाड़ी का कुल राउंड क्या है जिसकी पिक 3 से कम है?,"SELECT COUNT(round) FROM table_name_76 WHERE position = ""rb"" AND college = ""purdue"" AND pick < 3",Hindi,hi
+0 டச்ச்டவுன்கள் மற்றும் 2 எக்ஸ்ட்ரா பாயிண்ட்கள் இருந்தபோது மொத்தம் எத்தனை ஃபீல்ட் கோல்கள் இருந்தன?,SELECT COUNT(field_goals) FROM table_name_80 WHERE touchdowns = 0 AND extra_points = 2,Tamil,ta
+#14 कौन सी स्थिति पर खेलता है?,table_name_2 से स्थिति चुनें जहाँ uni_number 14 है,Hindi,hi
+AutoCAD Architectural Desktop 3 இன் பதிப்பு என்ன?,"official_name = ""AutoCAD Architectural Desktop 3"" என இருக்கும் இடத்தில் table_19329117_1 அட்டவணையிலிருந்து version ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+सभी टेम्पलेट आईडी और प्रत्येक टेम्पलेट का उपयोग करने वाले दस्तावेज़ों की संख्या दिखाएं।,"SELECT template_id, COUNT(*) FROM Documents GROUP BY template_id",Hindi,hi
+"1 தோல்வி போனஸுடன், 148 புள்ளிகளுடன் இழந்தது என்ன?","SELECT lost FROM table_name_32 WHERE losing_bonus = ""1"" AND points_for = ""148""",Tamil,ta
+4 நடுத்தர டேங்கர்களுக்கான கேபின் அளவின் எண்ணிக்கையைக் கூறுக,"SELECT COUNT(cab_size) FROM table_2155350_2 WHERE category = ""4 நடுத்தர டேங்கர்""",Tamil,ta
+मूल ब्रॉडवे कास्ट में Constantine Maroulis द्वारा निभाए गए किरदार को वर्तमान ब्रॉडवे कास्ट में कौन सा सदस्य निभा रहा है?,"SELECT current_broadway_cast FROM table_19529639_3 WHERE original_broadway_cast = ""Constantine Maroulis""",Hindi,hi
+WTA Championships மற்றும் Australian Open ஆகிய இரண்டு போட்டிகளிலும் வெற்றி பெற்ற வீரர்களின் நாட்டுக் குறியீடு மற்றும் முதல் பெயர் என்ன?,"SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'WTA Championships' INTERSECT SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'Australian Open'",Tamil,ta
+"விளையாட்டுத் திருப்பம் (Tie) மீண்டும் நடத்தப்பட்டது (Replay) எனப் பட்டியலிடப்படவில்லை என்றால், வெளியேற்றப்பட்ட அணி ஸ்விண்டன் டவுன் (Swindon Town) எத்தனை பேர் முன்னிலையில் விளையாடியது?","SELECT attendance FROM table_name_74 WHERE tie_no = ""replay"" AND away_team = ""swindon town""",Tamil,ta
+వారు 22-12 స్కోరుతో ఎక్కడ ఆడారు?,"SELECT venue FROM table_name_21 WHERE result = ""22-12""",Telugu,te
+#14 எந்த நிலையில் விளையாடுகிறார்?,table_name_2 அட்டவணையில் uni_number = 14 என உள்ள வரிசையின் நிலையைத் தேர்ந்தெடுக்கவும்,Tamil,ta
+964017.2297960471 डॉलर से अधिक पुरस्कार राशि वाले और 28 मई की तारीख वाले विजेता का नाम बताएं।,"SELECT winner FROM table_11621915_1 WHERE purse__$__ > 964017.2297960471 AND date = ""May 28""",Hindi,hi
+"எந்த நிலையில், வடக்கு பிரீமியர் லீக் பிரீமியர் டிவிஷன் என்ற லீக் போட்டியும், 2011–12 என்ற பருவமும் உள்ளன?","SELECT AVG(level) FROM table_name_45 WHERE leaguecontested = ""northern premier league premier division"" AND season = ""2011–12""",Tamil,ta
+పురుషుల డబుల్స్ ఆటగాడు హీకీ సోర్గ్ మెలీస్ మైస్టే ఎన్ని సంవత్సరాలు ఆడారు?,"SELECT COUNT(year) FROM table_14903627_1 WHERE mens_doubles = ""Heiki Sorge Meelis Maiste""",Telugu,te
+ప్రతి నగరంలో నివసిస్తున్న విద్యార్థుల సంఖ్య మరియు సగటు వయస్సును కనుగొనండి.,"SELECT COUNT(*), AVG(age), city_code FROM student GROUP BY city_code",Telugu,te
+How many total points belong to the team with a goal difference of 8?,SELECT SUM(points) FROM table_name_94 WHERE goal_difference = 8,original,original
+What tournament took place before 1972 with an extra of 200 m?,"SELECT tournament FROM table_name_14 WHERE extra = ""200 m"" AND year < 1972",original,original
+दक्षिण पूर्व एशिया में कुल आबादी क्या है?,"SELECT MIN(total_population) FROM table_1389609_3 WHERE region = ""Southeast Asia""",Hindi,hi
+నంబర్ 3 కోసం సీజన్లు ఏమిటి?,"no = ""3"" అయినప్పుడు table_23886181_1 నుండి సీజన్‌లను ఎంచుకోండి",Telugu,te
+What year was the version with a remixes album?,"SELECT year FROM table_name_76 WHERE album = ""remixes""",original,original
++ 1:25.475 అనే Time/Retired తో సంబంధం ఉన్న ల్యాప్‌లు ఎన్ని?,"SELECT COUNT(laps) FROM table_name_62 WHERE time_retired = ""+ 1:25.475""",Telugu,te
+उस जिले की राजधानी क्या है जिसका सरलीकृत नाम 信州区 है?,"SELECT COUNT(pinyin) FROM table_1300525_1 WHERE simplified = ""信州区""",Hindi,hi
+When was the home game when the New Jersey team's record became 7-23-7?,"SELECT date FROM table_name_9 WHERE home = ""new jersey"" AND record = ""7-23-7""",original,original
+What is the date with geelong as Away team?,"SELECT date FROM table_name_63 WHERE away_team = ""geelong""",original,original
+எந்த வீரர் 6-2 உயரம் கொண்டவர்?,"SELECT player FROM table_name_9 WHERE height = ""6-2""",Tamil,ta
+what is the date (from) where the notes are apeldoornsche tramweg-maatschappij?,"SELECT date__from_ FROM table_12562214_1 WHERE notes = ""Apeldoornsche Tramweg-Maatschappij""",original,original
+किस कॉलेज/जूनियर/क्लब टीम की स्थिति 'centre' है और पिक #22 है?,"टेबल_name_31 से college_junior_club_team का चयन करें जहाँ position ""centre"" है और pick__number ""22"" है",Hindi,hi
+"Who was Silva's Partner in the match with a Score of 6–3, 7–6 (7–3)?","SELECT partner FROM table_name_64 WHERE score = ""6–3, 7–6 (7–3)""",original,original
+What is the final score of the game on April 9?,"SELECT score FROM table_23248967_10 WHERE date = ""April 9""",original,original
+மிக சமீபத்தில் பெயரிடப்பட்ட அம்சம் எப்போது பெயரிடப்பட்டது?,SELECT MAX(year_named) FROM table_16799784_13,Tamil,ta
+ఏ శాఖకు 6 సంవత్సరాల అనుభవం ఉంది?,"SELECT department FROM table_name_90 WHERE experience = ""6 years""",Telugu,te
+టెడ్ స్ట్రిక్లాండ్ మళ్లీ ఎన్నికల కోసం పోటీ చేస్తున్న ఎన్నికల ఫలితాలు ఏమిటి?,"SELECT results FROM table_1805191_36 WHERE incumbent = ""టెడ్ స్ట్రిక్లాండ్""",Telugu,te
+"जब 20 से अधिक रजत पदक हों और 135 कांस्य पदक हों, तो कुल स्वर्ण पदकों की संख्या क्या है?",SELECT COUNT(gold) FROM table_name_22 WHERE silver > 20 AND bronze = 135,Hindi,hi
+Which To par has a Score larger than 68?,SELECT to_par FROM table_name_42 WHERE score > 68,original,original
+How many laps associated with a Time/Retired of + 1:25.475?,"SELECT COUNT(laps) FROM table_name_62 WHERE time_retired = ""+ 1:25.475""",original,original
+In what venue was the 1978 FIFA world cup qualification played in?,"SELECT venue FROM table_name_48 WHERE competition = ""1978 fifa world cup qualification""",original,original
+सबसे हाल ही में नाम दिए गए फीचर को कब नाम दिया गया था?,SELECT MAX(year_named) FROM table_16799784_13,Hindi,hi
+who is the of the shield winnerin which the mls cup runner-up and mls cup winner is real salt lake?,"SELECT mls_cup_runner_up FROM table_11148572_1 WHERE mls_cup_winner = ""Real Salt Lake""",original,original
+What was the to par score of the golfer that had a score of 68-70=138?,SELECT to_par FROM table_name_91 WHERE score = 68 - 70 = 138,original,original
+వ్యాపార మేజర్ నేపథ్యం ఉన్న పోటీదారుడి ఫలితం ఏమిటి?,"SELECT result FROM table_19810459_1 WHERE background = ""Business major""",Telugu,te
+"வெள்ளிப் பதக்கங்கள் 20-க்கும் மேற்பட்டதாகவும், வெண்கலப் பதக்கங்கள் 135-ஆகவும் இருந்தபோது, மொத்தத் தங்கப் பதக்கங்களின் எண்ணிக்கை என்ன?",SELECT COUNT(gold) FROM table_name_22 WHERE silver > 20 AND bronze = 135,Tamil,ta
+டெக்சாஸ் டெக்கிற்காக QB நிலையில் விளையாடிய வீரர் யார்?,"SELECT player FROM table_name_84 WHERE pos = ""qb"" AND college = ""texas tech""",Tamil,ta
+What is the record of the opponent that has a bye?,"SELECT record FROM table_name_35 WHERE opponent = ""bye""",original,original
+Away team Swindon Town had a Tie no listing of Replay with what as an Attendance?,"SELECT attendance FROM table_name_74 WHERE tie_no = ""replay"" AND away_team = ""swindon town""",original,original
+What movie won with a date of 12/11/03,"SELECT recipient FROM table_name_78 WHERE date = ""12/11/03""",original,original
+"గోల్డ్ కోస్ట్, పెర్త్, ఆక్లాండ్ మరియు సిడ్నీ 'no' అయినప్పుడు మెల్బోర్న్ కోసం ఫలితం ఏమిటి?","SELECT melbourne FROM table_name_1 WHERE gold_coast = ""no"" AND perth = ""no"" AND auckland = ""no"" AND sydney = ""no""",Telugu,te
+కనీసం ఒక ఇంగ్లీష్ పాట అయినా ఉన్న అన్ని కళాకారుల పేర్లు మరియు వారి రచనల సంఖ్యను కనుగొనండి.,"SELECT T1.artist_name, COUNT(*) FROM artist AS T1 JOIN song AS T2 ON T1.artist_name = T2.artist_name WHERE T2.languages = ""english"" GROUP BY T2.artist_name HAVING COUNT(*) >= 1",Telugu,te
+"1986కు ముందు సీజన్లలో, 6 మార్జిన్ మరియు 13.16 (94) – 13.10 (88) స్కోర్ ఉన్నప్పుడు సగటు హాజరు ఎంత?","SELECT AVG(attendance) FROM table_name_10 WHERE season < 1986 AND margin = 6 AND score = ""13.16 (94) – 13.10 (88)""",Telugu,te
+What are the country code and first name of the players who won in both tourney WTA Championships and Australian Open?,"SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'WTA Championships' INTERSECT SELECT T1.country_code, T1.first_name FROM players AS T1 JOIN matches AS T2 ON T1.player_id = T2.winner_id WHERE T2.tourney_name = 'Australian Open'",original,original
+15వ తరగతి మరియు 1940 సంవత్సరానికి చెందిన పని సంఖ్య ఏది?,"SELECT works_no FROM table_name_69 WHERE class = ""15th"" AND year = ""1940""",Telugu,te
+Tell me the Laps for time/retired of +8 laps,"SELECT laps FROM table_name_35 WHERE time_retired = ""+8 laps""",original,original
+what's the winner with purse( $ ) value of bigger than 964017.2297960471 and date value of may 28,"SELECT winner FROM table_11621915_1 WHERE purse__$__ > 964017.2297960471 AND date = ""May 28""",original,original
+103.5 மெகாஹெர்ட்ஸ் அதிர்வெண் கொண்ட உரிமம் பெற்ற நகரத்தின் பெயரைக் கூறுக.,"SELECT city_of_license FROM table_name_80 WHERE frequency = ""103.5 mhz""",Tamil,ta
+102-வது அத்தியாயத்திற்கான ஒளிபரப்பு தேதிகளின் மொத்த எண்ணிக்கையைக் கூறுக.,"SELECT COUNT(original_air_date) FROM table_15584067_7 WHERE no_in_series = ""102""",Tamil,ta
+Which player is 6-2?,"SELECT player FROM table_name_9 WHERE height = ""6-2""",original,original
+"Who was the opponent on February 28, 1991","SELECT opponent FROM table_20745685_1 WHERE date = ""February 28, 1991""",original,original
+"నవంబర్ 18, 1990 నాటి హాజరు సంఖ్యలు ఏమిటి?","SELECT attendance FROM table_name_38 WHERE date = ""november 18, 1990""",Telugu,te
+वर्ष 1991 और 21 मार्च की तारीख के लिए शीर्षक क्या है?,"SELECT title FROM table_name_87 WHERE year = 1991 AND date = ""march 21""",Hindi,hi
+ఏంటే పబ్లికో రేడియో టెలివిజియన్ మాడ్రిడ్ (EPRTVM) సంస్థకు చెందిన రేడియో స్టేషన్లు ఏవి?,"SELECT radio_stations FROM table_23143607_1 WHERE organization = ""Ente Público Radio Televisión Madrid (EPRTVM)""",Telugu,te
+ఉత్తర ప్రీమియర్ లీగ్ ప్రీమియర్ డివిజన్‌గా పోటీ పడిన లీగ్ మరియు 2011–12 సీజన్ కలిగిన స్థాయి ఏది?,"SELECT AVG(level) FROM table_name_45 WHERE leaguecontested = ""northern premier league premier division"" AND season = ""2011–12""",Telugu,te
+किस तारीख को £8.8m का स्थानांतरण शुल्क था?,"स्थानांतरण_शुल्क = ""£8.8m"" होने पर table_name_45 से तारीख चुनें",Hindi,hi
+1.0.12 வெளியீட்டின் பதிப்பு என்ன?,"SELECT version FROM table_28540539_2 WHERE release = ""1.0.12""",Tamil,ta
+వాషింగ్టన్ స్వంత గ్రౌండ్‌లో ఆడిన చివరి ఆటలో ఫలితం ఏమిటి?,"SELECT result FROM table_28298589_4 WHERE home_team = ""Washington""",Telugu,te
+What is the total number of lyricist where the lyrics theme is romance and the song lasts 3:50?,"SELECT COUNT(lyricist) FROM table_10416547_1 WHERE lyrics_theme_style = ""Romance"" AND duration = ""3:50""",original,original
+Position 2 से कम और Drawn games 4 से कम होने पर Played games की सबसे अधिक संख्या क्या है?,SELECT MAX(played) FROM table_name_13 WHERE position < 2 AND drawn < 4,Hindi,hi
+1972-க்கு முன்பு 200 மீ கூடுதலாக நடைபெற்ற போட்டி எது?,"SELECT tournament FROM table_name_14 WHERE extra = ""200 m"" AND year < 1972",Tamil,ta
+What was the high rebounds after game 14 for Denver?,"SELECT high_rebounds FROM table_name_74 WHERE game > 14 AND team = ""denver""",original,original
+பண்ட் ரோட் ஓவலில் விளையாடிய வெளியேற்ற அணி எது?,"venue = ""punt road oval"" என உள்ள table_name_24 இலிருந்து away_team ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+AutoCAD Architectural Desktop 3 యొక్క వెర్షన్ ఏమిటి?,"SELECT version FROM table_19329117_1 WHERE official_name = ""AutoCAD Architectural Desktop 3""",Telugu,te
+What school is in 36 Jackson?,"SELECT school FROM table_name_41 WHERE county = ""36 jackson""",original,original
+किस 1998 के टूर्नामेंट में 2007 में 3R का प्रदर्शन था?,"SELECT 1998 FROM table_name_14 WHERE 2007 = ""3r""",Hindi,hi
+கட்சுயுகி ஹிரானாகா வேகமான சுற்றைப் பதிவு செய்தபோது வெற்றியாளர் யார்?,"SELECT winner FROM table_name_89 WHERE fastest_lap = ""katsuyuki hiranaka""",Tamil,ta
+59 కార్‌తో అత్యధిక లాంగ్ ఎవరిది?,SELECT MAX(long) FROM table_name_91 WHERE car = 59,Telugu,te
+"28 फरवरी, 1991 को विरोधी कौन था?","SELECT opponent FROM table_20745685_1 WHERE date = ""February 28, 1991""",Hindi,hi
+"సెంటర్ స్థానం కలిగి, పిక్ నంబర్ #22 ఉన్న కాలేజీ/జూనియర్/క్లబ్ జట్టు ఏది?","SELECT college_junior_club_team FROM table_name_31 WHERE position = ""centre"" AND pick__number = ""22""",Telugu,te
+What year has 54 (73) points?,"SELECT SUM(year) FROM table_name_55 WHERE pts = ""54 (73)""",original,original
+What is the aggregate of place for points being 35?,SELECT SUM(place) FROM table_name_52 WHERE points = 35,original,original
+किस To par का स्कोर 68 से अधिक है?,SELECT to_par FROM table_name_42 WHERE score > 68,Hindi,hi
+कंप्यूटर विज्ञान विभाग के सभी शिक्षकों के नाम ज्ञात करें,SELECT name FROM instructor WHERE dept_name = 'Comp. Sci.',Hindi,hi
+उस खिलाड़ी के लिए कौन सी PBA टीम है जो सांतो तोमास कॉलेज गया था?,"SELECT pba_team FROM table_name_50 WHERE college = ""santo tomas""",Hindi,hi
+उन्होंने कहाँ खेला जहाँ स्कोर 22-12 था?,"SELECT venue FROM table_name_21 WHERE result = ""22-12""",Hindi,hi
+"जिसका Skip pavol pitonak है, वह Lead कौन सा है?","SELECT lead FROM table_name_94 WHERE skip = ""pavol pitonak""",Hindi,hi
+జస్టిన్ లియోనార్డ్ అనే ఆటగాడు ఉన్న ప్రదేశం ఏది?,"SELECT place FROM table_name_48 WHERE player = ""justin leonard""",Telugu,te
+12/11/03 की तारीख के साथ कौन सी फिल्म जीती?,"SELECT recipient FROM table_name_78 WHERE date = ""12/11/03""",Hindi,hi
+టోనీ స్టీవర్ట్ విజేతగా నిలిచిన చెవ్రోలెట్ ఇంపాలా యొక్క సగటు వేగం ఎంత?,"SELECT avg_speed FROM table_name_47 WHERE winning_driver = ""tony stewart"" AND make = ""chevrolet impala""",Telugu,te
+no 3 के लिए सीजन क्या हैं?,"SELECT seasons FROM table_23886181_1 WHERE no = ""3""",Hindi,hi
+What is the entire inhabitants in Southeast Asia?,"SELECT MIN(total_population) FROM table_1389609_3 WHERE region = ""Southeast Asia""",original,original
+#14 ఏ స్థానంలో ఆడుతారు?,SELECT position FROM table_name_2 WHERE uni_number = 14,Telugu,te
+घर के मैदान में बेहॉक्स विरोधी टीम के खिलाफ मैच किस तारीख को हुआ था?,"SELECT date FROM table_name_17 WHERE home_away = ""home"" AND opponent = ""bayhawks""",Hindi,hi
+"Which Wins has a Draws smaller than 3, and Points of 26?",SELECT AVG(wins) FROM table_name_79 WHERE draws < 3 AND points = 26,original,original
+103.5 MHz की आवृत्ति वाले लाइसेंस शहर का नाम बताएं।,"SELECT city_of_license FROM table_name_80 WHERE frequency = ""103.5 mhz""",Hindi,hi
+Find the names and number of works of all artists who have at least one English songs.,"SELECT T1.artist_name, COUNT(*) FROM artist AS T1 JOIN song AS T2 ON T1.artist_name = T2.artist_name WHERE T2.languages = ""english"" GROUP BY T2.artist_name HAVING COUNT(*) >= 1",original,original
+What is the nationality of Gavin Rae?,"SELECT nat FROM table_name_9 WHERE name = ""gavin rae""",original,original
+"Who had the high rebounds, and how many did he have, for the game played on April 9?","SELECT high_rebounds FROM table_name_24 WHERE date = ""april 9""",original,original
+எந்தத் துறைக்கு 6 ஆண்டுகள் அனுபவம் உள்ளது?,"SELECT department FROM table_name_90 WHERE experience = ""6 years""",Tamil,ta
+108-85 என்ற மதிப்பெண் எந்த ஆட்டத்தில் பதிவான குறைந்தபட்ச மதிப்பெண்?,"SELECT MIN(game) FROM table_name_77 WHERE score = ""108-85""",Tamil,ta
+DWBL कॉलसाइन वाले मेट्रो मनीला फ्रीक्वेंसी का ब्रांडिंग क्या है?,"SELECT branding FROM table_name_19 WHERE location = ""metro manila"" AND callsign = ""dwbl""",Hindi,hi
+கிம்பர்லி பேஜ் எப்போது மையப் பக்க மாதிரியாக இருந்தார்?,"SELECT date FROM table_1566848_8 WHERE centerfold_model = ""Kymberly Paige""",Tamil,ta
+2010 ஃபிஃபா உலகக்கோப்பை தகுதி சுற்றின் தேதியைச் சொல்லுங்கள்,"SELECT date FROM table_name_85 WHERE competition = ""2010 ஃபிஃபா உலகக்கோப்பை தகுதி சுற்று""",Tamil,ta
+ब्राज़ीलियाई जू-जित्सू का उपयोग करने वाले मास्टर वाली कड़ी कब प्रसारित हुई थी?,"तालिका_14937957_1 से original_airdate चुनें जहाँ martial_art_style ""ब्राज़ीलियाई जू-जित्सू"" है",Hindi,hi
+"விம்பிள்டன் போட்டியில் 2009-ல் 1r மற்றும் 2011-ல் 2r எனில், 2007-ல் உள்ள மதிப்பு என்ன?","SELECT 2007 FROM table_name_36 WHERE 2009 = ""1r"" AND 2011 = ""2r"" AND tournament = ""wimbledon""",Tamil,ta
+A list of the top 10 countries by average invoice size. List country name and average invoice size.,"SELECT billing_country, AVG(total) FROM invoices GROUP BY billing_country ORDER BY AVG(total) DESC LIMIT 10",original,original
+"What is the Title, when the Composer(s) is Sakdatorn, and when the Arranger(s) is Jitrakorn Mongkoltham?","SELECT title FROM table_name_79 WHERE composer_s_ = ""sakdatorn"" AND arranger_s_ = ""jitrakorn mongkoltham""",original,original
+What are the positions for Menlo College?,"SELECT position FROM table_22603701_1 WHERE college = ""Menlo college""",original,original
+"ஆகஸ்ட் 22 திங்கட்கிழமைக்கு என்ன நிகழ்ச்சிகள் உள்ளன, ஆகஸ்ட் 24 புதன்கிழமை 19' 56.16 113.553mph ஆக இருக்கும்போது?","wed_24_aug = ""19' 56.16 113.553mph"" என இருக்கும்போது table_30058355_2 இலிருந்து mon_22_aug ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+What is the capital of the district who's simplified name is 信州区?,"SELECT COUNT(pinyin) FROM table_1300525_1 WHERE simplified = ""信州区""",original,original
+जीलोंग away टीम का स्कोर क्या है?,"SELECT away_team AS score FROM table_name_18 WHERE away_team = ""geelong""",Hindi,hi
+Which venue led to a result of 13th and had an extra of Long Race?,"SELECT venue FROM table_name_51 WHERE extra = ""long race"" AND result = ""13th""",original,original
+"What is Date, when Home Team is ""Everton""?","SELECT date FROM table_name_6 WHERE home_team = ""everton""",original,original
+இடைநிலைக்கான அதிகபட்ச கூரை வெப்பநிலையைக் குறிப்பிடவும்,"temperature_classification = ""Intermediate"" என உள்ள அட்டவணை_1538516_1 இலிருந்து maximum_ceiling_temperature ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+హెరెఫోర్డ్ యునైటెడ్ ఆడే అవే మ్యాచ్‌లో స్కోరు ఎంత?,"SELECT score FROM table_name_88 WHERE away_team = ""hereford united""",Telugu,te
+"किस तारीख को उपस्थिति 9,535 थी?","SELECT date FROM table_name_73 WHERE attendance = ""9,535""",Hindi,hi
+102 एपिसोड के लिए कुल प्रसारण तिथियों की संख्या बताएं,"SELECT COUNT(original_air_date) FROM table_15584067_7 WHERE no_in_series = ""102""",Hindi,hi
+హాట్ డాగ్స్ మస్కాట్ కలిగిన పాఠశాల యొక్క నమోదు సంఖ్య ఎంత?,"SELECT SUM(enrollment) FROM table_name_53 WHERE mascot = ""hot dogs""",Telugu,te
+1101 Against మరియు 0 కంటే తక్కువ Byes కలిగిన Losses ఏవి?,SELECT COUNT(losses) FROM table_name_52 WHERE against = 1101 AND byes < 0,Telugu,te
+"Which Level has a League Contested of northern premier league premier division, and a Season of 2011–12?","SELECT AVG(level) FROM table_name_45 WHERE leaguecontested = ""northern premier league premier division"" AND season = ""2011–12""",original,original
+కెండల్ గిల్ అత్యధికంగా ఎన్ని బ్లాక్స్ చేశాడు?,"SELECT MAX(blocks) FROM table_22824324_2 WHERE player = ""Kendall Gill""",Telugu,te
+रॉय इमर्सन के पास करियर में कुल कितने खिताब हैं?,"SELECT total_career_titles FROM table_23408094_14 WHERE player = ""Roy Emerson""",Hindi,hi
+उस स्कूल की नामांकन संख्या क्या है जिसका शुभंकर हॉट डॉग है?,"SELECT SUM(enrollment) FROM table_name_53 WHERE mascot = ""hot dogs""",Hindi,hi
+गैविन रे की राष्ट्रीयता क्या है?,"SELECT nat FROM table_name_9 WHERE name = ""gavin rae""",Hindi,hi
+16 మ్యాచ్‌లు మరియు పార్క్ సాంగ్-ఇన్ స్కోరర్ కలిగిన అత్యల్ప గోల్స్ ఏది?,"SELECT MIN(goals) FROM table_name_92 WHERE matches = ""16"" AND scorer = ""park sang-in""",Telugu,te
+What was the result when home was fc luzern (asl)?,"SELECT result FROM table_name_22 WHERE home = ""fc luzern (asl)""",original,original
+2006 में खेलने वाले खिलाड़ी की स्थिति क्या है?,"SELECT position FROM table_11734041_11 WHERE years_for_rockets = ""2006""",Hindi,hi
+मुझे ग्रेड c के साथ शटल रन बताएं,"टेबल_name_36 से shuttle_run__sec_ चुनें जहाँ grade = ""c"" है",Hindi,hi
+"307-க்கு முந்தையதாகவும், ஓட்ட நேரம் 5:48-க்கும் சமமாகவும், P.T. Barnum என்பது தலைப்பாகவும் உள்ள அத்தியாயத்தின் தேதி என்ன?","SELECT podcast_date FROM table_name_92 WHERE episode_number < 307 AND historical_references = ""p.t. barnum"" AND run_time = ""5:48""",Tamil,ta
+சிட்ரஸ் பவுலில் எந்த நகரம் ABC-யில் ஒளிபரப்பப்பட்டது?,"SELECT city FROM table_16046689_29 WHERE stadium = ""Citrus Bowl"" AND television = ""ABC""",Tamil,ta
+Which Entrepreneur(s) have mixalbum?,"SELECT entrepreneur_s_ FROM table_name_69 WHERE company_or_product_name = ""mixalbum""",original,original
+साउथ मेलबर्न किस दिन मेहमान टीम है?,"SELECT date FROM table_name_21 WHERE away_team = ""south melbourne""",Hindi,hi
+மேற்கு அல்லது தெற்கு முனையம் நீ 112 ப்ளூ ஸ்பிரிங்ஸிற்கு மேற்கே என்று இருக்கும்போது அதன் பெயர் என்ன?,"மேற்கு_அல்லது_தெற்கு_முனையம் = ""ne 112 west of blue springs"" என்ற அடிப்படையில் table_name_63 அட்டவணையிலிருந்து பெயரைத் தேர்ந்தெடுக்கவும்",Tamil,ta
+డెన్వర్ నగెట్స్‌పై ఆడిన ఏ లొకేషన్‌లో హాజరు ఎంత ఉంది?,"SELECT location_attendance FROM table_name_66 WHERE opponent = ""at denver nuggets""",Telugu,te
+What is the money rank of the poker player with the highest earnings?,SELECT Money_Rank FROM poker_player ORDER BY Earnings DESC LIMIT 1,original,original
+గేమ్ నంబర్ 76 కోసం హై రిబౌండ్‌లలో ఎన్ని వేర్వేరు ఫలితాలు ఉన్నాయి?,SELECT COUNT(high_rebounds) FROM table_27756314_11 WHERE game = 76,Telugu,te
+కట్సుయుకి హిరనకా అత్యంత వేగవంతమైన ల్యాప్ సాధించినప్పుడు విజేత ఎవరు?,"SELECT winner FROM table_name_89 WHERE fastest_lap = ""katsuyuki hiranaka""",Telugu,te
+किस देश का स्कोर 70-68-70-68=276 है?,SELECT country FROM table_name_43 WHERE score = 70 - 68 - 70 - 68 = 276,Hindi,hi
+అన్ని టెంప్లేట్ ఐడీలను మరియు ప్రతి టెంప్లేట్‌ను ఉపయోగిస్తున్న పత్రాల సంఖ్యను చూపించండి.,"SELECT template_id, COUNT(*) FROM Documents GROUP BY template_id",Telugu,te
+कौन सा खिलाड़ी 6-2 कद का है?,"SELECT player FROM table_name_9 WHERE height = ""6-2""",Hindi,hi
+What city in the Citrus Bowl aired on ABC?,"SELECT city FROM table_16046689_29 WHERE stadium = ""Citrus Bowl"" AND television = ""ABC""",original,original
+எதிரி யூஜி ஹிசாமட்சு ஆக இருக்கும் போது நிகழ்வு என்ன?,"SELECT event FROM table_name_9 WHERE opponent = ""yuji hisamatsu""",Tamil,ta
+லெனெவூ (1–0–1) தோல்வியடைந்த ஆட்டத்தின் தேதி என்ன?,"SELECT date FROM table_name_75 WHERE loss = ""leneveu (1–0–1)""",Tamil,ta
+लेंवेव्यू (1–0–1) की हार वाले खेल की तारीख क्या है?,"SELECT date FROM table_name_75 WHERE loss = ""leneveu (1–0–1)""",Hindi,hi
+DWBL అనే కాల్‌సైన్ కలిగిన మెట్రో మనిలా ఫ్రీక్వెన్సీ యొక్క బ్రాండింగ్ ఏమిటి?,"SELECT branding FROM table_name_19 WHERE location = ""metro manila"" AND callsign = ""dwbl""",Telugu,te
+डेनवर के लिए गेम 14 के बाद उच्चतम रिबाउंड क्या था?,"SELECT high_rebounds FROM table_name_74 WHERE game > 14 AND team = ""denver""",Hindi,hi
+What Location Attendance has an Opponent of at denver nuggets?,"SELECT location_attendance FROM table_name_66 WHERE opponent = ""at denver nuggets""",original,original
+What is the overall sum of the game with a pick less than 8 from the college of western michigan?,"SELECT SUM(overall) FROM table_name_23 WHERE pick < 8 AND college = ""western michigan""",original,original
+24-க்கு மேற்பட்ட கிரிட் அளவு கொண்ட மிகக் குறைந்த சுற்றுகளின் எண்ணிக்கை என்ன?,SELECT MIN(laps) FROM table_name_14 WHERE grid > 24,Tamil,ta
+3 से अधिक अंक वाली और 14 से अधिक मैच खेलने वाली टीम के लिए औसत हार क्या थी?,SELECT AVG(lost) FROM table_name_65 WHERE points > 3 AND played > 14,Hindi,hi
+पुरुष युगल खिलाड़ी हेइकी सोर्गे मेलिस माइस्ते ने कितने वर्ष खेले?,"SELECT COUNT(year) FROM table_14903627_1 WHERE mens_doubles = ""Heiki Sorge Meelis Maiste""",Hindi,hi
+"2009లో 1r మరియు 2011లో 2r ఉన్నప్పుడు, వింబుల్డన్ టోర్నమెంట్‌లో 2007 విలువ ఎంత?","SELECT 2007 FROM table_name_36 WHERE 2009 = ""1r"" AND 2011 = ""2r"" AND tournament = ""wimbledon""",Telugu,te
+सिट्रस बाउल में कौन सा शहर ABC पर प्रसारित हुआ?,"SELECT city FROM table_16046689_29 WHERE stadium = ""Citrus Bowl"" AND television = ""ABC""",Hindi,hi
+"जब गोल्ड कोस्ट, पर्थ, ऑकलैंड और सिडनी 'no' हैं, तो मेलबर्न के लिए परिणाम क्या है?","SELECT melbourne FROM table_name_1 WHERE gold_coast = ""no"" AND perth = ""no"" AND auckland = ""no"" AND sydney = ""no""",Hindi,hi
+பை உள்ள எதிரணியின் சாதனை என்ன?,"SELECT record FROM table_name_35 WHERE opponent = ""bye""",Tamil,ta
+What is the Worldwide Gross of the Film with a Rank of 16?,SELECT worldwide_gross FROM table_name_68 WHERE rank = 16,original,original
+List the names of people that are not entrepreneurs.,SELECT Name FROM people WHERE NOT People_ID IN (SELECT People_ID FROM entrepreneur),original,original
+20 ఫిక్స్‌చర్‌లు ఉన్న రౌండ్ యొక్క ప్రధాన తేదీ ఏది?,SELECT main_date FROM table_name_81 WHERE number_of_fixtures = 20,Telugu,te
+జనవరి 24న ఎక్కువ రీబౌండ్స్ సాధించినది ఎవరు?,"SELECT high_rebounds FROM table_name_68 WHERE date = ""january 24""",Telugu,te
+What is the pba team for the player who went to santo tomas college?,"SELECT pba_team FROM table_name_50 WHERE college = ""santo tomas""",original,original
+"6–3, 7–6 (7–3) के स्कोर वाले मैच में सिल्वा के साझेदार कौन थे?","SELECT partner FROM table_name_64 WHERE score = ""6–3, 7–6 (7–3)""",Hindi,hi
+"WHAT IS THE LOST WITH 1 LOSING BONUS, 148 POINTS?","SELECT lost FROM table_name_32 WHERE losing_bonus = ""1"" AND points_for = ""148""",original,original
+1992 సూపర్ కోపా సుడామెరికానాలో సాంటోస్ జట్టు ఏది?,"SELECT supercopa_sudamericana_1992 FROM table_name_83 WHERE team = ""santos""",Telugu,te
+"abuls smiltene என்ற கிளப்பின் மொத்த வெற்றிகளின் கூட்டுத்தொகையைச் சொல்ல முடியுமா, மேலும் அடித்த கோல்கள் 18-க்குக் குறைவாக இருக்க வேண்டும்?","SELECT SUM(wins) FROM table_name_47 WHERE club = ""abuls smiltene"" AND goals_for < 18",Tamil,ta
+"टोकियो जोकिओ, जिसे नॉर्म मैकेब ने निर्देशित किया था, वह किस श्रृंखला से था?","SELECT series FROM table_name_35 WHERE director = ""norm mccabe"" AND title = ""tokio jokio""",Hindi,hi
+core i7-3770 என்ற மாதிரி எண்ணிற்கு எந்த பாக எண்(கள்) உள்ளது?,"model_number = ""core i7-3770"" என உள்ள அட்டவணை_60-இலிருந்து part_number_s_-ஐத் தேர்ந்தெடுக்கவும்",Tamil,ta
+What was the final score of Washington's home game?,"SELECT result FROM table_28298589_4 WHERE home_team = ""Washington""",original,original
+"ప్రస్తుత బ్రాడ్‌వే కాస్ట్‌లో ఏ సభ్యుడు, అసలు బ్రాడ్‌వే కాస్ట్‌లో కాన్స్టాంటైన్ మరౌలిస్ పోషించిన పాత్రను పోషిస్తున్నారు?","SELECT current_broadway_cast FROM table_19529639_3 WHERE original_broadway_cast = ""Constantine Maroulis""",Telugu,te
+నార్మ్ మక్కేబ్ దర్శకత్వం వహించిన 'టోకియో జోకియో' ఏ సిరీస్ నుండి వచ్చింది?,"SELECT series FROM table_name_35 WHERE director = ""norm mccabe"" AND title = ""tokio jokio""",Telugu,te
+"What is the average attendnace for seasons before 1986, a margin of 6, and a Score of 13.16 (94) – 13.10 (88)?","SELECT AVG(attendance) FROM table_name_10 WHERE season < 1986 AND margin = 6 AND score = ""13.16 (94) – 13.10 (88)""",original,original
+केंडल गिल द्वारा किए गए ब्लॉक्स की अधिकतम संख्या क्या है?,"SELECT MAX(blocks) FROM table_22824324_2 WHERE player = ""Kendall Gill""",Hindi,hi
+What department as 6 years experience?,"SELECT department FROM table_name_90 WHERE experience = ""6 years""",original,original
+7260 பேர் விளையாட்டைப் பார்க்க வந்தபோது மதிப்பெண் என்ன?,"மதிப்பெண்ணைத் தேர்ந்தெடு table_20745746_1 இலிருந்து, அங்கு வருகை 7260 ஆக உள்ளது",Tamil,ta
+జనవరి 10న సందర్శక జట్టు ఏది?,"SELECT visitor FROM table_name_69 WHERE date = ""january 10""",Telugu,te
+What date was the race won by Louis Chiron?,"SELECT date FROM table_name_81 WHERE winning_drivers = ""louis chiron""",original,original
+రీమిక్స్‌ల ఆల్బమ్ ఉన్న వెర్షన్ ఏ సంవత్సరంలో విడుదలైంది?,"SELECT year FROM table_name_76 WHERE album = ""remixes""",Telugu,te
+रैंक 2 पर स्थित Joyus Housing के लिए मंजिलों की न्यूनतम संख्या क्या है?,"SELECT MIN(floors) FROM table_name_59 WHERE name = ""joyus housing"" AND rank < 2",Hindi,hi
+उन लोगों के नामों की सूची बनाएं जो उद्यमी नहीं हैं।,SELECT Name FROM people WHERE NOT People_ID IN (SELECT People_ID FROM entrepreneur),Hindi,hi
+16వ ర్యాంక్‌లో ఉన్న సినిమా యొక్క ప్రపంచవ్యాప్త మొత్తం ఆదాయం ఎంత?,SELECT worldwide_gross FROM table_name_68 WHERE rank = 16,Telugu,te
+What is the most number of blocks kendall gill had?,"SELECT MAX(blocks) FROM table_22824324_2 WHERE player = ""Kendall Gill""",original,original
+"जिस जगह का खिलाड़ी जस्टिन लियोनार्ड है, वह कौन सी जगह है?","SELECT place FROM table_name_48 WHERE player = ""justin leonard""",Hindi,hi
+68 కంటే ఎక్కువ స్కోర్ ఉన్న To par ఏది?,SELECT to_par FROM table_name_42 WHERE score > 68,Telugu,te
+102వ ఎపిసోడ్‌కు మొత్తం ప్రసార తేదీల సంఖ్యను పేర్కొనండి,"SELECT COUNT(original_air_date) FROM table_15584067_7 WHERE no_in_series = ""102""",Telugu,te
+मुझे 2010 फीफा विश्व कप क्वालीफिकेशन की तारीख बताएं,"SELECT date FROM table_name_85 WHERE competition = ""2010 fifa world cup qualification""",Hindi,hi
+செப்டம்பர் 25 அன்று ட்வின்ஸ் அணியுடன் விளையாடியபோது சொந்த மைதான அணியின் சாதனை என்ன?,"SELECT record FROM table_name_57 WHERE opponent = ""twins"" AND date = ""september 25""",Tamil,ta
+17 ఫిబ్రవరి 1900న 'a' వేదికపై ఎవరితో ఆడారు?,"SELECT opponent FROM table_name_43 WHERE venue = ""a"" AND date = ""17 february 1900""",Telugu,te
+108-85 స్కోరు ఏ అత్యల్ప గేమ్‌లో వచ్చింది?,"SELECT MIN(game) FROM table_name_77 WHERE score = ""108-85""",Telugu,te
+ஜஸ்டின் லியோனார்ட் என்ற வீரர் எந்த இடத்தில் உள்ளார்?,"SELECT place FROM table_name_48 WHERE player = ""justin leonard""",Tamil,ta
+1978 உலகக் கோப்பை காற்பந்து தகுதிச் சுற்றுகள் எந்த இடத்தில் நடத்தப்பட்டன?,"SELECT venue FROM table_name_48 WHERE competition = ""1978 fifa world cup qualification""",Tamil,ta
+"தற்போதைய பிராட்வே குழுவில் உள்ள உறுப்பினர்களில், அசல் பிராட்வே குழுவில் கான்ஸ்டன்டைன் மரௌலிஸ் நடித்த கதாபாத்திரத்தை யார் நடிக்கிறார்?","SELECT current_broadway_cast FROM table_19529639_3 WHERE original_broadway_cast = ""Constantine Maroulis""",Tamil,ta
+Name the sign of zodiac for chithirai,"SELECT sign_of_zodiac FROM table_169955_1 WHERE tamil_calendar = ""Chithirai""",original,original
+When has a Source of rasmussen reports?,"SELECT date FROM table_name_39 WHERE source = ""rasmussen reports""",original,original
+"20 కంటే ఎక్కువ వెండి పతకాలు మరియు 135 కాంస్య పతకాలు ఉన్నప్పుడు, మొత్తం బంగారు పతకాల సంఖ్య ఎంత?",SELECT COUNT(gold) FROM table_name_22 WHERE silver > 20 AND bronze = 135,Telugu,te
+இரண்டு சிசிலிகளின் ஃபெர்டினண்ட் I-ன் மகளான ராணியின் கணவர் யார்?,"SELECT spouse FROM table_name_54 WHERE father = ""ferdinand i of the two sicilies""",Tamil,ta

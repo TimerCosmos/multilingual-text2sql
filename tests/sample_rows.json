@@ -1,0 +1,157 @@
+[
+ {
+  "question": "What venue did richmond play at as the home team?",
+  "context": "CREATE TABLE table_name_7 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT venue FROM table_name_7 WHERE home_team = \"richmond\""
+ },
+ {
+  "question": "How many games had a crowd larger than 20000?",
+  "context": "CREATE TABLE table_name_7 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT COUNT(*) FROM table_name_7 WHERE crowd > 20000"
+ },
+ {
+  "question": "What was the largest crowd when richmond was the home team?",
+  "context": "CREATE TABLE table_name_7 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT MAX(crowd) FROM table_name_7 WHERE home_team = \"richmond\""
+ },
+ {
+  "question": "What venue did carlton play at as the home team?",
+  "context": "CREATE TABLE table_name_8 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT venue FROM table_name_8 WHERE home_team = \"carlton\""
+ },
+ {
+  "question": "How many games had a crowd larger than 21000?",
+  "context": "CREATE TABLE table_name_8 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT COUNT(*) FROM table_name_8 WHERE crowd > 21000"
+ },
+ {
+  "question": "What was the largest crowd when carlton was the home team?",
+  "context": "CREATE TABLE table_name_8 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT MAX(crowd) FROM table_name_8 WHERE home_team = \"carlton\""
+ },
+ {
+  "question": "What venue did geelong play at as the home team?",
+  "context": "CREATE TABLE table_name_9 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT venue FROM table_name_9 WHERE home_team = \"geelong\""
+ },
+ {
+  "question": "How many games had a crowd larger than 22000?",
+  "context": "CREATE TABLE table_name_9 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT COUNT(*) FROM table_name_9 WHERE crowd > 22000"
+ },
+ {
+  "question": "What was the largest crowd when geelong was the home team?",
+  "context": "CREATE TABLE table_name_9 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT MAX(crowd) FROM table_name_9 WHERE home_team = \"geelong\""
+ },
+ {
+  "question": "What venue did essendon play at as the home team?",
+  "context": "CREATE TABLE table_name_10 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT venue FROM table_name_10 WHERE home_team = \"essendon\""
+ },
+ {
+  "question": "How many games had a crowd larger than 23000?",
+  "context": "CREATE TABLE table_name_10 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT COUNT(*) FROM table_name_10 WHERE crowd > 23000"
+ },
+ {
+  "question": "What was the largest crowd when essendon was the home team?",
+  "context": "CREATE TABLE table_name_10 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT MAX(crowd) FROM table_name_10 WHERE home_team = \"essendon\""
+ },
+ {
+  "question": "What venue did collingwood play at as the home team?",
+  "context": "CREATE TABLE table_name_11 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT venue FROM table_name_11 WHERE home_team = \"collingwood\""
+ },
+ {
+  "question": "How many games had a crowd larger than 24000?",
+  "context": "CREATE TABLE table_name_11 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT COUNT(*) FROM table_name_11 WHERE crowd > 24000"
+ },
+ {
+  "question": "What was the largest crowd when collingwood was the home team?",
+  "context": "CREATE TABLE table_name_11 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT MAX(crowd) FROM table_name_11 WHERE home_team = \"collingwood\""
+ },
+ {
+  "question": "What venue did fitzroy play at as the home team?",
+  "context": "CREATE TABLE table_name_12 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT venue FROM table_name_12 WHERE home_team = \"fitzroy\""
+ },
+ {
+  "question": "How many games had a crowd larger than 25000?",
+  "context": "CREATE TABLE table_name_12 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT COUNT(*) FROM table_name_12 WHERE crowd > 25000"
+ },
+ {
+  "question": "What was the largest crowd when fitzroy was the home team?",
+  "context": "CREATE TABLE table_name_12 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT MAX(crowd) FROM table_name_12 WHERE home_team = \"fitzroy\""
+ },
+ {
+  "question": "What venue did hawthorn play at as the home team?",
+  "context": "CREATE TABLE table_name_13 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT venue FROM table_name_13 WHERE home_team = \"hawthorn\""
+ },
+ {
+  "question": "How many games had a crowd larger than 26000?",
+  "context": "CREATE TABLE table_name_13 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT COUNT(*) FROM table_name_13 WHERE crowd > 26000"
+ },
+ {
+  "question": "What was the largest crowd when hawthorn was the home team?",
+  "context": "CREATE TABLE table_name_13 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT MAX(crowd) FROM table_name_13 WHERE home_team = \"hawthorn\""
+ },
+ {
+  "question": "What venue did melbourne play at as the home team?",
+  "context": "CREATE TABLE table_name_14 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT venue FROM table_name_14 WHERE home_team = \"melbourne\""
+ },
+ {
+  "question": "How many games had a crowd larger than 27000?",
+  "context": "CREATE TABLE table_name_14 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT COUNT(*) FROM table_name_14 WHERE crowd > 27000"
+ },
+ {
+  "question": "What was the largest crowd when melbourne was the home team?",
+  "context": "CREATE TABLE table_name_14 (home_team VARCHAR, crowd INTEGER, venue VARCHAR, date VARCHAR)",
+  "answer": "SELECT MAX(crowd) FROM table_name_14 WHERE home_team = \"melbourne\""
+ },
+ {
+  "question": "List the names of users who were credited more than 25000.",
+  "context": "CREATE TABLE users (id INTEGER, name VARCHAR, credited_amount INTEGER, city VARCHAR); CREATE TABLE orders (order_id INTEGER, user_id INTEGER, total INTEGER)",
+  "answer": "SELECT name FROM users WHERE credited_amount > 25000"
+ },
+ {
+  "question": "How many orders did each user place? Show name and count.",
+  "context": "CREATE TABLE users (id INTEGER, name VARCHAR, credited_amount INTEGER, city VARCHAR); CREATE TABLE orders (order_id INTEGER, user_id INTEGER, total INTEGER)",
+  "answer": "SELECT T1.name, COUNT(*) FROM users AS T1 JOIN orders AS T2 ON T1.id = T2.user_id GROUP BY T1.id"
+ },
+ {
+  "question": "Show user names ordered by credited amount from highest to lowest.",
+  "context": "CREATE TABLE users (id INTEGER, name VARCHAR, credited_amount INTEGER, city VARCHAR); CREATE TABLE orders (order_id INTEGER, user_id INTEGER, total INTEGER)",
+  "answer": "SELECT name FROM users ORDER BY credited_amount DESC"
+ },
+ {
+  "question": "Which city has the most users?",
+  "context": "CREATE TABLE users (id INTEGER, name VARCHAR, credited_amount INTEGER, city VARCHAR); CREATE TABLE orders (order_id INTEGER, user_id INTEGER, total INTEGER)",
+  "answer": "SELECT city FROM users GROUP BY city ORDER BY COUNT(*) DESC LIMIT 1"
+ },
+ {
+  "question": "What is the average order total?",
+  "context": "CREATE TABLE users (id INTEGER, name VARCHAR, credited_amount INTEGER, city VARCHAR); CREATE TABLE orders (order_id INTEGER, user_id INTEGER, total INTEGER)",
+  "answer": "SELECT AVG(total) FROM orders"
+ },
+ {
+  "question": "What is the average order total?",
+  "context": "CREATE TABLE users (id INTEGER, name VARCHAR, credited_amount INTEGER, city VARCHAR); CREATE TABLE orders (order_id INTEGER, user_id INTEGER, total INTEGER)",
+  "answer": "SELECT AVG(total) FROM orders"
+ },
+ {
+  "question": "Broken row whose SQL does not run",
+  "context": "CREATE TABLE users (id INTEGER, name VARCHAR, credited_amount INTEGER, city VARCHAR); CREATE TABLE orders (order_id INTEGER, user_id INTEGER, total INTEGER)",
+  "answer": "SELECT nope FROM missing_table"
+ }
+]

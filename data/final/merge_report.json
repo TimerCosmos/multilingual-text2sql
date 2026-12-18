@@ -1,0 +1,42 @@
+{
+  "train": {
+    "rows": 3960,
+    "per_language": {
+      "en": 1000,
+      "hi": 979,
+      "ta": 986,
+      "te": 995
+    },
+    "flagged": {
+      "ta_flagged": 14,
+      "hi_flagged": 21,
+      "te_flagged": 5
+    },
+    "kept_with_value_in_new_script": {
+      "hi_value_transliterated": 519,
+      "ta_value_transliterated": 498,
+      "te_value_transliterated": 533
+    },
+    "base_questions_dropped_from_test": 0
+  },
+  "test": {
+    "rows": 784,
+    "per_language": {
+      "en": 196,
+      "hi": 196,
+      "ta": 196,
+      "te": 196
+    },
+    "flagged": {
+      "hi_flagged": 4,
+      "ta_flagged": 1,
+      "te_flagged": 1
+    },
+    "kept_with_value_in_new_script": {
+      "hi_value_transliterated": 102,
+      "ta_value_transliterated": 112,
+      "te_value_transliterated": 112
+    },
+    "base_questions_dropped_from_test": 4
+  }
+}
