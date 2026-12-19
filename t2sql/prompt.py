@@ -24,6 +24,10 @@ def build_prompt(context: str, question: str) -> str:
 
 _FENCE = re.compile(r"```(?:sql|sqlite)?\s*(.*?)```", re.IGNORECASE | re.DOTALL)
 _START = re.compile(r"\b(SELECT|WITH)\b", re.IGNORECASE)
+# a new line that starts with one of these still belongs to the same query
+_CONTINUE = re.compile(r"^\s*(FROM|WHERE|AND|OR|NOT|GROUP|ORDER|HAVING|LIMIT|OFFSET|JOIN|INNER|LEFT|RIGHT|"
+                       r"CROSS|OUTER|ON|UNION|INTERSECT|EXCEPT|AS|CASE|WHEN|THEN|ELSE|END|IN|LIKE|BETWEEN|"
+                       r"SELECT|WITH|[(),*=<>!0-9'\"])", re.IGNORECASE)
 
 
 def extract_sql(text: str) -> str:
@@ -40,7 +44,7 @@ def extract_sql(text: str) -> str:
     m = _START.search(t)
     if m:
         t = t[m.start():]
-    # stop at the first statement end or blank line, ignoring ';' inside quotes
+    # stop at the first statement end, a blank line or a non-SQL line, ignoring ';' inside quotes
     out, quote = [], None
     for i, ch in enumerate(t):
         if quote:
@@ -50,7 +54,11 @@ def extract_sql(text: str) -> str:
             quote = ch
         elif ch == ";":
             break
-        elif ch == "\n" and t[i + 1:i + 2] == "\n":
+        elif ch == "\ufffd":  # a broken character: the query is over
             break
+        elif ch == "\n":
+            nxt = t[i + 1:].split("\n", 1)[0]
+            if not nxt.strip() or not _CONTINUE.match(nxt):  # blank line or a line that is not SQL
+                break
         out.append(ch)
     return " ".join("".join(out).split())

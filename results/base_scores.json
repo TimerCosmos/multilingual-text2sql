@@ -1,0 +1,48 @@
+{
+  "name": "Base model",
+  "summary": {
+    "en": {
+      "exec_match": 0.01020408163265306,
+      "exact_match": 0.00510204081632653,
+      "valid_sql": 0.025510204081632654,
+      "safe_sql": 0.025510204081632654,
+      "n": 196,
+      "both_empty_share": 0.0
+    },
+    "all": {
+      "exec_match": 0.006377551020408163,
+      "exact_match": 0.0012755102040816326,
+      "valid_sql": 0.025510204081632654,
+      "safe_sql": 0.025510204081632654,
+      "n": 784,
+      "both_empty_share": 0.0
+    },
+    "hi": {
+      "exec_match": 0.00510204081632653,
+      "exact_match": 0.0,
+      "valid_sql": 0.025510204081632654,
+      "safe_sql": 0.025510204081632654,
+      "n": 196,
+      "both_empty_share": 0.0
+    },
+    "ta": {
+      "exec_match": 0.00510204081632653,
+      "exact_match": 0.0,
+      "valid_sql": 0.025510204081632654,
+      "safe_sql": 0.025510204081632654,
+      "n": 196,
+      "both_empty_share": 0.0
+    },
+    "te": {
+      "exec_match": 0.00510204081632653,
+      "exact_match": 0.0,
+      "valid_sql": 0.025510204081632654,
+      "safe_sql": 0.025510204081632654,
+      "n": 196,
+      "both_empty_share": 0.0
+    },
+    "missing_predictions": 764,
+    "gold_errors": 0
+  },
+  "table_markdown": "| Language | n | Base model: execution accuracy | Exact match | Valid SQL | Safe SQL |\n|---|---|---|---|---|---|\n| English | 196 | 1.0% | 0.5% | 2.6% | 2.6% |\n| Hindi | 196 | 0.5% | 0.0% | 2.6% | 2.6% |\n| Tamil | 196 | 0.5% | 0.0% | 2.6% | 2.6% |\n| Telugu | 196 | 0.5% | 0.0% | 2.6% | 2.6% |\n| All languages | 784 | 0.6% | 0.1% | 2.6% | 2.6% |"
+}
