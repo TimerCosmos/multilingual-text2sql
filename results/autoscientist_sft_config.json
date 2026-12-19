@@ -5,11 +5,23 @@
   "training_type": "lora",
   "data_format": "chat",
   "hyperparams": {
-    "lora": true, "lora_r": 32, "lora_alpha": 64, "lora_dropout": 0,
+    "lora": true,
+    "lora_r": 64,
+    "lora_alpha": 128,
+    "lora_dropout": 0,
     "lora_trainable_modules": "q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj",
-    "n_epochs": 3, "n_evals": 5, "batch_size": "max",
-    "learning_rate": 0.00001, "lr_scheduler_type": "cosine", "scheduler_num_cycles": 0.5,
-    "min_lr_ratio": 0.1, "warmup_ratio": 0.05, "weight_decay": 0.01, "max_grad_norm": 1,
-    "train_on_inputs": false, "base_model_size": "4B"
-  }
+    "n_epochs": 5,
+    "n_evals": 5,
+    "batch_size": "max",
+    "learning_rate": 1e-05,
+    "lr_scheduler_type": "cosine",
+    "scheduler_num_cycles": 0.5,
+    "min_lr_ratio": 0.1,
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1,
+    "train_on_inputs": false,
+    "base_model_size": "4B"
+  },
+  "note": "Third AutoScientist run, the published model (61.5%). The first run used lora_r 32, lora_alpha 64, n_epochs 3 and scored 42.2%."
 }
