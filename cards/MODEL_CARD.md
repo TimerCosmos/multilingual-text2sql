@@ -35,11 +35,11 @@ The same 784 held-out questions for both models: 196 questions, each asked in al
 <!-- RESULTS_TABLE -->
 | Language | Base model: execution accuracy | Fine-tuned: execution accuracy | Change | Fine-tuned: valid SQL |
 |---|---|---|---|---|
-| English | 51.5% | 53.1% | +1.6 pts | 98.0% |
-| Hindi | 35.7% | 43.9% | +8.2 pts | 97.4% |
-| Tamil | 28.6% | 33.7% | +5.1 pts | 96.9% |
-| Telugu | 29.6% | 38.3% | +8.7 pts | 98.0% |
-| All languages | 36.4% | 42.2% | +5.8 pts | 97.6% |
+| English | 51.0% | 53.1% | +2.0 pts | 98.0% |
+| Hindi | 35.2% | 43.9% | +8.7 pts | 97.4% |
+| Tamil | 28.1% | 33.7% | +5.6 pts | 96.9% |
+| Telugu | 29.1% | 38.3% | +9.2 pts | 98.0% |
+| All languages | 35.8% | 42.2% | +6.4 pts | 97.6% |
 <!-- /RESULTS_TABLE -->
 
 The biggest gains are in Hindi, Tamil and Telugu, where the base model was weakest. The base model often copied translated words into the SQL (for example a value written in Hindi, Tamil or Telugu script inside `WHERE`), while the tables store English values.

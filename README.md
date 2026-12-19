@@ -13,11 +13,11 @@ A small open model that turns a question in English, Hindi, Tamil or Telugu into
 <!-- RESULTS_TABLE -->
 | Language | Base model: execution accuracy | Fine-tuned: execution accuracy | Change | Fine-tuned: valid SQL |
 |---|---|---|---|---|
-| English | 51.5% | 53.1% | +1.6 pts | 98.0% |
-| Hindi | 35.7% | 43.9% | +8.2 pts | 97.4% |
-| Tamil | 28.6% | 33.7% | +5.1 pts | 96.9% |
-| Telugu | 29.6% | 38.3% | +8.7 pts | 98.0% |
-| All languages | 36.4% | 42.2% | +5.8 pts | 97.6% |
+| English | 51.0% | 53.1% | +2.0 pts | 98.0% |
+| Hindi | 35.2% | 43.9% | +8.7 pts | 97.4% |
+| Tamil | 28.1% | 33.7% | +5.6 pts | 96.9% |
+| Telugu | 29.1% | 38.3% | +9.2 pts | 98.0% |
+| All languages | 35.8% | 42.2% | +6.4 pts | 97.6% |
 <!-- /RESULTS_TABLE -->
 
 The base model gets the plain prompt; the fine-tuned model gets the same prompt in Qwen3's chat format with an empty thinking block, as AutoScientist trained it. The fine-tuned model writes one stray token after each query where its end-of-turn marker should be, so the scorer ends a query at the first non-ASCII character outside quotes, for both models. Details are in the model card (`cards/MODEL_CARD.md`).

@@ -2,47 +2,47 @@
   "name": "Base model",
   "summary": {
     "en": {
-      "exec_match": 0.01020408163265306,
-      "exact_match": 0.00510204081632653,
-      "valid_sql": 0.025510204081632654,
-      "safe_sql": 0.025510204081632654,
+      "exec_match": 0.5102040816326531,
+      "exact_match": 0.5612244897959183,
+      "valid_sql": 0.9846938775510204,
+      "safe_sql": 1.0,
       "n": 196,
-      "both_empty_share": 0.0
+      "both_empty_share": 0.05181347150259067
     },
     "all": {
-      "exec_match": 0.006377551020408163,
-      "exact_match": 0.0012755102040816326,
-      "valid_sql": 0.025510204081632654,
-      "safe_sql": 0.025510204081632654,
+      "exec_match": 0.35841836734693877,
+      "exact_match": 0.34311224489795916,
+      "valid_sql": 0.985969387755102,
+      "safe_sql": 1.0,
       "n": 784,
-      "both_empty_share": 0.0
+      "both_empty_share": 0.045278137128072445
     },
     "hi": {
-      "exec_match": 0.00510204081632653,
-      "exact_match": 0.0,
-      "valid_sql": 0.025510204081632654,
-      "safe_sql": 0.025510204081632654,
+      "exec_match": 0.3520408163265306,
+      "exact_match": 0.2653061224489796,
+      "valid_sql": 0.9897959183673469,
+      "safe_sql": 1.0,
       "n": 196,
-      "both_empty_share": 0.0
+      "both_empty_share": 0.061855670103092786
     },
     "ta": {
-      "exec_match": 0.00510204081632653,
-      "exact_match": 0.0,
-      "valid_sql": 0.025510204081632654,
-      "safe_sql": 0.025510204081632654,
+      "exec_match": 0.28061224489795916,
+      "exact_match": 0.2602040816326531,
+      "valid_sql": 0.9846938775510204,
+      "safe_sql": 1.0,
       "n": 196,
-      "both_empty_share": 0.0
+      "both_empty_share": 0.031088082901554404
     },
     "te": {
-      "exec_match": 0.00510204081632653,
-      "exact_match": 0.0,
-      "valid_sql": 0.025510204081632654,
-      "safe_sql": 0.025510204081632654,
+      "exec_match": 0.29081632653061223,
+      "exact_match": 0.2857142857142857,
+      "valid_sql": 0.9846938775510204,
+      "safe_sql": 1.0,
       "n": 196,
-      "both_empty_share": 0.0
+      "both_empty_share": 0.03626943005181347
     },
-    "missing_predictions": 764,
+    "missing_predictions": 0,
     "gold_errors": 0
   },
-  "table_markdown": "| Language | n | Base model: execution accuracy | Exact match | Valid SQL | Safe SQL |\n|---|---|---|---|---|---|\n| English | 196 | 1.0% | 0.5% | 2.6% | 2.6% |\n| Hindi | 196 | 0.5% | 0.0% | 2.6% | 2.6% |\n| Tamil | 196 | 0.5% | 0.0% | 2.6% | 2.6% |\n| Telugu | 196 | 0.5% | 0.0% | 2.6% | 2.6% |\n| All languages | 784 | 0.6% | 0.1% | 2.6% | 2.6% |"
+  "table_markdown": "| Language | n | Base model: execution accuracy | Exact match | Valid SQL | Safe SQL |\n|---|---|---|---|---|---|\n| English | 196 | 51.0% | 56.1% | 98.5% | 100.0% |\n| Hindi | 196 | 35.2% | 26.5% | 99.0% | 100.0% |\n| Tamil | 196 | 28.1% | 26.0% | 98.5% | 100.0% |\n| Telugu | 196 | 29.1% | 28.6% | 98.5% | 100.0% |\n| All languages | 784 | 35.8% | 34.3% | 98.6% | 100.0% |"
 }
