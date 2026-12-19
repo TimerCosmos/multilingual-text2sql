@@ -1,10 +1,6 @@
 ---
-# Paste this whole file into README.md of your Hugging Face model repo.
-# Replace every CAPITALISED placeholder, then delete these comment lines.
-# license: use the base model's license (Qwen2.5-1.5B-Instruct is apache-2.0;
-# check the base model's own page if you picked another one).
 license: apache-2.0
-base_model: BASE_MODEL_ID
+base_model: Qwen/Qwen3-4B-Base
 library_name: peft
 language:
 - en
@@ -17,35 +13,44 @@ tags:
 - sqlite
 - multilingual
 - indic
+- lora
 - adaption
 - autoscientist
 datasets:
-- YOUR_HF_NAME/indic-text2sql-4lang
+- Yasaswi77/indic-text2sql-4lang
 - b-mc2/sql-create-context
 pipeline_tag: text-generation
 ---
 
 # Text-to-SQL in English, Hindi, Tamil and Telugu
 
-A small open model that turns a question in **English, Hindi, Tamil or Telugu** into a **single read-only SQLite `SELECT` query** for the tables you give it. Table and column names stay in English, as they would in a real database; only the question changes language.
+A LoRA adapter for [Qwen/Qwen3-4B-Base](https://huggingface.co/Qwen/Qwen3-4B-Base) that turns a question in **English, Hindi, Tamil or Telugu** into a **single read-only SQLite `SELECT` query** for the tables you give it. Table and column names stay in English, as they would in a real database; only the question changes language.
 
-Built for the Adaptive Intelligence Challenge (Adaption Labs on HackCulture), trained with Adaption's AutoScientist on a dataset translated and cleaned with Adaption's data tools.
+Built for the Adaptive Intelligence Challenge (Adaption Labs on HackCulture). The questions were translated with Adaption's Expand and the model was trained with Adaption's AutoScientist.
 
 ## Results
 
-Same 800 held-out questions for both models (200 per language; the same 200 questions in each language), same prompt, greedy decoding. A query counts as correct when it returns the same rows as the reference SQL on three random SQLite databases built from the schema.
+The same 784 held-out questions for both models: 196 questions, each asked in all four languages. Greedy decoding. A query counts as correct when it returns the same rows as the reference SQL on three random SQLite databases built from the schema.
 
-PASTE THE TABLE FROM results/results_table.md HERE
-
+<!-- RESULTS_TABLE -->
 | Language | Base model: execution accuracy | Fine-tuned: execution accuracy | Change | Fine-tuned: valid SQL |
 |---|---|---|---|---|
-| English | X% | Y% | +Z pts | V% |
-| Hindi | X% | Y% | +Z pts | V% |
-| Tamil | X% | Y% | +Z pts | V% |
-| Telugu | X% | Y% | +Z pts | V% |
-| All languages | X% | Y% | +Z pts | V% |
+| English | 51.5% | 53.1% | +1.6 pts | 98.0% |
+| Hindi | 35.7% | 43.9% | +8.2 pts | 97.4% |
+| Tamil | 28.6% | 33.7% | +5.1 pts | 96.9% |
+| Telugu | 29.6% | 38.3% | +8.7 pts | 98.0% |
+| All languages | 36.4% | 42.2% | +5.8 pts | 97.6% |
+<!-- /RESULTS_TABLE -->
 
-Scoring code and the notebook that produced these numbers: GITHUB_REPO_URL and KAGGLE_NOTEBOOK_URL.
+The biggest gains are in Hindi, Tamil and Telugu, where the base model was weakest. The base model often copied translated words into the SQL (for example a value written in Hindi, Tamil or Telugu script inside `WHERE`), while the tables store English values.
+
+Scoring code and the notebook that produced these numbers: [GitHub](https://github.com/TimerCosmos/multilingual-text2sql) and [Kaggle notebook](https://www.kaggle.com/code/yasaswikanchibhotla/multilingual-text-to-sql).
+
+### How each model was asked
+
+- **Base model:** the plain prompt below, ending in `SQL:`.
+- **Fine-tuned model:** the same prompt as the user turn of Qwen3's chat format, with the empty thinking block already written in (`enable_thinking=False`), because AutoScientist trained it in chat format.
+- After the SQL, the fine-tuned model writes one stray token (an emoji, a CJK word or a rare symbol) where Qwen3's end-of-turn marker should be. Qwen3-4B-Base never learned that marker, and LoRA does not train the output layer, so it cannot produce it. The scorer ends a query at the first non-ASCII character outside quotes. This rule is applied to both models the same way; quoted Hindi, Tamil or Telugu values are kept.
 
 ## How to use
 
@@ -54,11 +59,11 @@ import torch
 from peft import PeftModel
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-base = "BASE_MODEL_ID"
-adapter = "YOUR_HF_NAME/YOUR_MODEL_NAME"
-tok = AutoTokenizer.from_pretrained(base)
+base = "Qwen/Qwen3-4B-Base"
+adapter = "Yasaswi77/adaption_multilingual_text_to_sql"
+tok = AutoTokenizer.from_pretrained(adapter)
 model = AutoModelForCausalLM.from_pretrained(base, torch_dtype=torch.float16, device_map="auto")
-model = PeftModel.from_pretrained(model, adapter)
+model = PeftModel.from_pretrained(model, adapter).merge_and_unload()
 
 schema = "CREATE TABLE users (id INTEGER, name VARCHAR, credited_amount INTEGER);"
 question = "25000 से ज़्यादा राशि वाले उपयोगकर्ताओं के नाम बताइए"   # Hindi
@@ -67,24 +72,40 @@ prompt = (
     "The question may be in English, Hindi, Tamil or Telugu.\n\n"
     f"Schema:\n{schema}\n\nQuestion: {question}\n\nSQL:"
 )
-text = tok.apply_chat_template([{"role": "user", "content": prompt}], tokenize=False, add_generation_prompt=True)
+text = tok.apply_chat_template([{"role": "user", "content": prompt}], tokenize=False,
+                               add_generation_prompt=True, enable_thinking=False)
 ids = tok(text, return_tensors="pt", add_special_tokens=False).to(model.device)
 out = model.generate(**ids, max_new_tokens=160, do_sample=False)
-print(tok.decode(out[0, ids["input_ids"].shape[1]:], skip_special_tokens=True))
+raw = tok.decode(out[0, ids["input_ids"].shape[1]:], skip_special_tokens=True)
+
+def first_query(raw):
+    """Keep the SQL; stop at ';', a new line, or a non-ASCII character outside quotes."""
+    t, kept, quote = raw[raw.upper().find("SELECT"):], [], None
+    for ch in t:
+        if quote:
+            quote = None if ch == quote else quote
+        elif ch in "'\"":
+            quote = ch
+        elif ch in ";\n" or ord(ch) > 127:
+            break
+        kept.append(ch)
+    return "".join(kept).strip()
+
+print(first_query(raw))
 # SELECT name FROM users WHERE credited_amount > 25000
 ```
 
-Use the exact prompt above; it is the one the model was trained and tested with.
+The full extraction used for scoring is `extract_sql` in `t2sql/prompt.py` of the GitHub repo.
 
-## Training data
+## Training
 
-[YOUR_HF_NAME/indic-text2sql-4lang](https://huggingface.co/datasets/YOUR_HF_NAME/indic-text2sql-4lang):
+- **Data:** [Yasaswi77/indic-text2sql-4lang](https://huggingface.co/datasets/Yasaswi77/indic-text2sql-4lang), train split: 3,960 rows (English 1,000, Hindi 979, Tamil 986, Telugu 995).
+- **Method:** Adaption AutoScientist (Tiny), supervised fine-tuning with LoRA in chat format, trained only on the SQL, not on the prompt.
+- **Settings:** LoRA rank 32, alpha 64, dropout 0, on the q, k, v, o, gate, up and down projections; 3 epochs; learning rate 1e-5, cosine schedule, warmup 5%, weight decay 0.01, gradient clipping 1.0.
 
-1. 1,000 training and 200 test questions sampled (seed 42) from [b-mc2/sql-create-context](https://huggingface.co/datasets/b-mc2/sql-create-context), after removing duplicate questions and rows whose SQL does not run in SQLite.
-2. Questions translated into Hindi, Tamil and Telugu with Adaption's Expand. Names and numbers the SQL depends on were kept exactly as written.
-3. Every translation checked automatically (right script, every number kept, every SQL value kept). Failing rows were dropped from training; in the test set a question was kept only if all four languages passed.
-4. Training rows cleaned with Adaption's data-quality tool, with rules: SQLite only, one SELECT statement, only tables and columns from the schema, no data-changing statements. Quality score before: X; after: Y.
-5. Training: AutoScientist, base model BASE_MODEL_ID, goal: DESCRIBE THE GOAL YOU SET. Final training rows: N.
+### What the data cleaning showed
+
+Adaption's data-quality tool was also run on the training set (quality score 8.0 before, 7.9 after). Checking its output row by row with `scripts/check_cleaned.py`: 1,861 SQL answers were unchanged and 597 were rewritten but returned the same rows, while 1,486 were changed to return different rows and 16 no longer ran (for example, a value translated into Telugu inside the SQL). The questions were unchanged. So training used the original, verified SQL rather than the cleaned version.
 
 ## Intended use
 
@@ -94,9 +115,10 @@ Drafting read-only SQL for internal tools and dashboards, so people can ask a da
 
 - Trained on short WikiSQL- and Spider-style questions over one to three tables. Long, multi-step analytics questions are out of scope.
 - Values inside the question (names, numbers) must match how they are stored in the database.
-- Translations are machine-made and checked automatically plus spot-checked, not fully reviewed by native speakers.
+- Translations are machine-made and checked automatically, not fully reviewed by native speakers.
+- The stray token after each answer (see above) means the output needs the small clean-up shown in the example.
 - Execution accuracy uses small random databases; a wrong query can occasionally return the same rows as the right one.
 
 ## Credits
 
-Data: sql-create-context by b-mc2 (CC BY 4.0), built from WikiSQL and Spider. Training and data tools: Adaption Labs.
+Data: sql-create-context by b-mc2 (CC BY 4.0), built from WikiSQL and Spider. Base model: Qwen3-4B-Base by the Qwen team (Apache 2.0). Translation and training tools: Adaption Labs.

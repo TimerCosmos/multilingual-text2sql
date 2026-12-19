@@ -65,7 +65,12 @@ def read_rows(path):
         return [{col_key(k): (v or "") for k, v in r.items()} for r in csv.DictReader(f)]
 
 
-def pick(cols, forced, prefer, contains):
+def pick(cols, forced, prefer, contains, rows=None):
+    if not forced and rows:
+        for c in cols:  # Adaption puts its own version in enhanced_* columns
+            if c.startswith("enhanced_") and contains in c and \
+                    sum(bool(r.get(c, "").strip()) for r in rows) > len(rows) / 2:
+                return c
     if forced:
         k = col_key(forced)
         if k not in cols:
@@ -123,10 +128,10 @@ def main():
         avg = sum(len(r.get(c, "")) for r in cleaned) / len(cleaned)
         print(f"  {c:<40} {avg:>10.0f}")
 
-    pcol = pick(cols, args.prompt_col, ["prompt", "adapted_prompt", "improved_prompt", "enhanced_prompt"], "prompt")
+    pcol = pick(cols, args.prompt_col, ["prompt", "adapted_prompt", "improved_prompt", "enhanced_prompt"], "prompt", cleaned)
     ccol = pick(cols, args.completion_col,
                 ["completion", "adapted_completion", "improved_completion", "enhanced_completion", "answer", "response"],
-                "completion")
+                "completion", cleaned)
     if not pcol or not ccol:
         sys.exit("Couldn't tell which columns hold the question and the answer. "
                  "Run again with --prompt-col NAME --completion-col NAME, using names from the list above.")

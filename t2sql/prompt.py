@@ -44,7 +44,7 @@ def extract_sql(text: str) -> str:
     m = _START.search(t)
     if m:
         t = t[m.start():]
-    # stop at the first statement end, a blank line or a non-SQL line, ignoring ';' inside quotes
+    # stop at the first statement end, a blank line, a non-SQL line or a non-ASCII character, ignoring ';' inside quotes
     out, quote = [], None
     for i, ch in enumerate(t):
         if quote:
@@ -54,7 +54,9 @@ def extract_sql(text: str) -> str:
             quote = ch
         elif ch == ";":
             break
-        elif ch == "\ufffd":  # a broken character: the query is over
+        elif ch == "\ufffd" or ord(ch) > 127:
+            # Outside quotes, SQL here is plain ASCII. A non-ASCII character there (a stray
+            # emoji or Chinese word where the model's end-of-answer marker should be) ends the query.
             break
         elif ch == "\n":
             nxt = t[i + 1:].split("\n", 1)[0]

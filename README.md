@@ -2,15 +2,27 @@
 
 A small open model that turns a question in English, Hindi, Tamil or Telugu into one safe, read-only SQLite query for the tables you give it. Built for the Adaptive Intelligence Challenge by Adaption Labs, with Adaption's data tools and AutoScientist.
 
-- **Model:** HF_MODEL_URL (also on Kaggle: KAGGLE_MODEL_URL)
-- **Dataset:** HF_DATASET_URL (also on Kaggle: KAGGLE_DATASET_URL)
-- **Evaluation notebook:** KAGGLE_NOTEBOOK_URL
+- **Model:** https://huggingface.co/Yasaswi77/adaption_multilingual_text_to_sql (LoRA adapter for Qwen/Qwen3-4B-Base)
+- **Dataset:** https://huggingface.co/datasets/Yasaswi77/indic-text2sql-4lang
+- **Evaluation notebook:** https://www.kaggle.com/code/yasaswikanchibhotla/multilingual-text-to-sql
 
 ## Results
 
-800 held-out questions: the same 200 questions in each of the four languages. A query is correct when it returns the same rows as the reference SQL on three random SQLite databases.
+784 held-out questions: the same 196 questions in each of the four languages. A query is correct when it returns the same rows as the reference SQL on three random SQLite databases.
 
-PASTE results/results_table.md HERE
+<!-- RESULTS_TABLE -->
+| Language | Base model: execution accuracy | Fine-tuned: execution accuracy | Change | Fine-tuned: valid SQL |
+|---|---|---|---|---|
+| English | 51.5% | 53.1% | +1.6 pts | 98.0% |
+| Hindi | 35.7% | 43.9% | +8.2 pts | 97.4% |
+| Tamil | 28.6% | 33.7% | +5.1 pts | 96.9% |
+| Telugu | 29.6% | 38.3% | +8.7 pts | 98.0% |
+| All languages | 36.4% | 42.2% | +5.8 pts | 97.6% |
+<!-- /RESULTS_TABLE -->
+
+The base model gets the plain prompt; the fine-tuned model gets the same prompt in Qwen3's chat format with an empty thinking block, as AutoScientist trained it. The fine-tuned model writes one stray token after each query where its end-of-turn marker should be, so the scorer ends a query at the first non-ASCII character outside quotes, for both models. Details are in the model card (`cards/MODEL_CARD.md`).
+
+Training used the original SQL: a row-by-row check of Adaption's cleaned training set (`scripts/check_cleaned.py`) found 1,486 answers changed to return different rows and 16 that no longer ran.
 
 ## What's in this repo
 
@@ -20,6 +32,7 @@ PASTE results/results_table.md HERE
 | `scripts/merge_translations.py` | Joins the Hindi, Tamil and Telugu questions to the English rows, checks every translation, writes `data/final/` |
 | `scripts/generate.py` | Asks a model (base or fine-tuned adapter) to write SQL for each test question |
 | `scripts/score.py` | Execution accuracy, exact match, valid SQL and safe SQL, per language, plus a before/after table |
+| `scripts/check_cleaned.py` | Compares Adaption's cleaned training set with the original, row by row, by running both SQL versions |
 | `scripts/translate_backup.py` | Backup translator (NLLB) if Adaption's translation can't be used |
 | `notebooks/kaggle_eval.ipynb` | Runs generate and score on a free Kaggle GPU |
 | `t2sql/` | Shared code: the prompt, SQLite scoring, translation checks |
@@ -42,10 +55,10 @@ python scripts/merge_translations.py          # data/final/
 Generating SQL needs a GPU and `pip install -r requirements.txt`:
 
 ```bash
-python scripts/generate.py --model BASE_MODEL_ID --out results/base_predictions.jsonl
+python scripts/generate.py --model Qwen/Qwen3-4B-Base --no-chat-template --out results/base_predictions.jsonl
 python scripts/score.py --test data/final/test.jsonl --pred results/base_predictions.jsonl --name "Base model" --out results/base_scores.json
 
-python scripts/generate.py --model BASE_MODEL_ID --adapter YOUR_HF_NAME/YOUR_MODEL_NAME --out results/final_predictions.jsonl
+python scripts/generate.py --model Qwen/Qwen3-4B-Base --adapter Yasaswi77/adaption_multilingual_text_to_sql --no-think --out results/final_predictions.jsonl
 python scripts/score.py --test data/final/test.jsonl --pred results/final_predictions.jsonl --name "Fine-tuned" --out results/final_scores.json
 
 python scripts/score.py --compare results/base_scores.json results/final_scores.json
@@ -58,4 +71,3 @@ For each test question, `t2sql/sqlexec.py` builds the tables from the schema in 
 ## Credits
 
 [sql-create-context](https://huggingface.co/datasets/b-mc2/sql-create-context) by b-mc2 (CC BY 4.0), built from WikiSQL and Spider. Data tools and training by Adaption Labs. Code in this repo: MIT.
-"# multilingual-text2sql" 
