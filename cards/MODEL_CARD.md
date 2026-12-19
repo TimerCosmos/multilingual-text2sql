@@ -35,16 +35,16 @@ The same 784 held-out questions for both models: 196 questions, each asked in al
 <!-- RESULTS_TABLE -->
 | Language | Base model: execution accuracy | Fine-tuned: execution accuracy | Change | Fine-tuned: valid SQL |
 |---|---|---|---|---|
-| English | 51.0% | 53.1% | +2.0 pts | 98.0% |
-| Hindi | 35.2% | 43.9% | +8.7 pts | 97.4% |
-| Tamil | 28.1% | 33.7% | +5.6 pts | 96.9% |
-| Telugu | 29.1% | 38.3% | +9.2 pts | 98.0% |
-| All languages | 35.8% | 42.2% | +6.4 pts | 97.6% |
+| English | 51.0% | 74.5% | +23.5 pts | 98.0% |
+| Hindi | 35.2% | 56.1% | +20.9 pts | 95.4% |
+| Tamil | 28.1% | 54.1% | +26.0 pts | 95.9% |
+| Telugu | 29.1% | 61.2% | +32.1 pts | 98.5% |
+| All languages | 35.8% | 61.5% | +25.6 pts | 96.9% |
 <!-- /RESULTS_TABLE -->
 
-The biggest gains are in Hindi, Tamil and Telugu, where the base model was weakest. The base model often copied translated words into the SQL (for example a value written in Hindi, Tamil or Telugu script inside `WHERE`), while the tables store English values.
+Training adds 25.6 points overall and at least 20 points in every language. Telugu gains the most (+32.1), and the gap between English and the Indian languages narrows. The base model often copied translated words into the SQL (for example a value written in Hindi, Tamil or Telugu script inside `WHERE`), while the tables store English values.
 
-Scoring code and the notebook that produced these numbers: [GitHub](https://github.com/TimerCosmos/multilingual-text2sql) and [Kaggle notebook](https://www.kaggle.com/code/yasaswikanchibhotla/multilingual-text-to-sql).
+The base model's scores come from an earlier run of the same notebook on the same test set and scoring code (`results/base_scores.json`). Scoring code and the notebook that produced these numbers: [GitHub](https://github.com/TimerCosmos/multilingual-text2sql) and [Kaggle notebook](https://www.kaggle.com/code/yasaswikanchibhotla/multilingual-text-to-sql).
 
 ### How each model was asked
 
@@ -101,7 +101,11 @@ The full extraction used for scoring is `extract_sql` in `t2sql/prompt.py` of th
 
 - **Data:** [Yasaswi77/indic-text2sql-4lang](https://huggingface.co/datasets/Yasaswi77/indic-text2sql-4lang), train split: 3,960 rows (English 1,000, Hindi 979, Tamil 986, Telugu 995).
 - **Method:** Adaption AutoScientist (Tiny), supervised fine-tuning with LoRA in chat format, trained only on the SQL, not on the prompt.
-- **Settings:** LoRA rank 32, alpha 64, dropout 0, on the q, k, v, o, gate, up and down projections; 3 epochs; learning rate 1e-5, cosine schedule, warmup 5%, weight decay 0.01, gradient clipping 1.0.
+- **Settings:** LoRA rank 64, alpha 128, dropout 0, on the q, k, v, o, gate, up and down projections; 5 epochs; learning rate 1e-5, cosine schedule, warmup 5%, weight decay 0.01, gradient clipping 1.0.
+
+### What changed between training runs
+
+The first AutoScientist run used LoRA rank 32, alpha 64 and 3 epochs and reached 42.2% overall (base 35.8%). Adaption sets the learning rate itself (1e-5, low for LoRA), so the third run changed what could be changed: rank 32 to 64 and alpha 64 to 128 (twice the trainable capacity, same alpha-to-rank ratio), and epochs 3 to 5. That run is the one published here, at 61.5%. A second run with the first run's settings was not scored.
 
 ### What the data cleaning showed
 
